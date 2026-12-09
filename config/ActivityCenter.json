@@ -274,8 +274,8 @@
     },
     {
       "args": "",
-      "beginning": "2026_12_02 14:00:00",
-      "ending": "2026_12_09 14:00:00",
+      "beginning": "2026_12_09 14:00:00",
+      "ending": "2026_12_16 13:59:59",
       "labelName": "兌鑽獎勵",
       "name": "ExchangeDiamond",
       "channel": 0,
@@ -1959,7 +1959,7 @@
       "args": "",
       "beginning": "2026_12_09 14:00:00",
       "ending": "2027_01_13 14:00:00",
-      "labelName": "暑假簽到",
+      "labelName": "簽到打卡",
       "name": "summerHolidaySign",
       "channel": 0,
       "Go": 531,
@@ -3962,6 +3962,23 @@
       "type": 1
     },
     {
+      "args": "Assets/Game/UI/snowBallJengaPanel/snowBallJengaPanel.prefab",
+      "beginning": "2026_12_09 14:00:00",
+      "ending": "2026_12_16 14:00:00",
+      "labelName": "雪球疊疊樂",
+      "name": "snowBallJengaPanel",
+      "channel": 0,
+      "Go": 445,
+      "helptips": 0,
+      "id": 248,
+      "iOSreviewshow": 1,
+      "isShow": 1,
+      "redbadge": 167,
+      "signType": 0,
+      "sorting": 1,
+      "type": 1
+    },
+    {
       "args": "",
       "beginning": "2026_12_09 14:00:00",
       "ending": "2026_12_16 14:00:00",
@@ -4078,7 +4095,7 @@
       "redbadge": 0,
       "signType": 0,
       "sorting": 4,
-      "type": 7
+      "type": 1
     },
     {
       "args": "",
