@@ -58779,6 +58779,3609 @@
           ]
         },
         "ID": 254
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14787,
+            14788,
+            14789
+          ],
+          "ExchangeProductID": [
+            262633,
+            262638,
+            262634
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 302964,
+          "needmon": 0,
+          "ProgressValue": 302966,
+          "Times": 3,
+          "TimeValue": 302967
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4690,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4297,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4541,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手回合類效果，每回合消除對手能力提升狀態】",
+              "BattleBoss": 3330,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4929,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4690,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4297,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4541,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 3330,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4929,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4690,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4297,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4541,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 3330,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4929,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126173,
+          "ItemID": 2400594,
+          "MintMarkID": 0,
+          "MonsterID": 4929
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "302940 302941 302942 302943 302944 302945 302946 302947 302948 302949 302950 302951 302952 302953 302954 302955 302956 302957 302958 302959 302960 302961 302962 302963",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "4911 4647 4606",
+              "CheckTips": "本關卡不可使用精靈：星光·艾歐麗婭、星光·麗莎布布、加爾魯特",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "302964",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "302965",
+              "ID": 6,
+              "MouldID": 6
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262635,
+            0,
+            0,
+            262636,
+            0,
+            0,
+            262637
+          ]
+        },
+        "ID": 255
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14790,
+            14791,
+            14792
+          ],
+          "ExchangeProductID": [
+            262645,
+            262650,
+            262646
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 302992,
+          "needmon": 0,
+          "ProgressValue": 302994,
+          "Times": 3,
+          "TimeValue": 302995
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4123,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4734,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4834,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手回合類效果，每回合消除對手能力提升狀態】",
+              "BattleBoss": 4184,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4932,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4123,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4734,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4834,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4184,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4932,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4123,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4734,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4834,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4184,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4932,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126174,
+          "ItemID": 2400595,
+          "MintMarkID": 0,
+          "MonsterID": 4932
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "302968 302969 302970 302971 302972 302973 302974 302975 302976 302977 302978 302979 302980 302981 302982 302983 302984 302985 302986 302987 302988 302989 302990 302991",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 4344 3573",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、潘克多斯、艾莫莉薩",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "302992",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "302993",
+              "ID": 6,
+              "MouldID": 6
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262647,
+            0,
+            0,
+            262648,
+            0,
+            0,
+            262649
+          ]
+        },
+        "ID": 256
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14794,
+            14795,
+            14796
+          ],
+          "ExchangeProductID": [
+            262664,
+            262669,
+            262665
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303020,
+          "needmon": 0,
+          "ProgressValue": 303022,
+          "Times": 3,
+          "TimeValue": 303023
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4736,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4738,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4739,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手回合類效果，每回合消除對手能力提升狀態】",
+              "BattleBoss": 4876,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4935,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4736,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4738,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4739,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4876,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4935,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4736,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4738,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4739,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4876,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4935,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126175,
+          "ItemID": 2400596,
+          "MintMarkID": 0,
+          "MonsterID": 4935
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "302996 302997 302998 302999 303000 303001 303002 303003 303004 303005 303006 303007 303008 303009 303010 303011 303012 303013 303014 303015 303016 303017 303018 303019",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 4911 4606",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、星光·艾歐麗婭、加爾魯特",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303020",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303021",
+              "ID": 6,
+              "MouldID": 6
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262666,
+            0,
+            0,
+            262667,
+            0,
+            0,
+            262668
+          ]
+        },
+        "ID": 257
+      },
+      {
+        "Achievement": {
+          "BranchID": 172,
+          "RuleID": 17
+        },
+        "Configure": {
+          "ExchangeID": [
+            14797,
+            14798,
+            14799
+          ],
+          "ExchangeProductID": [
+            262677,
+            262682,
+            262678
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303048,
+          "needmon": 0,
+          "ProgressValue": 303050,
+          "Times": 3,
+          "TimeValue": 303051
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4556,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4748,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4822,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4743,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4937,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4556,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4748,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4822,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4743,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4937,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4556,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4748,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4822,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4743,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4937,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126176,
+          "ItemID": 2400598,
+          "MintMarkID": 0,
+          "MonsterID": 4937
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303024 303025 303026 303027 303028 303029 303030 303031 303032 303033 303034 303035 303036 303037 303038 303039 303040 303041 303042 303043 303044 303045 303046 303047",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "4377 4463 4344",
+              "CheckTips": "本關卡不可使用精靈：蒂朵、斯克魯恩、潘克多斯",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303048",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303049",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262679,
+            0,
+            0,
+            262680,
+            0,
+            0,
+            262681
+          ]
+        },
+        "ID": 258
+      },
+      {
+        "Achievement": {
+          "BranchID": 172,
+          "RuleID": 18
+        },
+        "Configure": {
+          "ExchangeID": [
+            14800,
+            14801,
+            14802
+          ],
+          "ExchangeProductID": [
+            262704,
+            262709,
+            262705
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303076,
+          "needmon": 0,
+          "ProgressValue": 303078,
+          "Times": 3,
+          "TimeValue": 303079
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4325,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4135,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4237,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4709,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4940,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4325,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4135,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4237,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4709,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4940,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4325,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4135,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4237,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4709,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4940,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126177,
+          "ItemID": 2400600,
+          "MintMarkID": 0,
+          "MonsterID": 4940
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303052 303053 303054 303055 303056 303057 303058 303059 303060 303061 303062 303063 303064 303065 303066 303067 303068 303069 303070 303071 303072 303073 303074 303075",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 4344 4648",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、潘克多斯、星光·魯斯王",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303076",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303077",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262706,
+            0,
+            0,
+            262707,
+            0,
+            0,
+            262708
+          ]
+        },
+        "ID": 259
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14803,
+            14804,
+            14805
+          ],
+          "ExchangeProductID": [
+            262741,
+            262746,
+            262742
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303104,
+          "needmon": 0,
+          "ProgressValue": 303106,
+          "Times": 3,
+          "TimeValue": 303107
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4779,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4768,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4117,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4761,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4943,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4779,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4768,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4117,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4761,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4943,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4779,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4768,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4117,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4761,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4943,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126178,
+          "ItemID": 2400601,
+          "MintMarkID": 0,
+          "MonsterID": 4943
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303080 303081 303082 303083 303084 303085 303086 303087 303088 303089 303090 303091 303092 303093 303094 303095 303096 303097 303098 303099 303100 303101 303102 303103",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 4606 4911",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、加爾魯特、星光·艾歐麗婭",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303104",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303105",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262743,
+            0,
+            0,
+            262744,
+            0,
+            0,
+            262745
+          ]
+        },
+        "ID": 260
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14807,
+            14808,
+            14809
+          ],
+          "ExchangeProductID": [
+            262778,
+            262783,
+            262779
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303132,
+          "needmon": 0,
+          "ProgressValue": 303134,
+          "Times": 3,
+          "TimeValue": 303135
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4356,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4602,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4920,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4925,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4948,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4356,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4602,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4920,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4925,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4948,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4356,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4602,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4920,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4925,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4948,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126179,
+          "ItemID": 2400602,
+          "MintMarkID": 0,
+          "MonsterID": 4948
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303108 303109 303110 303111 303112 303113 303114 303115 303116 303117 303118 303119 303120 303121 303122 303123 303124 303125 303126 303127 303128 303129 303130 303131",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 4344 3894",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、潘克多斯、千裳",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303132",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303133",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262780,
+            0,
+            0,
+            262781,
+            0,
+            0,
+            262782
+          ]
+        },
+        "ID": 261
+      },
+      {
+        "Achievement": {
+          "BranchID": 172,
+          "RuleID": 19
+        },
+        "Configure": {
+          "ExchangeID": [
+            14811,
+            14812,
+            14813
+          ],
+          "ExchangeProductID": [
+            262789,
+            262794,
+            262790
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303160,
+          "needmon": 0,
+          "ProgressValue": 303162,
+          "Times": 3,
+          "TimeValue": 303163
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4751,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4735,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4163,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4695,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4951,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4751,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4735,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4163,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4695,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4951,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4751,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4735,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4163,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4695,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4951,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126180,
+          "ItemID": 2400604,
+          "MintMarkID": 0,
+          "MonsterID": 4951
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303136 303137 303138 303139 303140 303141 303142 303143 303144 303145 303146 303147 303148 303149 303150 303151 303152 303153 303154 303155 303156 303157 303158 303159",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 4463 3414",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、斯克魯恩、混沌魔君索倫森",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303160",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303161",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262791,
+            0,
+            0,
+            262792,
+            0,
+            0,
+            262793
+          ]
+        },
+        "ID": 262
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14814,
+            14815,
+            14816
+          ],
+          "ExchangeProductID": [
+            262801,
+            262806,
+            262802
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303188,
+          "needmon": 0,
+          "ProgressValue": 303190,
+          "Times": 3,
+          "TimeValue": 303191
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4882,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4581,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4799,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4211,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4955,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4882,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4581,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4799,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4211,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4955,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4882,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4581,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4799,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4211,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4955,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126181,
+          "ItemID": 2400605,
+          "MintMarkID": 0,
+          "MonsterID": 4955
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303164 303165 303166 303167 303168 303169 303170 303171 303172 303173 303174 303175 303176 303177 303178 303179 303180 303181 303182 303183 303184 303185 303186 303187",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "4606 4647 3894",
+              "CheckTips": "本關卡不可使用精靈：加爾魯特、星光·麗莎布布、千裳",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303188",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303189",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262803,
+            0,
+            0,
+            262804,
+            0,
+            0,
+            262805
+          ]
+        },
+        "ID": 263
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14818,
+            14819,
+            14820
+          ],
+          "ExchangeProductID": [
+            262819,
+            262824,
+            262820
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303216,
+          "needmon": 0,
+          "ProgressValue": 303218,
+          "Times": 3,
+          "TimeValue": 303219
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4508,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4491,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4546,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4955,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4957,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4508,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4491,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4546,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4955,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4957,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4508,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4491,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4546,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4955,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4957,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126182,
+          "ItemID": 2400609,
+          "MintMarkID": 0,
+          "MonsterID": 4957
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303192 303193 303194 303195 303196 303197 303198 303199 303200 303201 303202 303203 303204 303205 303206 303207 303208 303209 303210 303211 303212 303213 303214 303215",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "4606 4463 4732",
+              "CheckTips": "本關卡不可使用精靈：加爾魯特、斯克魯恩、閃光皮神",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303216",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303217",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262821,
+            0,
+            0,
+            262822,
+            0,
+            0,
+            262823
+          ]
+        },
+        "ID": 264
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14821,
+            14822,
+            14823
+          ],
+          "ExchangeProductID": [
+            262825,
+            262830,
+            262826
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303244,
+          "needmon": 0,
+          "ProgressValue": 303246,
+          "Times": 3,
+          "TimeValue": 303247
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4659,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4619,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4618,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4702,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4960,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4659,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4619,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4618,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4702,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4960,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4659,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4619,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4618,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4702,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4960,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126183,
+          "ItemID": 2400610,
+          "MintMarkID": 0,
+          "MonsterID": 4960
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303220 303221 303222 303223 303224 303225 303226 303227 303228 303229 303230 303231 303232 303233 303234 303235 303236 303237 303238 303239 303240 303241 303242 303243",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 4463 3435",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、斯克魯恩、伊莉莎白",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303244",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303245",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262827,
+            0,
+            0,
+            262828,
+            0,
+            0,
+            262829
+          ]
+        },
+        "ID": 265
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14825,
+            14826,
+            14827
+          ],
+          "ExchangeProductID": [
+            262843,
+            262848,
+            262844
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303272,
+          "needmon": 0,
+          "ProgressValue": 303274,
+          "Times": 3,
+          "TimeValue": 303275
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4092,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4370,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4813,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4960,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4964,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4092,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4370,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4813,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4960,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4964,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4092,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4370,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4813,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4960,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4964,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126184,
+          "ItemID": 2400611,
+          "MintMarkID": 0,
+          "MonsterID": 4964
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303248 303249 303250 303251 303252 303253 303254 303255 303256 303257 303258 303259 303260 303261 303262 303263 303264 303265 303266 303267 303268 303269 303270 303271",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 4463 4911",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、斯克魯恩、星光·艾歐麗婭",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303272",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303273",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262845,
+            0,
+            0,
+            262846,
+            0,
+            0,
+            262847
+          ]
+        },
+        "ID": 266
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14828,
+            14829,
+            14830
+          ],
+          "ExchangeProductID": [
+            262875,
+            262880,
+            262876
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303300,
+          "needmon": 0,
+          "ProgressValue": 303302,
+          "Times": 3,
+          "TimeValue": 303303
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 3296,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4531,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4938,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4625,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4965,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 3296,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4531,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4938,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4625,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4965,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 3296,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4531,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4938,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4625,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4965,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126185,
+          "ItemID": 2400612,
+          "MintMarkID": 0,
+          "MonsterID": 4965
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303276 303277 303278 303279 303280 303281 303282 303283 303284 303285 303286 303287 303288 303289 303290 303291 303292 303293 303294 303295 303296 303297 303298 303299",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 3894 3221",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、千裳、四九聖尊（特訓）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303300",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303301",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262877,
+            0,
+            0,
+            262878,
+            0,
+            0,
+            262879
+          ]
+        },
+        "ID": 267
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14831,
+            14832,
+            14833
+          ],
+          "ExchangeProductID": [
+            262886,
+            262891,
+            262887
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303328,
+          "needmon": 0,
+          "ProgressValue": 303330,
+          "Times": 3,
+          "TimeValue": 303331
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4503,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 3573,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4632,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 4965,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4968,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4503,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 3573,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4632,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4965,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4968,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4503,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 3573,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4632,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4965,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4968,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126186,
+          "ItemID": 2400616,
+          "MintMarkID": 0,
+          "MonsterID": 4968
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303304 303305 303306 303307 303308 303309 303310 303311 303312 303313 303314 303315 303316 303317 303318 303319 303320 303321 303322 303323 303324 303325 303326 303327",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "3022 4344 3567",
+              "CheckTips": "本關卡不可使用精靈：王之哈莫、潘克多斯、魔鈺",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303328",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303329",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262888,
+            0,
+            0,
+            262889,
+            0,
+            0,
+            262890
+          ]
+        },
+        "ID": 268
+      },
+      {
+        "Achievement": {
+          "BranchID": 0,
+          "RuleID": 0
+        },
+        "Configure": {
+          "ExchangeID": [
+            14834,
+            14835,
+            14836
+          ],
+          "ExchangeProductID": [
+            262897,
+            262902,
+            262898
+          ],
+          "Exchange_mintmark": 0,
+          "FailTimes": 303356,
+          "needmon": 0,
+          "ProgressValue": 303358,
+          "Times": 3,
+          "TimeValue": 303359
+        },
+        "EasyBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "Task": [
+            {
+              "Desc": "【簡單的敵人，先制+1】",
+              "BattleBoss": 4211,
+              "Battlelevel": 1,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【普通的敵人，先制+1，每回合附加一定固定傷害】",
+              "BattleBoss": 4751,
+              "Battlelevel": 2,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【普通的敵人，先制+2，每回合附加一定固定傷害，每回合必定打出致命一擊】",
+              "BattleBoss": 4165,
+              "Battlelevel": 2,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【普通的敵人，先制+3，每回合附加一定固定傷害，每回合消除對手能力提升狀態，每回合隨機弱化對手能力值】",
+              "BattleBoss": 3642,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【有點難的敵人，先制+3，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4970,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 12,
+          "TaskStyle": 1
+        },
+        "HardBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "1 3 4 5",
+          "Task": [
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4211,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，必定先手，免疫瞬殺，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4751,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，每回合附加一定固定傷害，無法探知其他能力】",
+              "BattleBoss": 4165,
+              "Battlelevel": 5,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 3642,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【極難的敵人，無法探知能力】",
+              "BattleBoss": 4970,
+              "Battlelevel": 6,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 36,
+          "TaskStyle": 1
+        },
+        "NormalBattle": {
+          "Desc": "依次戰勝Battle1-5即可通關",
+          "RuleID": "2 1",
+          "Task": [
+            {
+              "Desc": "【有點難的敵人，先制+3，閃避率提升了許多，每回合提升自身全部能力值，每回合必定打出致命一擊】",
+              "BattleBoss": 4211,
+              "Battlelevel": 3,
+              "BattleType": 2,
+              "ID": 1
+            },
+            {
+              "Desc": "【較難的敵人，先制+3，每回合附加一定固定傷害，每回合提升自身全部能力值，體力過低時恢復所有體力】",
+              "BattleBoss": 4751,
+              "Battlelevel": 4,
+              "BattleType": 2,
+              "ID": 2
+            },
+            {
+              "Desc": "【較難的敵人，先制+6，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 4165,
+              "Battlelevel": 4,
+              "BattleType": 1,
+              "ID": 3
+            },
+            {
+              "Desc": "【十分困難的敵人，每回合附加一定固定傷害，每回合消除對手回合類效果，無法探知其他能力】",
+              "BattleBoss": 3642,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 4
+            },
+            {
+              "Desc": "【十分困難的敵人，對手無法使用屬性技能，無法探知其他能力】",
+              "BattleBoss": 4970,
+              "Battlelevel": 5,
+              "BattleType": 2,
+              "ID": 5
+            }
+          ],
+          "BattleCnt": 5,
+          "Out": 18,
+          "TaskStyle": 1
+        },
+        "Reward": {
+          "GainValue": 126187,
+          "ItemID": 2400617,
+          "MintMarkID": 0,
+          "MonsterID": 4970
+        },
+        "Rules": {
+          "Rule": [
+            {
+              "Args": "",
+              "CheckTips": "本關卡在挑戰中，不可重複上陣（出戰背包派出過的）精靈",
+              "FailTips": "",
+              "RepeatTips": "背包內以下精靈放入過出戰背包，不可重複出戰：\\n{0}",
+              "UserInfo": "303332 303333 303334 303335 303336 303337 303338 303339 303340 303341 303342 303343 303344 303345 303346 303347 303348 303349 303350 303351 303352 303353 303354 303355",
+              "ID": 1,
+              "MouldID": 1
+            },
+            {
+              "Args": "6",
+              "CheckTips": "每場battle需要在6回合內擊敗BOSS，否則battle按失敗結算",
+              "FailTips": "很抱歉，戰鬥未在6回合內結束，結算為失敗！",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 2,
+              "MouldID": 2
+            },
+            {
+              "Args": "4377 4911 4344",
+              "CheckTips": "本關卡不可使用精靈：蒂朵、星光·艾歐麗婭、潘克多斯",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 3,
+              "MouldID": 3
+            },
+            {
+              "Args": "100",
+              "CheckTips": "出戰精靈需等於100級",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 4,
+              "MouldID": 4
+            },
+            {
+              "Args": "3",
+              "CheckTips": "關卡挑戰中的對戰累計失敗次數＞3次，則本輪關卡挑戰自動放棄",
+              "FailTips": "很抱歉，本關卡中對戰累計失敗次數已大於3次，挑戰失敗！",
+              "RepeatTips": "",
+              "UserInfo": "303356",
+              "ID": 5,
+              "MouldID": 5
+            },
+            {
+              "Args": "3",
+              "CheckTips": "一天之內連續勝利此難度關卡3次，即可解鎖本關卡掃蕩功能（需要連續勝利，不可中斷）",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "303357",
+              "ID": 6,
+              "MouldID": 6
+            },
+            {
+              "Args": "",
+              "CheckTips": "通關地獄難度則發放成就",
+              "FailTips": "",
+              "RepeatTips": "",
+              "UserInfo": "",
+              "ID": 7,
+              "MouldID": 7
+            }
+          ]
+        },
+        "Sweep": {
+          "ProductID": [
+            0,
+            0,
+            262899,
+            0,
+            0,
+            262900,
+            0,
+            0,
+            262901
+          ]
+        },
+        "ID": 269
       }
     ]
   }

@@ -402,7 +402,7 @@
         "vip": 1
       },
       {
-        "name": "限時秒殺史詩皮膚",
+        "name": "限時秒殺紅蓮之誓·安卡史詩皮膚",
         "itemID": [
           1727392
         ],
@@ -527,7 +527,7 @@
           1728238
         ],
         "gold": 1,
-        "price": 70,
+        "price": 50,
         "productID": 200081,
         "vip": 1
       },
@@ -599,6 +599,136 @@
         "gold": 1,
         "price": 170,
         "productID": 200082,
+        "vip": 1
+      },
+      {
+        "name": "購買極光御令進階版",
+        "itemID": [
+          1728335
+        ],
+        "gold": 1,
+        "price": 15,
+        "productID": 200083,
+        "vip": 1
+      },
+      {
+        "name": "完成封印任務購買帝皇鎧甲小小精靈",
+        "itemID": [
+          1728337
+        ],
+        "gold": 1,
+        "price": 12,
+        "productID": 200084,
+        "vip": 1
+      },
+      {
+        "name": "直接購買帝皇鎧甲小小精靈",
+        "itemID": [
+          1728338
+        ],
+        "gold": 1,
+        "price": 30,
+        "productID": 200085,
+        "vip": 1
+      },
+      {
+        "name": "9月風尚月曆",
+        "itemID": [
+          1728407
+        ],
+        "gold": 1,
+        "price": 30,
+        "productID": 200086,
+        "vip": 1
+      },
+      {
+        "name": "購買【洛克珊娜的寶箱鑰匙】",
+        "itemID": [
+          1728509
+        ],
+        "gold": 1,
+        "price": 6,
+        "productID": 200087,
+        "vip": 1
+      },
+      {
+        "name": "10月風尚月曆",
+        "itemID": [
+          1728510
+        ],
+        "gold": 1,
+        "price": 30,
+        "productID": 200088,
+        "vip": 1
+      },
+      {
+        "name": "小型金瓜子禮包",
+        "itemID": [
+          1728558
+        ],
+        "gold": 1,
+        "price": 6,
+        "productID": 200089,
+        "vip": 1
+      },
+      {
+        "name": "中型金瓜子禮包",
+        "itemID": [
+          1728559
+        ],
+        "gold": 1,
+        "price": 20,
+        "productID": 200090,
+        "vip": 1
+      },
+      {
+        "name": "大型金瓜子禮包",
+        "itemID": [
+          1728560
+        ],
+        "gold": 1,
+        "price": 50,
+        "productID": 200091,
+        "vip": 1
+      },
+      {
+        "name": "至尊金瓜子禮包",
+        "itemID": [
+          1728561
+        ],
+        "gold": 1,
+        "price": 80,
+        "productID": 200092,
+        "vip": 1
+      },
+      {
+        "name": "11月風尚月曆",
+        "itemID": [
+          1728586
+        ],
+        "gold": 1,
+        "price": 30,
+        "productID": 200093,
+        "vip": 1
+      },
+      {
+        "name": "限時秒殺終末大天使史詩皮膚",
+        "itemID": [
+          1728631
+        ],
+        "gold": 1,
+        "price": 8.8,
+        "productID": 200094,
+        "vip": 1
+      },
+      {
+        "name": "12月風尚月曆",
+        "itemID": [
+          1728667
+        ],
+        "gold": 1,
+        "price": 30,
+        "productID": 200095,
         "vip": 1
       }
     ]

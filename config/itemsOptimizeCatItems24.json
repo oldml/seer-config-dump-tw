@@ -1,6 +1,246 @@
 {
   "items": [
     {
+      "Name": "託羅阿因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400617,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "瓦坎因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400616,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "普卡因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400615,
+      "Max": 999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "牧魂祭司因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400614,
+      "Max": 999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "亞倫德因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400613,
+      "Max": 999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "沙羅摩奧因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400612,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "伊娜因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400611,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "塔尼瓦因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400610,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "凱亞因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400609,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "凌波清芙因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400608,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "縹緲幽芙因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400607,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "炫彩山神·迪符特因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400606,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "霍努努因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400605,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "維德弗尼爾因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400604,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "琉夢因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400603,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "亞巴蘭託因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400602,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "瑞特拉尼因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400601,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "王座守衛·古亞尼斯因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400600,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "決囚鋼骨因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400599,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "星光·雷納多因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400598,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "混沌·阿內斯因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400597,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "苔巖·磐岳因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400596,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "工程型TOH因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400595,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
+      "Name": "鬼地行者因子",
+      "catID": 24,
+      "Hide": 0,
+      "ID": 2400594,
+      "Max": 9999,
+      "purpose": 0,
+      "Sort": 32,
+      "wd": 1
+    },
+    {
       "Name": "超級噗紐因子",
       "catID": 24,
       "Hide": 0,

@@ -3362,7 +3362,7 @@
           ],
           "Batch": 2,
           "CardPrice": 0,
-          "DiamondPrice": 10,
+          "DiamondPrice": 98,
           "ID": 223,
           "MonID": 3437,
           "OriginalPrice": 0,
@@ -4841,7 +4841,7 @@
           ],
           "Batch": 2,
           "CardPrice": 0,
-          "DiamondPrice": 58,
+          "DiamondPrice": 398,
           "ID": 321,
           "MonID": 3437,
           "OriginalPrice": 0,
@@ -4947,7 +4947,7 @@
           "Name": "俏蘿莉·兔兔仙子",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 20,
@@ -5989,7 +5989,7 @@
           "Name": "異能覺醒·王之哈莫",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 20,
@@ -6774,7 +6774,7 @@
           "Name": "獅心王·格勞瑞",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 35,
@@ -7337,7 +7337,7 @@
           "Name": "終焉頌歌·天啟星魂",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 30,
@@ -7368,7 +7368,7 @@
           "Name": "盜月假面·坦普瑞",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 40,
@@ -7507,7 +7507,7 @@
           "Name": "真相推定·未明",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 40,
@@ -8783,7 +8783,7 @@
           ],
           "Batch": 1,
           "CardPrice": 0,
-          "DiamondPrice": 58,
+          "DiamondPrice": 398,
           "ID": 577,
           "MonID": 3045,
           "OriginalPrice": 0,
@@ -9924,7 +9924,7 @@
           "Name": "說書者·迪斯博德",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 30,
@@ -10458,7 +10458,7 @@
           "Name": "熔爐·古代巨型機器人",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 50,
@@ -10474,7 +10474,7 @@
           "Name": "灰夢旅人·無燼",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 40,
@@ -10763,7 +10763,7 @@
           "Name": "月中霜·蒼月影",
           "Show": [
             3,
-            36
+            34
           ],
           "Batch": 35,
           "CardPrice": 40,
@@ -10949,7 +10949,7 @@
           ],
           "Batch": 1,
           "CardPrice": 0,
-          "DiamondPrice": 58,
+          "DiamondPrice": 398,
           "ID": 719,
           "MonID": 4647,
           "OriginalPrice": 0,
@@ -10964,7 +10964,7 @@
           ],
           "Batch": 1,
           "CardPrice": 0,
-          "DiamondPrice": 58,
+          "DiamondPrice": 398,
           "ID": 720,
           "MonID": 4648,
           "OriginalPrice": 0,
@@ -10979,7 +10979,7 @@
           ],
           "Batch": 1,
           "CardPrice": 0,
-          "DiamondPrice": 58,
+          "DiamondPrice": 398,
           "ID": 721,
           "MonID": 4649,
           "OriginalPrice": 0,

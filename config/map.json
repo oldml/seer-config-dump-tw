@@ -131,7 +131,7 @@
       "WildBossID": null,
       "WildBossPoint": null,
       "WildBossWeight": null,
-      "enterMap": 0,
+      "enterMap": 1,
       "GroupID": 10103,
       "id": 2004,
       "MapRatio": 0,
@@ -3198,7 +3198,7 @@
     {
       "DeviceID": "",
       "Ename": "Destination Reached",
-      "name": "貝里斯廣場",
+      "name": "貝裡斯廣場",
       "notes": "",
       "sound": "BGM_10065",
       "NPCID": null,
@@ -16742,7 +16742,7 @@
       "WildBossID": null,
       "WildBossPoint": null,
       "WildBossWeight": null,
-      "enterMap": 1,
+      "enterMap": 0,
       "GroupID": 10103,
       "id": 2161,
       "MapRatio": 1,
@@ -17220,20 +17220,40 @@
     {
       "DeviceID": "",
       "Ename": "Destination Reached",
-      "name": "0807場景佔位",
-      "notes": "",
-      "sound": "1",
-      "NPCID": null,
-      "NPCXYZ": null,
+      "name": "靈龜之淵",
+      "notes": "活動場景",
+      "sound": "BGM_438",
+      "NPCID": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312
+      ],
+      "NPCXYZ": [
+        250,
+        265,
+        270,
+        350,
+        410,
+        410,
+        735,
+        410,
+        880,
+        350,
+        900,
+        265
+      ],
       "PlayerXYZ": [
-        650,
-        440
+        470,
+        390
       ],
       "WildBossID": null,
       "WildBossPoint": null,
       "WildBossWeight": null,
       "enterMap": 0,
-      "GroupID": 0,
+      "GroupID": 20113,
       "id": 2177,
       "MapRatio": 1,
       "pic": 2177
@@ -17241,20 +17261,41 @@
     {
       "DeviceID": "",
       "Ename": "Destination Reached",
-      "name": "β場景佔位",
-      "notes": "",
-      "sound": "1",
+      "name": "靈龜之淵",
+      "notes": "真實場景",
+      "sound": "BGM_438",
       "NPCID": null,
       "NPCXYZ": null,
       "PlayerXYZ": [
-        467,
-        404
+        470,
+        390
       ],
-      "WildBossID": null,
-      "WildBossPoint": null,
+      "WildBossID": [
+        3598
+      ],
+      "WildBossPoint": [
+        290,
+        300,
+        360,
+        230,
+        440,
+        210,
+        540,
+        210,
+        590,
+        320,
+        670,
+        270,
+        610,
+        330,
+        560,
+        350,
+        410,
+        350
+      ],
       "WildBossWeight": null,
       "enterMap": 0,
-      "GroupID": 0,
+      "GroupID": 20113,
       "id": 2178,
       "MapRatio": 1,
       "pic": 2178
@@ -17325,6 +17366,74 @@
       "id": 2180,
       "MapRatio": 1,
       "pic": 2180
+    },
+    {
+      "DeviceID": "",
+      "Ename": "Destination Reached",
+      "name": "阿爾法星溶洞",
+      "notes": "劇情場景",
+      "sound": "BGM_851",
+      "NPCID": null,
+      "NPCXYZ": null,
+      "PlayerXYZ": [
+        225,
+        400
+      ],
+      "WildBossID": null,
+      "WildBossPoint": null,
+      "WildBossWeight": null,
+      "enterMap": 0,
+      "GroupID": 0,
+      "id": 2181,
+      "MapRatio": 1,
+      "pic": 2181
+    },
+    {
+      "DeviceID": "",
+      "Ename": "Destination Reached",
+      "name": "阿爾法星溶洞",
+      "notes": "真實場景",
+      "sound": "BGM_851",
+      "NPCID": null,
+      "NPCXYZ": null,
+      "PlayerXYZ": [
+        225,
+        400
+      ],
+      "WildBossID": null,
+      "WildBossPoint": null,
+      "WildBossWeight": null,
+      "enterMap": 0,
+      "GroupID": 20106,
+      "id": 2182,
+      "MapRatio": 1,
+      "pic": 2182
+    },
+    {
+      "DeviceID": "",
+      "Ename": "Destination Reached",
+      "name": "塞西利亞花海",
+      "notes": "真實場景",
+      "sound": "BGM_852",
+      "NPCID": [
+        306
+      ],
+      "NPCXYZ": [
+        500,
+        330
+      ],
+      "PlayerXYZ": [
+        220,
+        400
+      ],
+      "WildBossID": null,
+      "WildBossPoint": null,
+      "WildBossWeight": null,
+      "enterMap": 0,
+      "GroupID": 20108,
+      "id": 2183,
+      "MapRatio": 1,
+      "pic": 2183
     }
   ]
 }

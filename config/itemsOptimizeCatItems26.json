@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "Name": "聖靈VS混沌系列刻印自選禮盒",
+      "catID": 26,
+      "ID": 2600073,
+      "Max": 99,
+      "purpose": 1,
+      "Rarity": 0,
+      "Sort": 35,
+      "UseMax": 1,
+      "wd": 1
+    },
+    {
+      "Name": "星際禮盒",
+      "catID": 26,
+      "ID": 2600072,
+      "Max": 99999,
+      "purpose": 1,
+      "Rarity": 0,
+      "Sort": 35,
+      "UseMax": 99,
+      "wd": 1
+    },
+    {
+      "Name": "夢境禮盒",
+      "catID": 26,
+      "ID": 2600071,
+      "Max": 99,
+      "purpose": 1,
+      "Rarity": 5,
+      "Sort": 35,
+      "UseMax": 1,
+      "wd": 1
+    },
+    {
+      "Name": "奇見禮遇",
+      "catID": 26,
+      "ID": 2600070,
+      "Max": 99,
+      "purpose": 1,
+      "Rarity": 0,
+      "Sort": 35,
+      "UseMax": 99,
+      "wd": 1
+    },
+    {
       "Name": "星際禮盒",
       "catID": 26,
       "ID": 2600069,
@@ -173,7 +217,7 @@
       "purpose": 1,
       "Rarity": 5,
       "Sort": 35,
-      "UseMax": 99,
+      "UseMax": 1,
       "wd": 1
     },
     {
@@ -184,7 +228,7 @@
       "purpose": 1,
       "Rarity": 5,
       "Sort": 35,
-      "UseMax": 99,
+      "UseMax": 1,
       "wd": 1
     },
     {

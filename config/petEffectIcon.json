@@ -209,7 +209,7 @@
       "petid": 3388
     },
     {
-      "Desc": "<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>對手每處於1種能力提升狀態，自身當回合攻擊<color=#64F9FA>附加</color>65點<b>固定傷害</b>\r\n<indent=32><sprite=4><indent=48>對手不處於能力提升狀態，則當回合自身攻擊<b>先制</b>+1並且攻擊有對手體力百分比的概率<color=#64F9FA>使對手麻痺</color>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果（每場戰鬥限1次）：\r\n<indent=16><sprite=3><indent=32>戰鬥階段結束時若自身體力低於對手同時低於自身最大體力的1/3，則：\r\n<indent=32><sprite=4><indent=48><color=#64F9FA>回復</color>自身所有體力\r\n<indent=32><sprite=4><indent=48><color=#64F9FA>解除</color>自身<b>能力下降</b>及<b>異常狀態</b>並<color=#64F9FA>消除</color>對手<b>回合類效果</b>和<b>護盾效果</b>\r\n<indent=32><sprite=4><indent=48>自身下3次技能<b>先制</b>+3且造成的攻擊<color=#64F9FA>傷害翻倍</color>（下場保留）",
+      "Desc": "<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>對手每處於1種能力提升狀態，自身當回合攻擊<color=#64F9FA>附加</color>65點<b>固定傷害</b>\r\n<indent=32><sprite=4><indent=48>對手不處於能力提升狀態，則當回合自身攻擊<b>先制</b>+1並且攻擊有對手體力百分比的概率<color=#64F9FA>使對手麻痺</color>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果（每場戰鬥限1次）：\r\n<indent=16><sprite=3><indent=32>戰鬥階段結束時若自身體力低於對手同時低於自身最大體力的1/3，則：\r\n<indent=32><sprite=4><indent=48><color=#64F9FA>恢復</color>自身全部體力\r\n<indent=32><sprite=4><indent=48><color=#64F9FA>解除</color>自身<b>能力下降</b>及<b>異常狀態</b>並<color=#64F9FA>消除</color>對手<b>回合類效果</b>和<b>護盾效果</b>\r\n<indent=32><sprite=4><indent=48>自身下3次技能<b>先制</b>+3且造成的攻擊<color=#64F9FA>傷害翻倍</color>（下場保留）",
       "affectedBoss": 0,
       "effecticonid": 718,
       "id": 27,
@@ -897,7 +897,7 @@
       "petid": 3636
     },
     {
-      "Desc": "<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>令自身防禦+1、特防+1、速度+1\r\n<indent=32><sprite=4><indent=48>令對手防禦-1、特防-1、速度-1\r\n\r\n<indent=0><sprite=0><indent=16>受擊額外效果：\r\n<indent=16><sprite=3><indent=32>自身受到的攻擊傷害大於350則<color=#64F9FA>恢復</color><b>自身所有體力</b>\r\n<indent=16><sprite=3><indent=32>自身受到的攻擊傷害小於350則<color=#64F9FA>反彈</color>給對手造成傷害50%的<b>固定傷害</b>",
+      "Desc": "<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>令自身防禦+1、特防+1、速度+1\r\n<indent=32><sprite=4><indent=48>令對手防禦-1、特防-1、速度-1\r\n\r\n<indent=0><sprite=0><indent=16>受擊額外效果：\r\n<indent=16><sprite=3><indent=32>自身受到的攻擊傷害大於350則<color=#64F9FA>恢復</color><b>自身全部體力</b>\r\n<indent=16><sprite=3><indent=32>自身受到的攻擊傷害小於350則<color=#64F9FA>反彈</color>給對手造成傷害50%的<b>固定傷害</b>",
       "affectedBoss": 0,
       "effecticonid": 928,
       "id": 113,
@@ -905,7 +905,7 @@
       "petid": 3637
     },
     {
-      "Desc": "<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>令自身防禦+1、特防+1、速度+1\r\n<indent=32><sprite=4><indent=48>令對手防禦-1、特防-1、速度-1\r\n\r\n<indent=0><sprite=0><indent=16>受擊額外效果：\r\n<indent=16><sprite=3><indent=32>自身受到的攻擊傷害大於340則<color=#64F9FA>恢復</color><b>自身所有體力</b>\r\n<indent=16><sprite=3><indent=32>自身受到的攻擊傷害小於340則<color=#64F9FA>反彈</color>給對手造成傷害50%的<b>固定傷害</b>",
+      "Desc": "<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>令自身防禦+1、特防+1、速度+1\r\n<indent=32><sprite=4><indent=48>令對手防禦-1、特防-1、速度-1\r\n\r\n<indent=0><sprite=0><indent=16>受擊額外效果：\r\n<indent=16><sprite=3><indent=32>自身受到的攻擊傷害大於340則<color=#64F9FA>恢復</color><b>自身全部體力</b>\r\n<indent=16><sprite=3><indent=32>自身受到的攻擊傷害小於340則<color=#64F9FA>反彈</color>給對手造成傷害50%的<b>固定傷害</b>",
       "affectedBoss": 0,
       "effecticonid": 1474,
       "id": 114,
@@ -3209,7 +3209,7 @@
       "petid": 3917
     },
     {
-      "Desc": "<indent=0><sprite=0><indent=16>登場效果：\r\n<indent=16><sprite=3><indent=32>首次登場首回合造成的<b>攻擊傷害</b><color=#64F9FA>提升</color>100%\r\n\r\n<indent=0><sprite=0><indent=16>觸發效果：\r\n<indent=16><sprite=3><indent=32>每逢第3回合，露希安會獲得海洋的庇護：\r\n<indent=32><sprite=4><indent=48>當回合對手使用攻擊技能則將受到的<b>攻擊傷害</b><color=#64F9FA>轉化</color>為體力恢復\r\n<indent=32><sprite=4><indent=48>當回合對手未使用攻擊技能則自身下回合造成的<b>攻擊傷害</b><color=#64F9FA>提升</color>100%",
+      "Desc": "<indent=0><sprite=0><indent=16>登場效果：\r\n<indent=16><sprite=3><indent=32>首次登場首回合造成的<b>攻擊傷害</b><color=#64F9FA>提升</color>100%\r\n\r\n<indent=0><sprite=0><indent=16>觸發效果：\r\n<indent=16><sprite=3><indent=32>每逢第3回合，露希安會獲得海洋的保護：\r\n<indent=32><sprite=4><indent=48>當回合對手使用攻擊技能則將受到的<b>攻擊傷害</b><color=#64F9FA>轉化</color>為體力恢復\r\n<indent=32><sprite=4><indent=48>當回合對手未使用攻擊技能則自身下回合造成的<b>攻擊傷害</b><color=#64F9FA>提升</color>100%",
       "affectedBoss": 1,
       "effecticonid": 1184,
       "id": 402,
@@ -3593,7 +3593,7 @@
       "petid": 3959
     },
     {
-      "Desc": "<indent=0><sprite=0><indent=16>攻擊技能額外效果：\r\n<indent=16><sprite=3><indent=32>自身所有攻擊<color=#64F9FA>無視</color>對手雙防<b>能力提升狀態</b>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果：\r\n<indent=16><sprite=3><indent=32>根據每月的不同日期，自身獲得以下效果：\r\n<indent=32><sprite=4><indent=48>每月的5日冠絕火龍神力爆發：自身在戰鬥中攻擊值增加200點\r\n<indent=32><sprite=4><indent=48>每月的10日冠絕飛龍神力爆發：自身在戰鬥中速度值增加100點\r\n<indent=32><sprite=4><indent=48>每月的15日冠絕巖龍神力爆發：自身在戰鬥中雙防值增加100點\r\n<indent=32><sprite=4><indent=48>每月的20日冠絕冰龍神力爆發：自身在戰鬥中體力值增加400點",
+      "Desc": "<indent=0><sprite=0><indent=16>攻擊技能額外效果：\r\n<indent=16><sprite=3><indent=32>自身所有攻擊<color=#64F9FA>無視</color>對手雙防<b>能力提升狀態</b>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果：\r\n<indent=16><sprite=3><indent=32>根據每月的不同日期，自身獲得以下效果：\r\n<indent=32><sprite=4><indent=48>每月的5日冠絕火龍之力爆發：自身在戰鬥中攻擊值增加200點\r\n<indent=32><sprite=4><indent=48>每月的10日冠絕飛龍之力爆發：自身在戰鬥中速度值增加100點\r\n<indent=32><sprite=4><indent=48>每月的15日冠絕巖龍之力爆發：自身在戰鬥中雙防值增加100點\r\n<indent=32><sprite=4><indent=48>每月的20日冠絕冰龍之力爆發：自身在戰鬥中體力值增加400點",
       "affectedBoss": 1,
       "effecticonid": 1225,
       "id": 450,
@@ -7473,7 +7473,7 @@
       "petid": 4523
     },
     {
-      "Desc": "<indent=0><sprite=0><indent=16>常駐效果：\r\n<indent=16><sprite=3><indent=32>孫悟空天生<color=#64F9FA>免疫</color><b>能力下降狀態</b>與<b>焚燼、燒傷狀態</b>\r\n\r\n<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>若對手體力高於最大體力的1/2則當回合自身造成的<b>攻擊傷害</b><color=#64F9FA>提升</color>50%，攻擊技能打出致命一擊時效果提升至100%\r\n<indent=32><sprite=4><indent=48>若對手體力低於最大體力的1/2則所有技能<b>先制</b>+1且<color=#64F9FA>附加</color>對手最大體力1/3的<b>百分比傷害</b>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果（每場戰鬥限1次）：\r\n<indent=16><sprite=3><indent=32>回合開始時若孫悟空處於異常狀態且體力低於最大體力的1/2，則觸發<color=#FFF779>法天象地</color>\r\n\r\n<indent=0><sprite=5><indent=15>法天象地：\r\n<indent=16><sprite=6><indent=32>觸發時<color=#64F9FA>重置</color>自身的<b>體力值、PP值、所處異常狀態</b>\r\n<indent=16><sprite=6><indent=32>3回合內（含當回合及下2回合）自身<color=#64F9FA>免疫</color><b>異常狀態</b>、所有技能<b>先制</b>+1且必定<color=#64F9FA>打出致命一擊</color>",
+      "Desc": "<indent=0><sprite=0><indent=16>常駐效果：\r\n<indent=16><sprite=3><indent=32>孫悟空天生<color=#64F9FA>免疫</color><b>能力下降狀態</b>與<b>焚燼、燒傷狀態</b>\r\n\r\n<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>若對手體力高於最大體力的1/2則當回合自身造成的<b>攻擊傷害</b><color=#64F9FA>提升</color>50%，攻擊技能打出致命一擊時效果提升至100%\r\n<indent=32><sprite=4><indent=48>若對手體力低於最大體力的1/2則所有技能<b>先制</b>+1且<color=#64F9FA>附加</color>對手最大體力1/3的<b>百分比傷害</b>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果（每場戰鬥限1次）：\r\n<indent=16><sprite=3><indent=32>回合開始時若孫悟空處於異常狀態且體力低於最大體力的1/2，則觸發<color=#FFF779>法天象地·聖</color>\r\n\r\n<indent=0><sprite=5><indent=15>法天象地·聖：\r\n<indent=16><sprite=6><indent=32>觸發時<color=#64F9FA>重置</color>自身的<b>體力值、PP值、所處異常狀態</b>\r\n<indent=16><sprite=6><indent=32>3回合內（含當回合及下2回合）自身<color=#64F9FA>免疫</color><b>異常狀態</b>、所有技能<b>先制</b>+1且必定<color=#64F9FA>打出致命一擊</color>",
       "affectedBoss": 0,
       "effecticonid": 1738,
       "id": 935,
@@ -7481,7 +7481,7 @@
       "petid": 4524
     },
     {
-      "Desc": "<indent=0><sprite=0><indent=16>常駐效果：\r\n<indent=16><sprite=3><indent=32>二郎神所有技能<color=#64F9FA>必定命中</color>且造成攻擊傷害後<color=#64F9FA>恢復</color>傷害值等量的<b>體力</b>\r\n<indent=32><sprite=4><indent=48>若恢復的體力值為0則100%<color=#64F9FA>令對手害怕</color>\r\n\r\n<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>若自身不處於能力提升狀態則當回合自身攻擊值額外提升對手防禦值等量的數值，提升的部分不受能力提升、下降影響\r\n<indent=32><sprite=4><indent=48>若自身處於能力提升則當回合對手<b>屬性技能</b><color=#64F9FA>無效</color>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果（每場戰鬥限1次）：\r\n<indent=16><sprite=3><indent=32>自身擊敗對手時觸發<color=#FFF779>法天象地</color>\r\n\r\n<indent=0><sprite=5><indent=15>法天象地：\r\n<indent=16><sprite=6><indent=32>觸發時<color=#64F9FA>重置</color>自身的<b>體力值、PP值、所處異常狀態</b>\r\n<indent=16><sprite=6><indent=32>3回合內（含當回合及下2回合）自身<color=#64F9FA>免疫</color><b>異常狀態</b>、所有技能<b>先制+1且攻擊技能使用後<color=#64F9FA>吸取</color>對手300點<b>體力</b>",
+      "Desc": "<indent=0><sprite=0><indent=16>常駐效果：\r\n<indent=16><sprite=3><indent=32>二郎神所有技能<color=#64F9FA>必定命中</color>且造成攻擊傷害後<color=#64F9FA>恢復</color>傷害值等量的<b>體力</b>\r\n<indent=32><sprite=4><indent=48>若恢復的體力值為0則100%<color=#64F9FA>令對手害怕</color>\r\n\r\n<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>若自身不處於能力提升狀態則當回合自身攻擊值額外提升對手防禦值等量的數值，提升的部分不受能力提升、下降影響\r\n<indent=32><sprite=4><indent=48>若自身處於能力提升則當回合對手<b>屬性技能</b><color=#64F9FA>無效</color>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果（每場戰鬥限1次）：\r\n<indent=16><sprite=3><indent=32>自身擊敗對手時觸發<color=#FFF779>法天象地·君</color>\r\n\r\n<indent=0><sprite=5><indent=15>法天象地·君：\r\n<indent=16><sprite=6><indent=32>觸發時<color=#64F9FA>重置</color>自身的<b>體力值、PP值、所處異常狀態</b>\r\n<indent=16><sprite=6><indent=32>3回合內（含當回合及下2回合）自身<color=#64F9FA>免疫</color><b>異常狀態</b>、所有技能<b>先制+1且攻擊技能使用後<color=#64F9FA>吸取</color>對手300點<b>體力</b>",
       "affectedBoss": 0,
       "effecticonid": 1739,
       "id": 936,
@@ -7489,7 +7489,7 @@
       "petid": 4525
     },
     {
-      "Desc": "<indent=0><sprite=0><indent=16>常駐效果：\r\n<indent=16><sprite=3><indent=32>二郎神所有技能<color=#64F9FA>必定命中</color>且造成攻擊傷害後<color=#64F9FA>恢復</color>傷害值等量的<b>體力</b>\r\n<indent=32><sprite=4><indent=48>若恢復的體力值不大於0則100%<color=#64F9FA>令對手害怕</color>，未觸發則本場戰鬥內上述閾值提升100點，最高300點\r\n<indent=32><sprite=4><sprite=4><indent=64>首次達到300點時自身<color=#64F9FA>全屬性+1</color>並觸發<color=#FFF779>法天象地</color>\r\n\r\n<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>若自身不處於能力提升狀態則當回合自身攻擊值額外提升對手防禦值等量的數值，提升的部分不受能力提升、下降影響\r\n<indent=32><sprite=4><indent=48>若自身處於能力提升則當回合對手<b>屬性技能</b><color=#64F9FA>無效</color>，無效成功則令對手此技能<b>PP值</b><color=#64F9FA>歸0</color>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果（每場戰鬥限1次）：\r\n<indent=16><sprite=3><indent=32>自身擊敗對手時觸發<color=#FFF779>法天象地</color>\r\n\r\n<indent=0><sprite=5><indent=15>法天象地：\r\n<indent=16><sprite=6><indent=32>觸發時<color=#64F9FA>重置</color>自身的<b>體力值、PP值、所處異常狀態</b>\r\n<indent=16><sprite=6><indent=32>3回合內（含當回合及下2回合）自身<color=#64F9FA>免疫</color><b>異常狀態</b>、所有技能<b>先制+1且攻擊技能使用後<color=#64F9FA>吸取</color>對手300點<b>體力</b>",
+      "Desc": "<indent=0><sprite=0><indent=16>常駐效果：\r\n<indent=16><sprite=3><indent=32>二郎神所有技能<color=#64F9FA>必定命中</color>且造成攻擊傷害後<color=#64F9FA>恢復</color>傷害值等量的<b>體力</b>\r\n<indent=32><sprite=4><indent=48>若恢復的體力值不大於0則100%<color=#64F9FA>令對手害怕</color>，未觸發則本場戰鬥內上述閾值提升100點，最高300點\r\n<indent=32><sprite=4><sprite=4><indent=64>首次達到300點時自身<color=#64F9FA>全屬性+1</color>並觸發<color=#FFF779>法天象地·君</color>\r\n\r\n<indent=0><sprite=0><indent=16>回合開始效果：\r\n<indent=16><sprite=3><indent=32>回合開始時：\r\n<indent=32><sprite=4><indent=48>若自身不處於能力提升狀態則當回合自身攻擊值額外提升對手防禦值等量的數值，提升的部分不受能力提升、下降影響\r\n<indent=32><sprite=4><indent=48>若自身處於能力提升則當回合對手<b>屬性技能</b><color=#64F9FA>無效</color>，無效成功則令對手此技能<b>PP值</b><color=#64F9FA>歸0</color>\r\n\r\n<indent=0><sprite=0><indent=16>限定效果（每場戰鬥限1次）：\r\n<indent=16><sprite=3><indent=32>自身擊敗對手時觸發<color=#FFF779>法天象地·君</color>\r\n\r\n<indent=0><sprite=5><indent=15>法天象地·君：\r\n<indent=16><sprite=6><indent=32>觸發時<color=#64F9FA>重置</color>自身的<b>體力值、PP值、所處異常狀態</b>\r\n<indent=16><sprite=6><indent=32>3回合內（含當回合及下2回合）自身<color=#64F9FA>免疫</color><b>異常狀態</b>、所有技能<b>先制+1且攻擊技能使用後<color=#64F9FA>吸取</color>對手300點<b>體力</b>",
       "affectedBoss": 0,
       "effecticonid": 1939,
       "id": 937,

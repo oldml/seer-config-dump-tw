@@ -31,6 +31,18 @@
       "id": 5
     },
     {
+      "des": "商店開始階段觸發對應效果",
+      "name": "生長",
+      "resourceName": "effectIcon_7",
+      "id": 7
+    },
+    {
+      "des": "冰系精靈達成條件後增加層數，達到指定層數後觸發對應效果",
+      "name": "寒潮",
+      "resourceName": "effectIcon_8",
+      "id": 8
+    },
+    {
       "des": "對方精靈必須優先攻擊帶有嘲諷的精靈",
       "name": "嘲諷",
       "resourceName": "effectIcon_11",
@@ -47,6 +59,18 @@
       "name": "吸附",
       "resourceName": "",
       "id": 13
+    },
+    {
+      "des": "攻擊前與己方下一個沒有凍傷的精靈交換位置，並由該精靈發動攻擊",
+      "name": "凍傷",
+      "resourceName": "effectIcon_13",
+      "id": 14
+    },
+    {
+      "des": "下個攻擊輪次無法行動",
+      "name": "冰封",
+      "resourceName": "effectIcon_14",
+      "id": 15
     }
   ]
 }

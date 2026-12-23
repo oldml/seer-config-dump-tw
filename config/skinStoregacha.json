@@ -1,44 +1,44 @@
 {
   "data": [
     {
-      "Des": "直售598",
-      "Name": "文明之懺·尤納斯",
-      "DiamondPrice": 138,
+      "Des": "直售300",
+      "Name": "睥睨萬物·嬴政",
+      "DiamondPrice": 300,
       "id": 1,
-      "item_id": 1728211,
-      "MonID": 4717,
-      "ProductId": 262540,
-      "SkinID": 692
+      "item_id": 1728420,
+      "MonID": 4468,
+      "ProductId": 262716,
+      "SkinID": 518
     },
     {
-      "Des": "直售498",
-      "Name": "黑日之災·尤納斯",
-      "DiamondPrice": 78,
+      "Des": "直售150",
+      "Name": "寶象靈尊",
+      "DiamondPrice": 150,
       "id": 2,
-      "item_id": 1728212,
-      "MonID": 4717,
-      "ProductId": 262541,
-      "SkinID": 732
+      "item_id": 1728421,
+      "MonID": 4002,
+      "ProductId": 262717,
+      "SkinID": 444
+    },
+    {
+      "Des": "直售398",
+      "Name": "獸靈鎮煞·御象靈尊",
+      "DiamondPrice": 398,
+      "id": 3,
+      "item_id": 1728429,
+      "MonID": 4002,
+      "ProductId": 262720,
+      "SkinID": 357
     },
     {
       "Des": "直售198",
-      "Name": "怪盜氣球·尤納斯",
-      "DiamondPrice": 58,
-      "id": 3,
-      "item_id": 1728213,
-      "MonID": 4717,
-      "ProductId": 262542,
-      "SkinID": 815
-    },
-    {
-      "Des": "直售498",
-      "Name": "滄浪龍吟·趙雲",
-      "DiamondPrice": 98,
+      "Name": "災厄萌妃",
+      "DiamondPrice": 198,
       "id": 4,
-      "item_id": 1728214,
-      "MonID": 4421,
-      "ProductId": 262543,
-      "SkinID": 748
+      "item_id": 1728422,
+      "MonID": 3396,
+      "ProductId": 262718,
+      "SkinID": 334
     }
   ]
 }

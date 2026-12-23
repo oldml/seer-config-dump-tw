@@ -1,0 +1,2109 @@
+{
+  "data": [
+    {
+      "word": "平凡",
+      "id": 101,
+      "wordtype": 1
+    },
+    {
+      "word": "興奮",
+      "id": 102,
+      "wordtype": 1
+    },
+    {
+      "word": "前所未有",
+      "id": 103,
+      "wordtype": 1
+    },
+    {
+      "word": "勇敢",
+      "id": 104,
+      "wordtype": 1
+    },
+    {
+      "word": "開心",
+      "id": 105,
+      "wordtype": 1
+    },
+    {
+      "word": "詭異",
+      "id": 106,
+      "wordtype": 1
+    },
+    {
+      "word": "危險",
+      "id": 107,
+      "wordtype": 1
+    },
+    {
+      "word": "弱小",
+      "id": 108,
+      "wordtype": 1
+    },
+    {
+      "word": "可愛",
+      "id": 109,
+      "wordtype": 1
+    },
+    {
+      "word": "怪怪",
+      "id": 110,
+      "wordtype": 1
+    },
+    {
+      "word": "專業",
+      "id": 111,
+      "wordtype": 1
+    },
+    {
+      "word": "無聊",
+      "id": 112,
+      "wordtype": 1
+    },
+    {
+      "word": "瘋狂",
+      "id": 113,
+      "wordtype": 1
+    },
+    {
+      "word": "帥氣",
+      "id": 114,
+      "wordtype": 1
+    },
+    {
+      "word": "一片狼藉",
+      "id": 115,
+      "wordtype": 1
+    },
+    {
+      "word": "  厲害",
+      "id": 116,
+      "wordtype": 1
+    },
+    {
+      "word": "  閃亮",
+      "id": 117,
+      "wordtype": 1
+    },
+    {
+      "word": "  神秘",
+      "id": 118,
+      "wordtype": 1
+    },
+    {
+      "word": "  老實",
+      "id": 119,
+      "wordtype": 1
+    },
+    {
+      "word": "  冷颼颼",
+      "id": 120,
+      "wordtype": 1
+    },
+    {
+      "word": "邪惡",
+      "id": 121,
+      "wordtype": 1
+    },
+    {
+      "word": "天翻地覆",
+      "id": 122,
+      "wordtype": 1
+    },
+    {
+      "word": "正義",
+      "id": 123,
+      "wordtype": 1
+    },
+    {
+      "word": "愚蠢",
+      "id": 124,
+      "wordtype": 1
+    },
+    {
+      "word": "笨拙",
+      "id": 125,
+      "wordtype": 1
+    },
+    {
+      "word": "呆萌",
+      "id": 126,
+      "wordtype": 1
+    },
+    {
+      "word": "憨厚",
+      "id": 127,
+      "wordtype": 1
+    },
+    {
+      "word": "滑稽",
+      "id": 128,
+      "wordtype": 1
+    },
+    {
+      "word": "荒唐",
+      "id": 129,
+      "wordtype": 1
+    },
+    {
+      "word": "離譜",
+      "id": 130,
+      "wordtype": 1
+    },
+    {
+      "word": "搞笑",
+      "id": 131,
+      "wordtype": 1
+    },
+    {
+      "word": "迷糊",
+      "id": 132,
+      "wordtype": 1
+    },
+    {
+      "word": "慌張",
+      "id": 133,
+      "wordtype": 1
+    },
+    {
+      "word": "史詩級",
+      "id": 134,
+      "wordtype": 1
+    },
+    {
+      "word": "命運般",
+      "id": 135,
+      "wordtype": 1
+    },
+    {
+      "word": "閃閃發光",
+      "id": 136,
+      "wordtype": 1
+    },
+    {
+      "word": "可疑",
+      "id": 137,
+      "wordtype": 1
+    },
+    {
+      "word": "社死",
+      "id": 138,
+      "wordtype": 1
+    },
+    {
+      "word": "夢幻",
+      "id": 139,
+      "wordtype": 1
+    },
+    {
+      "word": "熱血",
+      "id": 140,
+      "wordtype": 1
+    },
+    {
+      "word": "溫柔",
+      "id": 141,
+      "wordtype": 1
+    },
+    {
+      "word": "傲嬌",
+      "id": 142,
+      "wordtype": 1
+    },
+    {
+      "word": "天然呆",
+      "id": 143,
+      "wordtype": 1
+    },
+    {
+      "word": "一本正經",
+      "id": 144,
+      "wordtype": 1
+    },
+    {
+      "word": "離大譜",
+      "id": 145,
+      "wordtype": 1
+    },
+    {
+      "word": "沒救了",
+      "id": 146,
+      "wordtype": 1
+    },
+    {
+      "word": "認真過頭",
+      "id": 147,
+      "wordtype": 1
+    },
+    {
+      "word": "反差感",
+      "id": 148,
+      "wordtype": 1
+    },
+    {
+      "word": "戲劇化",
+      "id": 149,
+      "wordtype": 1
+    },
+    {
+      "word": "高能",
+      "id": 150,
+      "wordtype": 1
+    },
+    {
+      "word": "中二",
+      "id": 151,
+      "wordtype": 1
+    },
+    {
+      "word": "可靠",
+      "id": 152,
+      "wordtype": 1
+    },
+    {
+      "word": "嘴硬",
+      "id": 153,
+      "wordtype": 1
+    },
+    {
+      "word": "閃耀",
+      "id": 154,
+      "wordtype": 1
+    },
+    {
+      "word": "篤定",
+      "id": 155,
+      "wordtype": 1
+    },
+    {
+      "word": "笨拙可愛",
+      "id": 156,
+      "wordtype": 1
+    },
+    {
+      "word": "神展開",
+      "id": 157,
+      "wordtype": 1
+    },
+    {
+      "word": "尷尬而不失禮貌",
+      "id": 158,
+      "wordtype": 1
+    },
+    {
+      "word": "浪漫",
+      "id": 159,
+      "wordtype": 1
+    },
+    {
+      "word": "懸疑",
+      "id": 160,
+      "wordtype": 1
+    },
+    {
+      "word": "青春",
+      "id": 161,
+      "wordtype": 1
+    },
+    {
+      "word": "誇張",
+      "id": 162,
+      "wordtype": 1
+    },
+    {
+      "word": "不靠譜",
+      "id": 163,
+      "wordtype": 1
+    },
+    {
+      "word": "限定版",
+      "id": 164,
+      "wordtype": 1
+    },
+    {
+      "word": "名場面級",
+      "id": 165,
+      "wordtype": 1
+    },
+    {
+      "word": "輕飄飄",
+      "id": 166,
+      "wordtype": 1
+    },
+    {
+      "word": "慢半拍",
+      "id": 167,
+      "wordtype": 1
+    },
+    {
+      "word": "超展開",
+      "id": 168,
+      "wordtype": 1
+    },
+    {
+      "word": "嗎",
+      "id": 201,
+      "wordtype": 2
+    },
+    {
+      "word": "啊",
+      "id": 202,
+      "wordtype": 2
+    },
+    {
+      "word": "呢",
+      "id": 203,
+      "wordtype": 2
+    },
+    {
+      "word": "吧",
+      "id": 204,
+      "wordtype": 2
+    },
+    {
+      "word": "哼",
+      "id": 205,
+      "wordtype": 2
+    },
+    {
+      "word": "哦",
+      "id": 206,
+      "wordtype": 2
+    },
+    {
+      "word": "哈",
+      "id": 207,
+      "wordtype": 2
+    },
+    {
+      "word": "呃",
+      "id": 208,
+      "wordtype": 2
+    },
+    {
+      "word": "哎",
+      "id": 209,
+      "wordtype": 2
+    },
+    {
+      "word": "喲",
+      "id": 210,
+      "wordtype": 2
+    },
+    {
+      "word": "餵",
+      "id": 211,
+      "wordtype": 2
+    },
+    {
+      "word": "咦",
+      "id": 212,
+      "wordtype": 2
+    },
+    {
+      "word": "哇",
+      "id": 213,
+      "wordtype": 2
+    },
+    {
+      "word": "呸",
+      "id": 214,
+      "wordtype": 2
+    },
+    {
+      "word": "噓",
+      "id": 215,
+      "wordtype": 2
+    },
+    {
+      "word": "了",
+      "id": 216,
+      "wordtype": 2
+    },
+    {
+      "word": "等等",
+      "id": 217,
+      "wordtype": 2
+    },
+    {
+      "word": "不是吧",
+      "id": 218,
+      "wordtype": 2
+    },
+    {
+      "word": "真的假的",
+      "id": 219,
+      "wordtype": 2
+    },
+    {
+      "word": "拜託了",
+      "id": 220,
+      "wordtype": 2
+    },
+    {
+      "word": "冷靜",
+      "id": 221,
+      "wordtype": 2
+    },
+    {
+      "word": "聽我說",
+      "id": 222,
+      "wordtype": 2
+    },
+    {
+      "word": "糟糕",
+      "id": 223,
+      "wordtype": 2
+    },
+    {
+      "word": "完蛋",
+      "id": 224,
+      "wordtype": 2
+    },
+    {
+      "word": "太好了",
+      "id": 225,
+      "wordtype": 2
+    },
+    {
+      "word": "果然如此",
+      "id": 226,
+      "wordtype": 2
+    },
+    {
+      "word": "這不合理",
+      "id": 227,
+      "wordtype": 2
+    },
+    {
+      "word": "問題很大",
+      "id": 228,
+      "wordtype": 2
+    },
+    {
+      "word": "我懂了",
+      "id": 229,
+      "wordtype": 2
+    },
+    {
+      "word": "你聽我解釋",
+      "id": 230,
+      "wordtype": 2
+    },
+    {
+      "word": "先別急",
+      "id": 231,
+      "wordtype": 2
+    },
+    {
+      "word": "別眨眼",
+      "id": 232,
+      "wordtype": 2
+    },
+    {
+      "word": "認真點",
+      "id": 233,
+      "wordtype": 2
+    },
+    {
+      "word": "穩住",
+      "id": 234,
+      "wordtype": 2
+    },
+    {
+      "word": "飛船",
+      "id": 301,
+      "wordtype": 3
+    },
+    {
+      "word": "馬桶",
+      "id": 302,
+      "wordtype": 3
+    },
+    {
+      "word": "電飯煲",
+      "id": 303,
+      "wordtype": 3
+    },
+    {
+      "word": "草蓆",
+      "id": 304,
+      "wordtype": 3
+    },
+    {
+      "word": "晾衣架",
+      "id": 305,
+      "wordtype": 3
+    },
+    {
+      "word": "石頭",
+      "id": 306,
+      "wordtype": 3
+    },
+    {
+      "word": "冰箱",
+      "id": 307,
+      "wordtype": 3
+    },
+    {
+      "word": "箱子",
+      "id": 308,
+      "wordtype": 3
+    },
+    {
+      "word": "地圖",
+      "id": 309,
+      "wordtype": 3
+    },
+    {
+      "word": "鑰匙",
+      "id": 310,
+      "wordtype": 3
+    },
+    {
+      "word": "錘子",
+      "id": 311,
+      "wordtype": 3
+    },
+    {
+      "word": "晶片",
+      "id": 312,
+      "wordtype": 3
+    },
+    {
+      "word": "石像",
+      "id": 313,
+      "wordtype": 3
+    },
+    {
+      "word": "漢堡",
+      "id": 314,
+      "wordtype": 3
+    },
+    {
+      "word": "披薩",
+      "id": 315,
+      "wordtype": 3
+    },
+    {
+      "word": "泡麵",
+      "id": 316,
+      "wordtype": 3
+    },
+    {
+      "word": "冰淇淋",
+      "id": 317,
+      "wordtype": 3
+    },
+    {
+      "word": "奶茶",
+      "id": 318,
+      "wordtype": 3
+    },
+    {
+      "word": "烤串",
+      "id": 319,
+      "wordtype": 3
+    },
+    {
+      "word": "蛋糕",
+      "id": 320,
+      "wordtype": 3
+    },
+    {
+      "word": "電視機",
+      "id": 321,
+      "wordtype": 3
+    },
+    {
+      "word": "洗衣機",
+      "id": 322,
+      "wordtype": 3
+    },
+    {
+      "word": "微波爐",
+      "id": 323,
+      "wordtype": 3
+    },
+    {
+      "word": "充電器",
+      "id": 324,
+      "wordtype": 3
+    },
+    {
+      "word": "耳機",
+      "id": 325,
+      "wordtype": 3
+    },
+    {
+      "word": "音箱",
+      "id": 326,
+      "wordtype": 3
+    },
+    {
+      "word": "燈泡",
+      "id": 327,
+      "wordtype": 3
+    },
+    {
+      "word": "沙發",
+      "id": 328,
+      "wordtype": 3
+    },
+    {
+      "word": "枕頭",
+      "id": 329,
+      "wordtype": 3
+    },
+    {
+      "word": "拖鞋",
+      "id": 330,
+      "wordtype": 3
+    },
+    {
+      "word": "雨傘",
+      "id": 331,
+      "wordtype": 3
+    },
+    {
+      "word": "保溫杯",
+      "id": 332,
+      "wordtype": 3
+    },
+    {
+      "word": "背包",
+      "id": 333,
+      "wordtype": 3
+    },
+    {
+      "word": "小狗",
+      "id": 334,
+      "wordtype": 3
+    },
+    {
+      "word": "小貓",
+      "id": 335,
+      "wordtype": 3
+    },
+    {
+      "word": "兔子",
+      "id": 336,
+      "wordtype": 3
+    },
+    {
+      "word": "金魚",
+      "id": 337,
+      "wordtype": 3
+    },
+    {
+      "word": "手機",
+      "id": 338,
+      "wordtype": 3
+    },
+    {
+      "word": "床",
+      "id": 339,
+      "wordtype": 3
+    },
+    {
+      "word": "紅色按鈕",
+      "id": 340,
+      "wordtype": 3
+    },
+    {
+      "word": "藍色按鈕",
+      "id": 341,
+      "wordtype": 3
+    },
+    {
+      "word": "舊相機",
+      "id": 342,
+      "wordtype": 3
+    },
+    {
+      "word": "電影票",
+      "id": 343,
+      "wordtype": 3
+    },
+    {
+      "word": "學生證",
+      "id": 344,
+      "wordtype": 3
+    },
+    {
+      "word": "便當盒",
+      "id": 345,
+      "wordtype": 3
+    },
+    {
+      "word": "情書",
+      "id": 347,
+      "wordtype": 3
+    },
+    {
+      "word": "社團申請表",
+      "id": 348,
+      "wordtype": 3
+    },
+    {
+      "word": "遊戲手柄",
+      "id": 349,
+      "wordtype": 3
+    },
+    {
+      "word": "神秘光碟",
+      "id": 350,
+      "wordtype": 3
+    },
+    {
+      "word": "老式收音機",
+      "id": 351,
+      "wordtype": 3
+    },
+    {
+      "word": "車票",
+      "id": 352,
+      "wordtype": 3
+    },
+    {
+      "word": "懷表",
+      "id": 353,
+      "wordtype": 3
+    },
+    {
+      "word": "奶茶吸管",
+      "id": 354,
+      "wordtype": 3
+    },
+    {
+      "word": "布偶",
+      "id": 355,
+      "wordtype": 3
+    },
+    {
+      "word": "獎盃",
+      "id": 356,
+      "wordtype": 3
+    },
+    {
+      "word": "舞臺麥克風",
+      "id": 357,
+      "wordtype": 3
+    },
+    {
+      "word": "魔法筆記本",
+      "id": 358,
+      "wordtype": 3
+    },
+    {
+      "word": "自動販賣機",
+      "id": 359,
+      "wordtype": 3
+    },
+    {
+      "word": "導演椅",
+      "id": 360,
+      "wordtype": 3
+    },
+    {
+      "word": "場記板",
+      "id": 361,
+      "wordtype": 3
+    },
+    {
+      "word": "補光燈",
+      "id": 362,
+      "wordtype": 3
+    },
+    {
+      "word": "假鬍子",
+      "id": 363,
+      "wordtype": 3
+    },
+    {
+      "word": "紙皇冠",
+      "id": 364,
+      "wordtype": 3
+    },
+    {
+      "word": "玩具劍",
+      "id": 365,
+      "wordtype": 3
+    },
+    {
+      "word": "空白劇本",
+      "id": 366,
+      "wordtype": 3
+    },
+    {
+      "word": "手寫地圖",
+      "id": 367,
+      "wordtype": 3
+    },
+    {
+      "word": "幸運硬幣",
+      "id": 368,
+      "wordtype": 3
+    },
+    {
+      "word": "櫻花書籤",
+      "id": 369,
+      "wordtype": 3
+    },
+    {
+      "word": "便籤紙",
+      "id": 370,
+      "wordtype": 3
+    },
+    {
+      "word": "社團招牌",
+      "id": 371,
+      "wordtype": 3
+    },
+    {
+      "word": "片尾字幕",
+      "id": 372,
+      "wordtype": 3
+    },
+    {
+      "word": "道具箱",
+      "id": 373,
+      "wordtype": 3
+    },
+    {
+      "word": "應援扇",
+      "id": 374,
+      "wordtype": 3
+    },
+    {
+      "word": "舊校服",
+      "id": 375,
+      "wordtype": 3
+    },
+    {
+      "word": "拍立得",
+      "id": 376,
+      "wordtype": 3
+    },
+    {
+      "word": "擴音器",
+      "id": 377,
+      "wordtype": 3
+    },
+    {
+      "word": "備用臺詞卡",
+      "id": 378,
+      "wordtype": 3
+    },
+    {
+      "word": "閃光發卡",
+      "id": 379,
+      "wordtype": 3
+    },
+    {
+      "word": "炎龍鎧甲，合體",
+      "id": 401,
+      "wordtype": 4
+    },
+    {
+      "word": "帝皇鎧甲，降臨",
+      "id": 402,
+      "wordtype": 4
+    },
+    {
+      "word": "刑天鎧甲，合體",
+      "id": 403,
+      "wordtype": 4
+    },
+    {
+      "word": "賽爾號",
+      "id": 404,
+      "wordtype": 4
+    },
+    {
+      "word": "拿瓦鎧甲，合體",
+      "id": 405,
+      "wordtype": 4
+    },
+    {
+      "word": "真相只有一個",
+      "id": 406,
+      "wordtype": 4
+    },
+    {
+      "word": "像你這麼大的時候",
+      "id": 407,
+      "wordtype": 4
+    },
+    {
+      "word": "哈哈哈哈",
+      "id": 408,
+      "wordtype": 4
+    },
+    {
+      "word": "求求你，求求你",
+      "id": 409,
+      "wordtype": 4
+    },
+    {
+      "word": "全體出擊",
+      "id": 410,
+      "wordtype": 4
+    },
+    {
+      "word": "正義必勝",
+      "id": 411,
+      "wordtype": 4
+    },
+    {
+      "word": "勇往直前",
+      "id": 412,
+      "wordtype": 4
+    },
+    {
+      "word": "加油",
+      "id": 413,
+      "wordtype": 4
+    },
+    {
+      "word": "修羅鎧甲，合體",
+      "id": 414,
+      "wordtype": 4
+    },
+    {
+      "word": "對不起",
+      "id": 415,
+      "wordtype": 4
+    },
+    {
+      "word": "看我的厲害",
+      "id": 416,
+      "wordtype": 4
+    },
+    {
+      "word": "別跑",
+      "id": 417,
+      "wordtype": 4
+    },
+    {
+      "word": "給我站住",
+      "id": 418,
+      "wordtype": 4
+    },
+    {
+      "word": "衝啊",
+      "id": 419,
+      "wordtype": 4
+    },
+    {
+      "word": "幹得漂亮",
+      "id": 420,
+      "wordtype": 4
+    },
+    {
+      "word": "再來一次",
+      "id": 421,
+      "wordtype": 4
+    },
+    {
+      "word": "我不服",
+      "id": 422,
+      "wordtype": 4
+    },
+    {
+      "word": "就這麼定了",
+      "id": 423,
+      "wordtype": 4
+    },
+    {
+      "word": "交給我吧",
+      "id": 424,
+      "wordtype": 4
+    },
+    {
+      "word": "問題不大",
+      "id": 425,
+      "wordtype": 4
+    },
+    {
+      "word": "我會回來的",
+      "id": 426,
+      "wordtype": 4
+    },
+    {
+      "word": "這是最後一招",
+      "id": 427,
+      "wordtype": 4
+    },
+    {
+      "word": "友情就是力量",
+      "id": 428,
+      "wordtype": 4
+    },
+    {
+      "word": "別小看我們的羈絆",
+      "id": 429,
+      "wordtype": 4
+    },
+    {
+      "word": "真相不止一個",
+      "id": 430,
+      "wordtype": 4
+    },
+    {
+      "word": "計劃通",
+      "id": 431,
+      "wordtype": 4
+    },
+    {
+      "word": "今天也要拯救社團",
+      "id": 432,
+      "wordtype": 4
+    },
+    {
+      "word": "放學後見",
+      "id": 433,
+      "wordtype": 4
+    },
+    {
+      "word": "命運開始轉動",
+      "id": 434,
+      "wordtype": 4
+    },
+    {
+      "word": "世界線變了",
+      "id": 435,
+      "wordtype": 4
+    },
+    {
+      "word": "禁止劇透",
+      "id": 436,
+      "wordtype": 4
+    },
+    {
+      "word": "這就是青春",
+      "id": 437,
+      "wordtype": 4
+    },
+    {
+      "word": "全員準備",
+      "id": 438,
+      "wordtype": 4
+    },
+    {
+      "word": "燈光就位",
+      "id": 439,
+      "wordtype": 4
+    },
+    {
+      "word": "選擇權在你手上",
+      "id": 440,
+      "wordtype": 4
+    },
+    {
+      "word": "前方高能",
+      "id": 441,
+      "wordtype": 4
+    },
+    {
+      "word": "請開始你的表演",
+      "id": 442,
+      "wordtype": 4
+    },
+    {
+      "word": "鏡頭不要停",
+      "id": 443,
+      "wordtype": 4
+    },
+    {
+      "word": "社團永不解散",
+      "id": 444,
+      "wordtype": 4
+    },
+    {
+      "word": "主角登場",
+      "id": 446,
+      "wordtype": 4
+    },
+    {
+      "word": "這段保留",
+      "id": 447,
+      "wordtype": 4
+    },
+    {
+      "word": "風向變了",
+      "id": 448,
+      "wordtype": 4
+    },
+    {
+      "word": "名場面來了",
+      "id": 449,
+      "wordtype": 4
+    },
+    {
+      "word": "不要小看便當",
+      "id": 450,
+      "wordtype": 4
+    },
+    {
+      "word": "片尾之後還有彩蛋",
+      "id": 451,
+      "wordtype": 4
+    },
+    {
+      "word": "讓奇蹟加班",
+      "id": 452,
+      "wordtype": 4
+    },
+    {
+      "word": "今天也要元氣滿滿",
+      "id": 453,
+      "wordtype": 4
+    },
+    {
+      "word": "海盜",
+      "id": 501,
+      "wordtype": 5
+    },
+    {
+      "word": "賈斯汀",
+      "id": 502,
+      "wordtype": 5
+    },
+    {
+      "word": "羅傑船長",
+      "id": 503,
+      "wordtype": 5
+    },
+    {
+      "word": "賽爾",
+      "id": 504,
+      "wordtype": 5
+    },
+    {
+      "word": "外星人",
+      "id": 505,
+      "wordtype": 5
+    },
+    {
+      "word": "鄰居",
+      "id": 506,
+      "wordtype": 5
+    },
+    {
+      "word": "帝皇鎧甲",
+      "id": 507,
+      "wordtype": 5
+    },
+    {
+      "word": "炎龍鎧甲",
+      "id": 508,
+      "wordtype": 5
+    },
+    {
+      "word": "刑天鎧甲",
+      "id": 509,
+      "wordtype": 5
+    },
+    {
+      "word": "拿瓦鎧甲",
+      "id": 510,
+      "wordtype": 5
+    },
+    {
+      "word": "修羅鎧甲",
+      "id": 511,
+      "wordtype": 5
+    },
+    {
+      "word": "鋼傀",
+      "id": 514,
+      "wordtype": 5
+    },
+    {
+      "word": "格勞瑞",
+      "id": 515,
+      "wordtype": 5
+    },
+    {
+      "word": "爆破先鋒",
+      "id": 516,
+      "wordtype": 5
+    },
+    {
+      "word": "列奧尼達",
+      "id": 517,
+      "wordtype": 5
+    },
+    {
+      "word": "歐德奈瑞",
+      "id": 518,
+      "wordtype": 5
+    },
+    {
+      "word": "斯摩亞蒂",
+      "id": 519,
+      "wordtype": 5
+    },
+    {
+      "word": "萊因哈特",
+      "id": 520,
+      "wordtype": 5
+    },
+    {
+      "word": "海瑟薇",
+      "id": 521,
+      "wordtype": 5
+    },
+    {
+      "word": "繆斯",
+      "id": 522,
+      "wordtype": 5
+    },
+    {
+      "word": "雷伊",
+      "id": 523,
+      "wordtype": 5
+    },
+    {
+      "word": "布萊克",
+      "id": 524,
+      "wordtype": 5
+    },
+    {
+      "word": "卡修斯",
+      "id": 525,
+      "wordtype": 5
+    },
+    {
+      "word": "機械蓋亞",
+      "id": 526,
+      "wordtype": 5
+    },
+    {
+      "word": "西塔倫",
+      "id": 527,
+      "wordtype": 5
+    },
+    {
+      "word": "逐界蒼星",
+      "id": 528,
+      "wordtype": 5
+    },
+    {
+      "word": "你",
+      "id": 529,
+      "wordtype": 5
+    },
+    {
+      "word": "我",
+      "id": 530,
+      "wordtype": 5
+    },
+    {
+      "word": "他",
+      "id": 531,
+      "wordtype": 5
+    },
+    {
+      "word": "她",
+      "id": 532,
+      "wordtype": 5
+    },
+    {
+      "word": "敵人",
+      "id": 533,
+      "wordtype": 5
+    },
+    {
+      "word": "大媽",
+      "id": 534,
+      "wordtype": 5
+    },
+    {
+      "word": "大叔",
+      "id": 535,
+      "wordtype": 5
+    },
+    {
+      "word": "小妹",
+      "id": 536,
+      "wordtype": 5
+    },
+    {
+      "word": "老弟",
+      "id": 537,
+      "wordtype": 5
+    },
+    {
+      "word": "阿姨",
+      "id": 538,
+      "wordtype": 5
+    },
+    {
+      "word": "大爺",
+      "id": 539,
+      "wordtype": 5
+    },
+    {
+      "word": "保安",
+      "id": 540,
+      "wordtype": 5
+    },
+    {
+      "word": "快遞員",
+      "id": 541,
+      "wordtype": 5
+    },
+    {
+      "word": "外賣小哥",
+      "id": 542,
+      "wordtype": 5
+    },
+    {
+      "word": "同學",
+      "id": 543,
+      "wordtype": 5
+    },
+    {
+      "word": "老闆",
+      "id": 544,
+      "wordtype": 5
+    },
+    {
+      "word": "女人",
+      "id": 545,
+      "wordtype": 5
+    },
+    {
+      "word": "妹妹",
+      "id": 546,
+      "wordtype": 5
+    },
+    {
+      "word": "哥哥",
+      "id": 547,
+      "wordtype": 5
+    },
+    {
+      "word": "老年人",
+      "id": 548,
+      "wordtype": 5
+    },
+    {
+      "word": "路人",
+      "id": 549,
+      "wordtype": 5
+    },
+    {
+      "word": "轉學生",
+      "id": 550,
+      "wordtype": 5
+    },
+    {
+      "word": "青梅竹馬",
+      "id": 551,
+      "wordtype": 5
+    },
+    {
+      "word": "班長",
+      "id": 552,
+      "wordtype": 5
+    },
+    {
+      "word": "社長",
+      "id": 553,
+      "wordtype": 5
+    },
+    {
+      "word": "前輩",
+      "id": 554,
+      "wordtype": 5
+    },
+    {
+      "word": "後輩",
+      "id": 555,
+      "wordtype": 5
+    },
+    {
+      "word": "神秘同桌",
+      "id": 556,
+      "wordtype": 5
+    },
+    {
+      "word": "社團顧問",
+      "id": 557,
+      "wordtype": 5
+    },
+    {
+      "word": "路過的偵探",
+      "id": 558,
+      "wordtype": 5
+    },
+    {
+      "word": "遲到的英雄",
+      "id": 559,
+      "wordtype": 5
+    },
+    {
+      "word": "臨時導演",
+      "id": 560,
+      "wordtype": 5
+    },
+    {
+      "word": "場記",
+      "id": 561,
+      "wordtype": 5
+    },
+    {
+      "word": "替身演員",
+      "id": 562,
+      "wordtype": 5
+    },
+    {
+      "word": "魔法少女",
+      "id": 563,
+      "wordtype": 5
+    },
+    {
+      "word": "謎之轉校生",
+      "id": 564,
+      "wordtype": 5
+    },
+    {
+      "word": "便利店店員",
+      "id": 565,
+      "wordtype": 5
+    },
+    {
+      "word": "車站管理員",
+      "id": 566,
+      "wordtype": 5
+    },
+    {
+      "word": "廣播員",
+      "id": 567,
+      "wordtype": 5
+    },
+    {
+      "word": "天才發明家",
+      "id": 568,
+      "wordtype": 5
+    },
+    {
+      "word": "笨蛋搭檔",
+      "id": 569,
+      "wordtype": 5
+    },
+    {
+      "word": "學生會長",
+      "id": 570,
+      "wordtype": 5
+    },
+    {
+      "word": "攝影師",
+      "id": 571,
+      "wordtype": 5
+    },
+    {
+      "word": "燈光師",
+      "id": 572,
+      "wordtype": 5
+    },
+    {
+      "word": "剪輯師",
+      "id": 573,
+      "wordtype": 5
+    },
+    {
+      "word": "旁白",
+      "id": 574,
+      "wordtype": 5
+    },
+    {
+      "word": "道具管理員",
+      "id": 575,
+      "wordtype": 5
+    },
+    {
+      "word": "文化祭主持人",
+      "id": 576,
+      "wordtype": 5
+    },
+    {
+      "word": "試映觀眾",
+      "id": 577,
+      "wordtype": 5
+    },
+    {
+      "word": "閃爍",
+      "id": 601,
+      "wordtype": 6
+    },
+    {
+      "word": "跳舞",
+      "id": 602,
+      "wordtype": 6
+    },
+    {
+      "word": "旋轉",
+      "id": 603,
+      "wordtype": 6
+    },
+    {
+      "word": "大笑",
+      "id": 604,
+      "wordtype": 6
+    },
+    {
+      "word": "爆炸",
+      "id": 605,
+      "wordtype": 6
+    },
+    {
+      "word": "跑路",
+      "id": 606,
+      "wordtype": 6
+    },
+    {
+      "word": "投降",
+      "id": 607,
+      "wordtype": 6
+    },
+    {
+      "word": "醒來",
+      "id": 608,
+      "wordtype": 6
+    },
+    {
+      "word": "騙",
+      "id": 609,
+      "wordtype": 6
+    },
+    {
+      "word": "打",
+      "id": 610,
+      "wordtype": 6
+    },
+    {
+      "word": "吃",
+      "id": 611,
+      "wordtype": 6
+    },
+    {
+      "word": "喝",
+      "id": 612,
+      "wordtype": 6
+    },
+    {
+      "word": "拿走",
+      "id": 613,
+      "wordtype": 6
+    },
+    {
+      "word": "捲土重來",
+      "id": 614,
+      "wordtype": 6
+    },
+    {
+      "word": "消失",
+      "id": 615,
+      "wordtype": 6
+    },
+    {
+      "word": "守護",
+      "id": 616,
+      "wordtype": 6
+    },
+    {
+      "word": "翻滾",
+      "id": 617,
+      "wordtype": 6
+    },
+    {
+      "word": "衝刺",
+      "id": 618,
+      "wordtype": 6
+    },
+    {
+      "word": "躲閃",
+      "id": 619,
+      "wordtype": 6
+    },
+    {
+      "word": "跳躍",
+      "id": 620,
+      "wordtype": 6
+    },
+    {
+      "word": "召喚",
+      "id": 621,
+      "wordtype": 6
+    },
+    {
+      "word": "鎖定",
+      "id": 622,
+      "wordtype": 6
+    },
+    {
+      "word": "瞄準",
+      "id": 623,
+      "wordtype": 6
+    },
+    {
+      "word": "突擊",
+      "id": 624,
+      "wordtype": 6
+    },
+    {
+      "word": "防禦",
+      "id": 625,
+      "wordtype": 6
+    },
+    {
+      "word": "喜歡",
+      "id": 626,
+      "wordtype": 6
+    },
+    {
+      "word": "討厭",
+      "id": 627,
+      "wordtype": 6
+    },
+    {
+      "word": "解釋",
+      "id": 628,
+      "wordtype": 6
+    },
+    {
+      "word": "說",
+      "id": 629,
+      "wordtype": 6
+    },
+    {
+      "word": "相信",
+      "id": 630,
+      "wordtype": 6
+    },
+    {
+      "word": "告白",
+      "id": 631,
+      "wordtype": 6
+    },
+    {
+      "word": "遞傘",
+      "id": 632,
+      "wordtype": 6
+    },
+    {
+      "word": "遞便當",
+      "id": 633,
+      "wordtype": 6
+    },
+    {
+      "word": "按按鈕",
+      "id": 634,
+      "wordtype": 6
+    },
+    {
+      "word": "回頭",
+      "id": 635,
+      "wordtype": 6
+    },
+    {
+      "word": "遲到",
+      "id": 636,
+      "wordtype": 6
+    },
+    {
+      "word": "救場",
+      "id": 637,
+      "wordtype": 6
+    },
+    {
+      "word": "打斷",
+      "id": 638,
+      "wordtype": 6
+    },
+    {
+      "word": "補拍",
+      "id": 639,
+      "wordtype": 6
+    },
+    {
+      "word": "謝幕",
+      "id": 640,
+      "wordtype": 6
+    },
+    {
+      "word": "排練",
+      "id": 641,
+      "wordtype": 6
+    },
+    {
+      "word": "翻車",
+      "id": 642,
+      "wordtype": 6
+    },
+    {
+      "word": "露餡",
+      "id": 643,
+      "wordtype": 6
+    },
+    {
+      "word": "穿幫",
+      "id": 644,
+      "wordtype": 6
+    },
+    {
+      "word": "入社",
+      "id": 645,
+      "wordtype": 6
+    },
+    {
+      "word": "退社",
+      "id": 646,
+      "wordtype": 6
+    },
+    {
+      "word": "改劇本",
+      "id": 647,
+      "wordtype": 6
+    },
+    {
+      "word": "搶鏡",
+      "id": 648,
+      "wordtype": 6
+    },
+    {
+      "word": "裝作沒看見",
+      "id": 649,
+      "wordtype": 6
+    },
+    {
+      "word": "突然沉默",
+      "id": 650,
+      "wordtype": 6
+    },
+    {
+      "word": "認真點頭",
+      "id": 651,
+      "wordtype": 6
+    },
+    {
+      "word": "尷尬鼓掌",
+      "id": 652,
+      "wordtype": 6
+    },
+    {
+      "word": "選擇",
+      "id": 653,
+      "wordtype": 6
+    },
+    {
+      "word": "誤會",
+      "id": 654,
+      "wordtype": 6
+    },
+    {
+      "word": "和解",
+      "id": 655,
+      "wordtype": 6
+    },
+    {
+      "word": "試鏡",
+      "id": 656,
+      "wordtype": 6
+    },
+    {
+      "word": "配音",
+      "id": 657,
+      "wordtype": 6
+    },
+    {
+      "word": "補臺詞",
+      "id": 658,
+      "wordtype": 6
+    },
+    {
+      "word": "舉牌",
+      "id": 659,
+      "wordtype": 6
+    },
+    {
+      "word": "重拍",
+      "id": 660,
+      "wordtype": 6
+    },
+    {
+      "word": "地球",
+      "id": 701,
+      "wordtype": 7
+    },
+    {
+      "word": "月球",
+      "id": 702,
+      "wordtype": 7
+    },
+    {
+      "word": "太空站",
+      "id": 703,
+      "wordtype": 7
+    },
+    {
+      "word": "基地",
+      "id": 704,
+      "wordtype": 7
+    },
+    {
+      "word": "峽谷",
+      "id": 705,
+      "wordtype": 7
+    },
+    {
+      "word": "沙漠",
+      "id": 706,
+      "wordtype": 7
+    },
+    {
+      "word": "冰川",
+      "id": 707,
+      "wordtype": 7
+    },
+    {
+      "word": "火山",
+      "id": 708,
+      "wordtype": 7
+    },
+    {
+      "word": "地鐵",
+      "id": 709,
+      "wordtype": 7
+    },
+    {
+      "word": "學校",
+      "id": 710,
+      "wordtype": 7
+    },
+    {
+      "word": "廁所",
+      "id": 711,
+      "wordtype": 7
+    },
+    {
+      "word": "廚房",
+      "id": 712,
+      "wordtype": 7
+    },
+    {
+      "word": "陽臺",
+      "id": 713,
+      "wordtype": 7
+    },
+    {
+      "word": "洞窟",
+      "id": 714,
+      "wordtype": 7
+    },
+    {
+      "word": "天台",
+      "id": 715,
+      "wordtype": 7
+    },
+    {
+      "word": "教室窗邊",
+      "id": 716,
+      "wordtype": 7
+    },
+    {
+      "word": "社團活動室",
+      "id": 717,
+      "wordtype": 7
+    },
+    {
+      "word": "文化祭舞臺",
+      "id": 718,
+      "wordtype": 7
+    },
+    {
+      "word": "車站",
+      "id": 719,
+      "wordtype": 7
+    },
+    {
+      "word": "便利店",
+      "id": 720,
+      "wordtype": 7
+    },
+    {
+      "word": "電影院",
+      "id": 721,
+      "wordtype": 7
+    },
+    {
+      "word": "雨夜街口",
+      "id": 722,
+      "wordtype": 7
+    },
+    {
+      "word": "櫻花樹下",
+      "id": 723,
+      "wordtype": 7
+    },
+    {
+      "word": "放學路",
+      "id": 724,
+      "wordtype": 7
+    },
+    {
+      "word": "廣播室",
+      "id": 725,
+      "wordtype": 7
+    },
+    {
+      "word": "操場",
+      "id": 726,
+      "wordtype": 7
+    },
+    {
+      "word": "保健室門口",
+      "id": 727,
+      "wordtype": 7
+    },
+    {
+      "word": "舞臺後臺",
+      "id": 728,
+      "wordtype": 7
+    },
+    {
+      "word": "拍攝現場",
+      "id": 729,
+      "wordtype": 7
+    },
+    {
+      "word": "剪輯室",
+      "id": 730,
+      "wordtype": 7
+    },
+    {
+      "word": "舊倉庫",
+      "id": 731,
+      "wordtype": 7
+    },
+    {
+      "word": "校門口",
+      "id": 732,
+      "wordtype": 7
+    },
+    {
+      "word": "開心",
+      "id": 801,
+      "wordtype": 8
+    },
+    {
+      "word": "難過",
+      "id": 802,
+      "wordtype": 8
+    },
+    {
+      "word": "激動",
+      "id": 803,
+      "wordtype": 8
+    },
+    {
+      "word": "緊張",
+      "id": 804,
+      "wordtype": 8
+    },
+    {
+      "word": "害怕",
+      "id": 805,
+      "wordtype": 8
+    },
+    {
+      "word": "憤怒",
+      "id": 806,
+      "wordtype": 8
+    },
+    {
+      "word": "驕傲",
+      "id": 807,
+      "wordtype": 8
+    },
+    {
+      "word": "驚喜",
+      "id": 808,
+      "wordtype": 8
+    },
+    {
+      "word": "委屈",
+      "id": 809,
+      "wordtype": 8
+    },
+    {
+      "word": "尷尬",
+      "id": 810,
+      "wordtype": 8
+    },
+    {
+      "word": "心動",
+      "id": 811,
+      "wordtype": 8
+    },
+    {
+      "word": "吃驚",
+      "id": 812,
+      "wordtype": 8
+    },
+    {
+      "word": "嘴硬",
+      "id": 813,
+      "wordtype": 8
+    },
+    {
+      "word": "害羞",
+      "id": 814,
+      "wordtype": 8
+    },
+    {
+      "word": "期待",
+      "id": 815,
+      "wordtype": 8
+    },
+    {
+      "word": "失落",
+      "id": 816,
+      "wordtype": 8
+    },
+    {
+      "word": "安心",
+      "id": 817,
+      "wordtype": 8
+    },
+    {
+      "word": "動搖",
+      "id": 818,
+      "wordtype": 8
+    },
+    {
+      "word": "破防",
+      "id": 819,
+      "wordtype": 8
+    },
+    {
+      "word": "釋然",
+      "id": 820,
+      "wordtype": 8
+    },
+    {
+      "word": "懷念",
+      "id": 821,
+      "wordtype": 8
+    },
+    {
+      "word": "困惑",
+      "id": 822,
+      "wordtype": 8
+    }
+  ]
+}

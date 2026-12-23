@@ -2,8 +2,8 @@
   "root": {
     "Effect": [
       {
-        "analyze": "[sprite name=iconHit]給予對方損傷的一半會回復自己的體力（boss有效）",
-        "info": "給予對方損傷的一半會回復自己的體力",
+        "analyze": "[sprite name=iconHit]給予對方損傷的一半會恢復自己的體力（boss有效）",
+        "info": "給予對方損傷的一半會恢復自己的體力",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -305,7 +305,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合自己受到特殊攻擊傷害減半（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合自己受到特殊[color=#52a5f2]攻擊傷害[/color]減半（boss有效）",
         "info": "{0}回合自己受到特殊攻擊傷害減半",
         "key": "",
         "param": null,
@@ -350,7 +350,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]可[color=#52a5f2]以[/color]抵擋{0}點傷害（boss有效）",
+        "analyze": "[sprite name=iconHit]可以抵擋{0}點傷害（boss有效）",
         "info": "可以抵擋{0}點傷害",
         "key": "",
         "param": null,
@@ -359,7 +359,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合自身受到物理攻擊傷害減半（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合自身受到物理[color=#52a5f2]攻擊傷害[/color]減半（boss有效）",
         "info": "{0}回合自身受到物理攻擊傷害減半",
         "key": "",
         "param": null,
@@ -386,7 +386,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合攻擊傷害是正常狀態下的{1}倍（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合[color=#52a5f2]攻擊傷害[/color]是正常狀態下的{1}倍（boss有效）",
         "info": "{0}回合攻擊傷害是正常狀態下的{1}倍",
         "key": "",
         "param": null,
@@ -395,7 +395,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合使對方攻擊傷害是正常狀態下的1/{1}倍（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合使對方[color=#52a5f2]攻擊傷害[/color]是正常狀態下的1/{1}倍（boss有效）",
         "info": "{0}回合使對方攻擊傷害是正常狀態下的1/{1}倍",
         "key": "",
         "param": null,
@@ -431,7 +431,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合自身攻擊技能必定打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]下{0}回合自身攻擊技能必定打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "下{0}回合自身攻擊技能必定打出致命一擊",
         "key": "",
         "param": null,
@@ -559,7 +559,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身全部體力，[color=#52a5f2]己方[/color]下2次攻擊技能必定打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力，[color=#52a5f2]己方[/color]下2次攻擊技能必定打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "消耗自身全部體力，己方下2次攻擊技能必定打出致命一擊",
         "key": "",
         "param": null,
@@ -667,7 +667,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身雄性，下兩回合必定先手；自身雌性，下兩回合必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]自身雄性，下兩回合必定先手；自身雌性，下兩回合必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "自身雄性，下兩回合必定先手；自身雌性，下兩回合必定致命一擊",
         "key": "",
         "param": null,
@@ -775,7 +775,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]對手處於[color=#57c975]睡眠[/color]狀態時，[color=#57c975]致命一擊[/color]率提升{0}%（boss有效）",
+        "analyze": "[sprite name=iconInherent]對手處於[color=#57c975]睡眠[/color]狀態時，[color=#52a5f2]致命一擊[/color]率提升{0}%（boss有效）",
         "info": "對手處於睡眠狀態時，致命一擊率提升{0}%",
         "key": "",
         "param": [
@@ -873,8 +873,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]給予對象損傷的1/{0}，會回復自己的HP（boss有效）",
-        "info": "給予對象損傷的1/{0}，會回復自己的HP",
+        "analyze": "[sprite name=iconHit]給予對象損傷的1/{0}，會恢復自己的HP（boss有效）",
+        "info": "給予對象損傷的1/{0}，會恢復自己的HP",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -1096,7 +1096,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內將受到的攻擊傷害[color=#52a5f2]轉化[/color]為自身體力（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內將受到的[color=#52a5f2]攻擊傷害[/color][color=#52a5f2]轉化[/color]為自身體力（boss有效）",
         "info": "{0}回合內將受到的攻擊傷害轉化為自身體力",
         "key": "",
         "param": null,
@@ -1252,8 +1252,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自己所有體力，使下一個出戰的精靈{0}回合免疫異常狀態（boss有效）",
-        "info": "消耗自己所有體力，使下一個出戰的精靈{0}回合免疫異常狀態",
+        "analyze": "[sprite name=iconHit]消耗自己全部體力，使下一個出戰的精靈{0}回合免疫異常狀態（boss有效）",
+        "info": "消耗自己全部體力，使下一個出戰的精靈{0}回合免疫異常狀態",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -1261,8 +1261,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]攻擊[color=#57c975]中毒[/color]的對手時，自身回復1/{0}最大體力值（boss有效）",
-        "info": "攻擊中毒的對手時，自身回復1/{0}最大體力值",
+        "analyze": "[sprite name=iconHit]攻擊[color=#57c975]中毒[/color]的對手時，自身恢復1/{0}最大體力值（boss有效）",
+        "info": "攻擊中毒的對手時，自身恢復1/{0}最大體力值",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -1427,7 +1427,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內若對手MISS則下回合自身必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內若對手MISS則下回合自身必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "{0}回合內若對手MISS則下回合自身必定致命一擊",
         "key": "",
         "param": null,
@@ -1529,8 +1529,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若先出手，則免疫[color=#52a5f2]當回合[/color]傷害並回復1/{0}的最大體力值",
-        "info": "若先出手，則免疫當回合傷害並回復1/{0}的最大體力值",
+        "analyze": "[sprite name=iconHit]若先出手，則免疫[color=#52a5f2]當回合[/color]傷害並恢復1/{0}的最大體力值",
+        "info": "若先出手，則免疫當回合傷害並恢復1/{0}的最大體力值",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -1547,8 +1547,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若後出手，則給予對方損傷的1/{0}會回復自己的體力（boss有效）",
-        "info": "若後出手，則給予對方損傷的1/{0}會回復自己的體力",
+        "analyze": "[sprite name=iconHit]若後出手，則給予對方損傷的1/{0}會恢復自己的體力（boss有效）",
+        "info": "若後出手，則給予對方損傷的1/{0}會恢復自己的體力",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -1603,8 +1603,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成傷害的1/{0}回復自身體力，若屬性相同則造成傷害的1/{1}回復自身體力（boss有效）",
-        "info": "造成傷害的1/{0}回復自身體力，若屬性相同則造成傷害的1/{1}回復自身體力",
+        "analyze": "[sprite name=iconHit]造成傷害的1/{0}恢復自身體力，若屬性相同則造成傷害的1/{1}恢復自身體力（boss有效）",
+        "info": "造成傷害的1/{0}恢復自身體力，若屬性相同則造成傷害的1/{1}恢復自身體力",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -1778,8 +1778,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成傷害的1/{0}回復自身體力，若對手[color=#57c975]{1}[/color]，則造成傷害的1/{2}回復自身體力（boss有效）",
-        "info": "造成傷害的1/{0}回復自身體力，若對手{1}，則造成傷害的1/{2}回復自身體力",
+        "analyze": "[sprite name=iconHit]造成傷害的1/{0}恢復自身體力，若對手[color=#57c975]{1}[/color]，則造成傷害的1/{2}恢復自身體力（boss有效）",
+        "info": "造成傷害的1/{0}恢復自身體力，若對手{1}，則造成傷害的1/{2}恢復自身體力",
         "key": "",
         "param": [
           1,
@@ -1905,8 +1905,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]恢復雙方所有體力（boss有效）",
-        "info": "恢復雙方所有體力",
+        "analyze": "[sprite name=iconHit]恢復雙方全部體力（boss有效）",
+        "info": "恢復雙方全部體力",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -1923,8 +1923,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內受到攻擊{1}%概率回復{2}點體力（boss有效）",
-        "info": "{0}回合內受到攻擊{1}%概率回復{2}點體力",
+        "analyze": "[sprite name=iconHit]{0}回合內受到攻擊{1}%概率恢復{2}點體力（boss有效）",
+        "info": "{0}回合內受到攻擊{1}%概率恢復{2}點體力",
         "key": "",
         "param": null,
         "argsNum": 3,
@@ -1963,8 +1963,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%回復自身1/{1}體力值（boss有效）",
-        "info": "{0}%回復自身1/{1}體力值",
+        "analyze": "[sprite name=iconHit]{0}%恢復自身1/{1}體力值（boss有效）",
+        "info": "{0}%恢復自身1/{1}體力值",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -2324,7 +2324,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]使用後在戰鬥結束時可[color=#52a5f2]以[/color]獲得500賽爾豆，每日上限5000（boss有效）",
+        "analyze": "[sprite name=iconHit]使用後在戰鬥結束時可以獲得500賽爾豆，每日上限5000（boss有效）",
         "info": "使用後在戰鬥結束時可以獲得500賽爾豆，每日上限5000",
         "key": "",
         "param": null,
@@ -2453,7 +2453,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]若先出手則造成攻擊傷害的{0}%恢復自身體力（boss有效）",
+        "analyze": "[sprite name=iconHit]若先出手則造成[color=#52a5f2]攻擊傷害[/color]的{0}%恢復自身體力（boss有效）",
         "info": "若先出手則造成攻擊傷害的{0}%恢復自身體力",
         "key": "",
         "param": null,
@@ -2480,7 +2480,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若自身生命值低於1/{0}則從下回合開始必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]若自身生命值低於1/{0}則從下回合開始必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "若自身生命值低於1/{0}則從下回合開始必定致命一擊",
         "key": "",
         "param": null,
@@ -2633,7 +2633,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若造成的傷害不足{0}，則下{1}回合的攻擊必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]若造成的傷害不足{0}，則下{1}回合的攻擊必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "若造成的傷害不足{0}，則下{1}回合的攻擊必定致命一擊",
         "key": "",
         "param": null,
@@ -2731,8 +2731,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則恢復自身所有體力（boss有效）",
-        "info": "消除對手能力提升狀態，消除成功則恢復自身所有體力",
+        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則恢復自身全部體力（boss有效）",
+        "info": "消除對手能力提升狀態，消除成功則恢復自身全部體力",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -2845,8 +2845,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若打出[color=#57c975]致命一擊[/color]則恢復自身所有體力（boss有效）",
-        "info": "若打出致命一擊則恢復自身所有體力",
+        "analyze": "[sprite name=iconHit]若打出[color=#52a5f2]致命一擊[/color]則恢復自身全部體力（boss有效）",
+        "info": "若打出致命一擊則恢復自身全部體力",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -2863,7 +2863,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內[color=#57c975]致命一擊[/color]概率上升1/{1}（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內[color=#52a5f2]致命一擊[/color]概率上升1/{1}（boss有效）",
         "info": "{0}回合內致命一擊概率上升1/{1}",
         "key": "",
         "param": null,
@@ -2934,7 +2934,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若打出[color=#57c975]致命一擊[/color]，則造成傷害值的{0}%恢復自身體力（boss有效）",
+        "analyze": "[sprite name=iconHit]若打出[color=#52a5f2]致命一擊[/color]，則造成傷害值的{0}%恢復自身體力（boss有效）",
         "info": "若打出致命一擊，則造成傷害值的{0}%恢復自身體力",
         "key": "",
         "param": null,
@@ -2952,8 +2952,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下回合若受到的傷害大於{0}，則恢復自身所有體力（boss有效）",
-        "info": "下回合若受到的傷害大於{0}，則恢復自身所有體力",
+        "analyze": "[sprite name=iconHit]下回合若受到的傷害大於{0}，則恢復自身全部體力（boss有效）",
+        "info": "下回合若受到的傷害大於{0}，則恢復自身全部體力",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -3072,8 +3072,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內自身每處於一種能力提升或下降狀態時都會回復{1}點體力（boss有效）",
-        "info": "{0}回合內自身每處於一種能力提升或下降狀態時都會回復{1}點體力",
+        "analyze": "[sprite name=iconHit]{0}回合內自身每處於1種能力提升或下降狀態時都會恢復{1}點體力（boss有效）",
+        "info": "{0}回合內自身每處於1種能力提升或下降狀態時都會恢復{1}點體力",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -3108,8 +3108,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]攻擊結束時自身{0}（boss有效）",
-        "info": "攻擊結束時自身{0}",
+        "analyze": "[sprite name=iconHit]行動結束時自身{0}（boss有效）",
+        "info": "行動結束時自身{0}",
         "key": "",
         "param": [
           0,
@@ -3175,8 +3175,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]使用時若自身體力低於1/{0}則恢復所有體力值（boss有效）",
-        "info": "使用時若自身體力低於1/{0}則恢復所有體力值",
+        "analyze": "[sprite name=iconHit]使用時若自身體力低於1/{0}則恢復全部體力值（boss有效）",
+        "info": "使用時若自身體力低於1/{0}則恢復全部體力值",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -3273,7 +3273,7 @@
         "type": 3
       },
       {
-        "analyze": "[sprite name=iconHit]若後出手則下{0}回合攻擊必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]若後出手則下{0}回合攻擊必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "若後出手則下{0}回合攻擊必定致命一擊",
         "key": "",
         "param": null,
@@ -3282,7 +3282,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若低於{0}則恢復自身{1}點體力（boss有效）",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若低於{0}則恢復自身{1}點體力（boss有效）",
         "info": "造成的攻擊傷害若低於{0}則恢復自身{1}點體力",
         "key": "",
         "param": null,
@@ -3291,8 +3291,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手每處於一種能力下降狀態時附加{0}點[color=#52a5f2]固定傷害[/color]（boss有效）",
-        "info": "對手每處於一種能力下降狀態時附加{0}點固定傷害",
+        "analyze": "[sprite name=iconHit]對手每處於1種能力下降狀態時附加{0}點[color=#52a5f2]固定傷害[/color]（boss有效）",
+        "info": "對手每處於1種能力下降狀態時附加{0}點固定傷害",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -3300,7 +3300,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]增加[color=#57c975]致命一擊[/color]的概率（boss有效）",
+        "analyze": "[sprite name=iconInherent]增加[color=#52a5f2]致命一擊[/color]的概率（boss有效）",
         "info": "增加致命一擊的概率",
         "key": "",
         "param": null,
@@ -3378,8 +3378,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若自身處於異常狀態則恢復所有體力（boss有效）",
-        "info": "若自身處於異常狀態則恢復所有體力",
+        "analyze": "[sprite name=iconHit]若自身處於異常狀態則恢復全部體力（boss有效）",
+        "info": "若自身處於異常狀態則恢復全部體力",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -3405,7 +3405,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若打出[color=#57c975]致命一擊[/color]則對手{0}%概率[color=#57c975]{1}[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]若打出[color=#52a5f2]致命一擊[/color]則對手{0}%概率[color=#57c975]{1}[/color]（boss有效）",
         "info": "若打出致命一擊則對手{0}%概率{1}",
         "key": "",
         "param": [
@@ -3418,8 +3418,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身處於能力下降狀態時恢復所有體力（boss有效）",
-        "info": "自身處於能力下降狀態時恢復所有體力",
+        "analyze": "[sprite name=iconHit]自身處於能力下降狀態時恢復全部體力（boss有效）",
+        "info": "自身處於能力下降狀態時恢復全部體力",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -3427,7 +3427,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若打出[color=#57c975]致命一擊[/color]則自身{0}回合內免疫異常狀態（boss有效）",
+        "analyze": "[sprite name=iconHit]若打出[color=#52a5f2]致命一擊[/color]則自身{0}回合內免疫異常狀態（boss有效）",
         "info": "若打出致命一擊則自身{0}回合內免疫異常狀態",
         "key": "",
         "param": null,
@@ -3519,7 +3519,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]命中後{0}回合內若對手受到攻擊傷害則100%[color=#57c975]燒傷[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]命中後{0}回合內若對手受到[color=#52a5f2]攻擊傷害[/color]則100%[color=#57c975]燒傷[/color]（boss有效）",
         "info": "命中後{0}回合內若對手受到攻擊傷害則100%燒傷",
         "key": "",
         "param": null,
@@ -3620,7 +3620,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身全部體力，令[color=#52a5f2]己方[/color]下次使用的技能必定先手、[color=#52a5f2]必定命中[/color]，下次命中的攻擊技能必定打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力，令[color=#52a5f2]己方[/color]下次使用的技能必定先手、[color=#52a5f2]必定命中[/color]，下次命中的攻擊技能必定打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "消耗自身全部體力，令己方下次使用的技能必定先手、必定命中，下次命中的攻擊技能必定打出致命一擊",
         "key": "",
         "param": null,
@@ -3638,7 +3638,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內免疫低於{1}的攻擊傷害（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內免疫低於{1}的[color=#52a5f2]攻擊傷害[/color]（boss有效）",
         "info": "{0}回合內免疫低於{1}的攻擊傷害",
         "key": "",
         "param": null,
@@ -3678,7 +3678,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內自身受到直接攻擊傷害的{1}%反饋給對手（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內自身受到直接[color=#52a5f2]攻擊傷害[/color]的{1}%反饋給對手（boss有效）",
         "info": "{0}回合內自身受到直接攻擊傷害的{1}%反饋給對手",
         "key": "",
         "param": null,
@@ -3696,7 +3696,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若未[color=#57c975]擊敗[/color]對手則下{0}回合攻擊必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]若未[color=#57c975]擊敗[/color]對手則下{0}回合攻擊必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "若未擊敗對手則下{0}回合攻擊必定致命一擊",
         "key": "",
         "param": null,
@@ -4111,8 +4111,8 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身所有體力給對手造成{0}-{1}點傷害,若造成傷害大於對手體力，則對手必定留1點血（boss有效）",
-        "info": "消耗自身所有體力給對手造成{0}-{1}點傷害,若造成傷害大於對手體力，則對手必定留1點血",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力給對手造成{0}-{1}點傷害,若造成傷害大於對手體力，則對手必定留1點血（boss有效）",
+        "info": "消耗自身全部體力給對手造成{0}-{1}點傷害,若造成傷害大於對手體力，則對手必定留1點血",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -4120,8 +4120,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身所有體力，使下一隻出戰精靈{0}回合內每回合恢復{1}點體力（boss有效）",
-        "info": "消耗自身所有體力，使下一隻出戰精靈{0}回合內每回合恢復{1}點體力",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力，使下一隻出戰精靈{0}回合內每回合恢復{1}點體力（boss有效）",
+        "info": "消耗自身全部體力，使下一隻出戰精靈{0}回合內每回合恢復{1}點體力",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -4138,7 +4138,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內[color=#57c975]致命一擊[/color]率上升{1}/16（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內[color=#52a5f2]致命一擊[/color]率上升{1}/16（boss有效）",
         "info": "{0}回合內致命一擊率上升{1}/16",
         "key": "",
         "param": null,
@@ -4586,7 +4586,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下次受到攻擊傷害後於對手出手流程結束反饋傷害值{0}%的[color=#52a5f2]百分比傷害[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]下次受到[color=#52a5f2]攻擊傷害[/color]後於對手出手流程結束反饋傷害值{0}%的[color=#52a5f2]百分比傷害[/color]（boss有效）",
         "info": "下次受到攻擊傷害後於對手出手流程結束反饋傷害值{0}%的百分比傷害",
         "key": "",
         "param": null,
@@ -4634,7 +4634,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內免疫[color=#57c975]致命一擊[/color]傷害",
+        "analyze": "[sprite name=iconHit]{0}回合內免疫[color=#52a5f2]致命一擊[/color]傷害",
         "info": "{0}回合內免疫致命一擊傷害",
         "key": "",
         "param": null,
@@ -4656,7 +4656,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若先出手則[color=#52a5f2]當回合[/color]對手無法造成攻擊傷害",
+        "analyze": "[sprite name=iconHit]若先出手則[color=#52a5f2]當回合[/color]對手無法造成[color=#52a5f2]攻擊傷害[/color]",
         "info": "若先出手則當回合對手無法造成攻擊傷害",
         "key": "",
         "param": null,
@@ -4773,7 +4773,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合對手打出[color=#57c975]致命一擊[/color]的非必中技能無效（boss有效）",
+        "analyze": "[sprite name=iconHit]下{0}回合對手打出[color=#52a5f2]致命一擊[/color]的非必中技能無效（boss有效）",
         "info": "下{0}回合對手打出致命一擊的非必中技能無效",
         "key": "",
         "param": null,
@@ -4946,7 +4946,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內免疫受到的[color=#57c975]致命一擊[/color]傷害並直接扣除對手等量體力",
+        "analyze": "[sprite name=iconHit]{0}回合內免疫受到的[color=#52a5f2]致命一擊[/color]傷害並直接扣除對手等量體力",
         "info": "{0}回合內免疫受到的致命一擊傷害並直接扣除對手等量體力",
         "key": "",
         "param": null,
@@ -5013,7 +5013,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]無視攻擊免疫效果（boss有效）",
+        "analyze": "[sprite name=iconInherent]無視[color=#52a5f2]攻擊免疫效果[/color]（boss有效）",
         "info": "無視攻擊免疫效果",
         "key": "",
         "param": null,
@@ -5031,7 +5031,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若對手本回合恢復體力，則下{0}回合自身所有攻擊[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]若對手本回合恢復體力，則下{0}回合自身所有攻擊[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "若對手本回合恢復體力，則下{0}回合自身所有攻擊致命一擊",
         "key": "",
         "param": null,
@@ -5040,7 +5040,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合若打出[color=#57c975]致命一擊[/color]則必定恢復全部體力（boss有效）",
+        "analyze": "[sprite name=iconHit]下{0}回合若打出[color=#52a5f2]致命一擊[/color]則必定恢復全部體力（boss有效）",
         "info": "下{0}回合若打出致命一擊則必定恢復全部體力",
         "key": "",
         "param": null,
@@ -5121,7 +5121,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合若自身能力提升狀態被消除則必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]下{0}回合若自身能力提升狀態被消除則必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "下{0}回合若自身能力提升狀態被消除則必定致命一擊",
         "key": "",
         "param": null,
@@ -5317,7 +5317,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]本回合打出[color=#57c975]致命一擊[/color]則下{0}回合其它攻擊技能必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]本回合打出[color=#52a5f2]致命一擊[/color]則下{0}回合其它攻擊技能必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "本回合打出致命一擊則下{0}回合其它攻擊技能必定致命一擊",
         "key": "",
         "param": null,
@@ -5326,7 +5326,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]本回合若沒有打出[color=#57c975]致命一擊[/color]則{0}（boss有效）",
+        "analyze": "[sprite name=iconHit]本回合若沒有打出[color=#52a5f2]致命一擊[/color]則{0}（boss有效）",
         "info": "本回合若沒有打出致命一擊則{0}",
         "key": "",
         "param": [
@@ -5419,7 +5419,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內免疫大於{1}的攻擊傷害",
+        "analyze": "[sprite name=iconHit]{0}回合內免疫大於{1}的[color=#52a5f2]攻擊傷害[/color]",
         "info": "{0}回合內免疫大於{1}的攻擊傷害",
         "key": "",
         "param": null,
@@ -5686,7 +5686,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則{0}回合內對手造成的攻擊傷害不超過{1}點（boss有效）",
+        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則{0}回合內對手造成的[color=#52a5f2]攻擊傷害[/color]不超過{1}點（boss有效）",
         "info": "消除對手能力提升狀態，消除成功則{0}回合內對手造成的攻擊傷害不超過{1}點",
         "key": "",
         "param": null,
@@ -5704,8 +5704,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手每處於一種異常狀態則附加{0}點[color=#52a5f2]固定傷害[/color]（boss有效）",
-        "info": "對手每處於一種異常狀態則附加{0}點固定傷害",
+        "analyze": "[sprite name=iconHit]對手每處於1種異常狀態則附加{0}點[color=#52a5f2]固定傷害[/color]（boss有效）",
+        "info": "對手每處於1種異常狀態則附加{0}點固定傷害",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -5767,8 +5767,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內若受到的傷害大於{1}，則恢復自身所有體力",
-        "info": "{0}回合內若受到的傷害大於{1}，則恢復自身所有體力",
+        "analyze": "[sprite name=iconHit]{0}回合內若受到的傷害大於{1}，則恢復自身全部體力",
+        "info": "{0}回合內若受到的傷害大於{1}，則恢復自身全部體力",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -5776,7 +5776,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合自身造成的攻擊傷害翻倍（boss有效）",
+        "analyze": "[sprite name=iconHit]下{0}回合自身造成的[color=#52a5f2]攻擊傷害[/color]翻倍（boss有效）",
         "info": "下{0}回合自身造成的攻擊傷害翻倍",
         "key": "",
         "param": null,
@@ -5794,8 +5794,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]反轉對手[/color]的能力提升狀態，反轉成功則恢復自身所有體力（boss有效）",
-        "info": "反轉對手的能力提升狀態，反轉成功則恢復自身所有體力",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]反轉對手[/color]的能力提升狀態，反轉成功則恢復自身全部體力（boss有效）",
+        "info": "反轉對手的能力提升狀態，反轉成功則恢復自身全部體力",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -5942,7 +5942,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手能力提升，消除成功可[color=#52a5f2]以[/color]抵擋{0}回合內對手的攻擊傷害",
+        "analyze": "[sprite name=iconHit]消除對手能力提升，消除成功可以抵擋{0}回合內對手的[color=#52a5f2]攻擊傷害[/color]",
         "info": "消除對手能力提升，消除成功可以抵擋{0}回合內對手的攻擊傷害",
         "key": "",
         "param": null,
@@ -6072,8 +6072,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身每處於一種能力提升狀態則附加{0}點[color=#52a5f2]固定傷害[/color]",
-        "info": "自身每處於一種能力提升狀態則附加{0}點固定傷害",
+        "analyze": "[sprite name=iconHit]自身每處於1種能力提升狀態則附加{0}點[color=#52a5f2]固定傷害[/color]",
+        "info": "自身每處於1種能力提升狀態則附加{0}點固定傷害",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -6171,7 +6171,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]出手時本回合若未受到攻擊傷害，則附加自身{0}值{1}%的[color=#52a5f2]百分比傷害[/color]，並恢復等量體力（boss有效）",
+        "analyze": "[sprite name=iconHit]出手時本回合若未受到[color=#52a5f2]攻擊傷害[/color]，則附加自身{0}值{1}%的[color=#52a5f2]百分比傷害[/color]，並恢復等量體力（boss有效）",
         "info": "出手時本回合若未受到攻擊傷害，則附加自身{0}值{1}%的百分比傷害，並恢復等量體力",
         "key": "",
         "param": [
@@ -6184,8 +6184,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手下{0}回合自身[color=#52a5f2]技能先制[/color]+{1}（boss有效）",
-        "info": "未擊敗對手則下{0}回合自身技能先制+{1}",
+        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手時，下{0}回合自身[color=#52a5f2]技能先制[/color]+{1}（boss有效）",
+        "info": "未擊敗對手時，下{0}回合自身技能先制+{1}",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -6251,7 +6251,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則令自身下{0}回合必定先出手且下{1}回合造成的攻擊傷害翻倍（boss有效）",
+        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則令自身下{0}回合必定先出手且下{1}回合造成的[color=#52a5f2]攻擊傷害[/color]翻倍（boss有效）",
         "info": "消除對手能力提升狀態，消除成功則令自身下{0}回合必定先出手且下{1}回合造成的攻擊傷害翻倍",
         "key": "",
         "param": null,
@@ -6269,7 +6269,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合對手每回合受到相當於本次傷害的1/{1}的[color=#52a5f2]百分比傷害[/color]（可[color=#52a5f2]以[/color]疊加）",
+        "analyze": "[sprite name=iconHit]下{0}回合對手每回合受到相當於本次傷害的1/{1}的[color=#52a5f2]百分比傷害[/color]（可以疊加）",
         "info": "下{0}回合對手每回合受到相當於本次傷害的1/{1}的百分比傷害（可以疊加）",
         "key": "",
         "param": null,
@@ -6395,7 +6395,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若攻擊未打出[color=#57c975]致命一擊[/color]則[color=#52a5f2]吸取[/color]對手最大體力的1/{0}",
+        "analyze": "[sprite name=iconHit]若攻擊未打出[color=#52a5f2]致命一擊[/color]則[color=#52a5f2]吸取[/color]對手最大體力的1/{0}",
         "info": "若攻擊未打出致命一擊則吸取對手最大體力的1/{0}",
         "key": "",
         "param": null,
@@ -6431,8 +6431,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手每處於一種能力下降狀態附加{0}點[color=#52a5f2]固定傷害[/color]（boss有效）",
-        "info": "對手每處於一種能力下降狀態附加{0}點固定傷害",
+        "analyze": "[sprite name=iconHit]對手每處於1種能力下降狀態附加{0}點[color=#52a5f2]固定傷害[/color]（boss有效）",
+        "info": "對手每處於1種能力下降狀態附加{0}點固定傷害",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -6449,7 +6449,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內每回合有{1}%的概率免疫[color=#52a5f2]當回合[/color]受到的攻擊傷害（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內每回合有{1}%的概率免疫[color=#52a5f2]當回合[/color]受到的[color=#52a5f2]攻擊傷害[/color]（boss有效）",
         "info": "{0}回合內每回合有{1}%的概率免疫當回合受到的攻擊傷害",
         "key": "",
         "param": null,
@@ -6486,7 +6486,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]令對手下1次使用的威力值高於{0}的攻擊技能無效（boss有效）",
-        "info": "令對手下1次使用的威力高於{0}的攻擊技能無效",
+        "info": "令對手下1次使用的威力值高於{0}的攻擊技能無效",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -6593,7 +6593,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若打出[color=#57c975]致命一擊[/color]則獲得{0}層[color=#f35555]神耀能量[/color], 否則獲得{1}層（boss有效）",
+        "analyze": "[sprite name=iconHit]若打出[color=#52a5f2]致命一擊[/color]則獲得{0}層[color=#f35555]神耀能量[/color], 否則獲得{1}層（boss有效）",
         "info": "若打出致命一擊則獲得{0}層神耀能量, 否則獲得{1}層",
         "key": "",
         "param": null,
@@ -6741,8 +6741,8 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]自身每處於一種能力提升狀態，此技能[color=#52a5f2]威力[/color]提升{0}（boss有效）",
-        "info": "自身每處於一種能力提升狀態，此技能威力提升{0}",
+        "analyze": "[sprite name=iconHit]自身每處於1種能力提升狀態，此技能[color=#52a5f2]威力[/color]提升{0}（boss有效）",
+        "info": "自身每處於1種能力提升狀態，此技能威力提升{0}",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -6786,8 +6786,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]吸收對手能力提升，吸收成功恢復自身所有體力並且下回合[color=#52a5f2]先制[/color]+{0}（boss有效）",
-        "info": "吸收對手能力提升，吸收成功恢復自身所有體力並且下回合先制+{0}",
+        "analyze": "[sprite name=iconHit]吸收對手能力提升，吸收成功恢復自身全部體力並且下回合[color=#52a5f2]先制[/color]+{0}（boss有效）",
+        "info": "吸收對手能力提升，吸收成功恢復自身全部體力並且下回合先制+{0}",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -7120,7 +7120,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%概率造成的攻擊傷害為{1}倍，[color=#52a5f2]未觸發[/color]則{2}回合內令對手使用的屬性技能無效",
+        "analyze": "[sprite name=iconHit]{0}%概率造成的[color=#52a5f2]攻擊傷害[/color]為{1}倍，[color=#52a5f2]未觸發[/color]則{2}回合內令對手使用的屬性技能無效",
         "info": "{0}%概率造成的攻擊傷害為{1}倍，未觸發則{2}回合內令對手使用的屬性技能無效",
         "key": "",
         "param": null,
@@ -7174,8 +7174,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內每回合使用技能則出手流程結束後恢復自身最大體力的1/{1}，恢復體力時若自身體力低於最大體力的1/{2}則附加給對手等量[color=#52a5f2]百分比傷害[/color]（boss有效）",
-        "info": "{0}回合內每回合使用技能則出手流程結束後恢復自身最大體力的1/{1}，恢復體力時若自身體力低於最大體力的1/{2}則附加給對手等量百分比傷害",
+        "analyze": "[sprite name=iconHit]{0}回合內每回合使用技能則出手流程結束後恢復自身最大體力的1/{1}，恢復體力時若自身體力低於最大體力的1/{2}則附加恢復量的[color=#52a5f2]百分比傷害[/color]（boss有效）",
+        "info": "{0}回合內每回合使用技能則出手流程結束後恢復自身最大體力的1/{1}，恢復體力時若自身體力低於最大體力的1/{2}則附加恢復量的百分比傷害",
         "key": "",
         "param": null,
         "argsNum": 3,
@@ -7236,7 +7236,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手則[color=#52a5f2]己方[/color]下{0}次攻擊技能必定打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手則[color=#52a5f2]己方[/color]下{0}次攻擊技能必定打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "未擊敗對手則己方下{0}次攻擊技能必定打出致命一擊",
         "key": "",
         "param": null,
@@ -7520,7 +7520,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]反轉自身能力下降（boss有效），反轉成功則自身下{0}回合免疫攻擊傷害",
+        "analyze": "[sprite name=iconHit]反轉自身能力下降（boss有效），反轉成功則自身下{0}回合免疫[color=#52a5f2]攻擊傷害[/color]",
         "info": "反轉自身能力下降，反轉成功則自身下{0}回合免疫攻擊傷害",
         "key": "",
         "param": null,
@@ -7627,7 +7627,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]出手時若自身體力低於對手，則免疫下{0}次受到的攻擊傷害",
+        "analyze": "[sprite name=iconHit]出手時若自身體力低於對手，則免疫下{0}次受到的[color=#52a5f2]攻擊傷害[/color]",
         "info": "出手時若自身體力低於對手，則免疫下{0}次受到的攻擊傷害",
         "key": "",
         "param": null,
@@ -7716,8 +7716,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]直接造成{0}點電系傷害，自身每處於一種能力提升狀態則造成的傷害提高{1}%（boss有效）",
-        "info": "直接造成{0}點電系傷害，自身每處於一種能力提升狀態則造成的傷害提高{1}%",
+        "analyze": "[sprite name=iconHit]直接造成{0}點電系傷害，自身每處於1種能力提升狀態則造成的傷害提高{1}%（boss有效）",
+        "info": "直接造成{0}點電系傷害，自身每處於1種能力提升狀態則造成的傷害提高{1}%",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -7725,8 +7725,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%使對手[color=#57c975]{1}[/color]，自身每處於一種能力提升狀態則概率提高{2}%（boss有效）",
-        "info": "{0}%使對手{1}，自身每處於一種能力提升狀態則概率提高{2}%",
+        "analyze": "[sprite name=iconHit]{0}%使對手[color=#57c975]{1}[/color]，自身每處於1種能力提升狀態則概率提高{2}%（boss有效）",
+        "info": "{0}%使對手{1}，自身每處於1種能力提升狀態則概率提高{2}%",
         "key": "",
         "param": [
           1,
@@ -8082,7 +8082,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若高於{0}則令對手{1}回合內使用的屬性技能無效（boss有效）",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若高於{0}則令對手{1}回合內使用的屬性技能無效（boss有效）",
         "info": "造成的攻擊傷害若高於{0}則令對手{1}回合內使用的屬性技能無效",
         "key": "",
         "param": null,
@@ -8127,7 +8127,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內{1}%的概率免疫對手攻擊傷害，[color=#52a5f2]未觸發[/color]則[color=#57c975]回合結束時[/color]附加{2}%傷害量的[color=#52a5f2]百分比傷害[/color]",
+        "analyze": "[sprite name=iconHit]{0}回合內{1}%的概率免疫對手[color=#52a5f2]攻擊傷害[/color]，[color=#52a5f2]未觸發[/color]則[color=#57c975]回合結束時[/color]附加{2}%傷害量的[color=#52a5f2]百分比傷害[/color]",
         "info": "{0}回合內{1}%的概率免疫對手攻擊傷害，未觸發則回合結束時附加{2}%傷害量的百分比傷害",
         "key": "",
         "param": null,
@@ -8216,7 +8216,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%使對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則自身下{2}回合攻擊必定[color=#57c975]致命一擊[/color]",
+        "analyze": "[sprite name=iconHit]{0}%使對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則自身下{2}回合攻擊必定[color=#52a5f2]致命一擊[/color]",
         "info": "{0}%使對手{1}，未觸發則自身下{2}回合攻擊必定致命一擊",
         "key": "",
         "param": [
@@ -8229,7 +8229,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]（boss有效），消除成功則免疫下{0}回合受到的攻擊傷害",
+        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]（boss有效），消除成功則免疫下{0}回合受到的[color=#52a5f2]攻擊傷害[/color]",
         "info": "消除對手回合類效果，消除成功則免疫下{0}回合受到的攻擊傷害",
         "key": "",
         "param": null,
@@ -8303,7 +8303,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若低於{0}則令對手下{1}次使用的攻擊技能無效",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若低於{0}則令對手下{1}次使用的攻擊技能無效",
         "info": "造成的攻擊傷害若低於{0}則令對手下{1}次使用的攻擊技能無效",
         "key": "",
         "param": null,
@@ -8485,7 +8485,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身全部體力，{0}%隨機附加{1}種控制類異常狀態，[color=#52a5f2]己方[/color]下只出場精靈{2}回合內攻擊傷害提升{3}%且[color=#52a5f2]先制[/color]+{4}",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力，{0}%隨機附加{1}種控制類異常狀態，[color=#52a5f2]己方[/color]下只出場精靈{2}回合內[color=#52a5f2]攻擊傷害[/color]提升{3}%且[color=#52a5f2]先制[/color]+{4}",
         "info": "消耗自身全部體力，{0}%隨機附加{1}種控制類異常狀態，己方下只出場精靈{2}回合內攻擊傷害提升{3}%且先制+{4}",
         "key": "",
         "param": null,
@@ -8761,7 +8761,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害高於{0}則[color=#52a5f2]吸取[/color]對手最大體力的1/{1}",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]高於{0}則[color=#52a5f2]吸取[/color]對手最大體力的1/{1}",
         "info": "造成的攻擊傷害高於{0}則吸取對手最大體力的1/{1}",
         "key": "",
         "param": null,
@@ -8789,7 +8789,7 @@
       },
       {
         "analyze": "[sprite name=iconHit][color=#57c975]未擊敗[/color]對手則自身下{0}回合免疫並[color=#52a5f2]反彈[/color]受到的異常狀態",
-        "info": "未擊敗對手則自身下{0}回合免疫並反彈異常狀態",
+        "info": "未擊敗對手則自身下{0}回合免疫並反彈受到的異常狀態",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -8837,7 +8837,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]全屬性[/color]+1，自身當前體力低於最大體力的1/2時強化效果翻倍（boss有效）；4回合內每回合使用技能[color=#52a5f2]吸取[/color]對手最大體力的1/3，[color=#52a5f2]吸取[/color]體力時若自身體力低於最大體力的1/2則[color=#52a5f2]吸取[/color]效果翻倍；自身下2次使用技能觸發[color=#f35555]星皇之怒[/color]的概率翻倍（boss有效）;技能結束後對手體力值高於0，則50%進行一次[color=#52a5f2]額外行動[/color][color=#52a5f2]以[/color]觸發[color=#f35555]星皇之怒[/color]（boss有效）（[color=#f35555]星皇之怒[/color]：下2回合自身造成的攻擊傷害翻倍；下2次自身受到的攻擊[color=#52a5f2]傷害額外減少[/color]50%）",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]全屬性[/color]+1，自身當前體力低於最大體力的1/2時強化效果翻倍（boss有效）；4回合內每回合使用技能[color=#52a5f2]吸取[/color]對手最大體力的1/3，[color=#52a5f2]吸取[/color]體力時若自身體力低於最大體力的1/2則[color=#52a5f2]吸取[/color]效果翻倍；自身下2次使用技能觸發[color=#f35555]星皇之怒[/color]的概率翻倍（boss有效）;技能結束後對手體力值高於0，則50%進行一次[color=#52a5f2]額外行動[/color][color=#52a5f2]以[/color]觸發[color=#f35555]星皇之怒[/color]（boss有效）（[color=#f35555]星皇之怒[/color]：下2回合自身造成的[color=#52a5f2]攻擊傷害[/color]翻倍；下2次自身受到的攻擊[color=#52a5f2]傷害額外減少[/color]50%）",
         "info": "全屬性+1，自身當前體力低於最大體力的1/2時強化效果翻倍；4回合內每回合使用技能吸取對手最大體力的1/3，吸取體力時若自身體力低於最大體力的1/2則吸取效果翻倍；自身下2次使用技能觸發星皇之怒的概率翻倍;技能結束後對手體力值高於0，則50%進行一次額外行動以觸發星皇之怒（星皇之怒：下2回合自身造成的攻擊傷害翻倍；下2次自身受到的攻擊傷害額外減少50%）",
         "key": "",
         "param": null,
@@ -8846,7 +8846,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若低於280則令對手[color=#57c975]疲憊[/color]；未[color=#57c975]擊敗[/color]對手則令對手下1回合使用的攻擊技能無效;技能結束後對手體力值高於0，則50%進行一次[color=#52a5f2]額外行動[/color][color=#52a5f2]以[/color]觸發[color=#f35555]星皇之怒[/color]（boss有效）（[color=#f35555]星皇之怒[/color]：50%令對手[color=#57c975]失明[/color]，[color=#52a5f2]未觸發[/color]則2回合內令對手使用的屬性技能無效）",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若低於280則令對手[color=#57c975]疲憊[/color]；未[color=#57c975]擊敗[/color]對手則令對手下1回合使用的攻擊技能無效;技能結束後對手體力值高於0，則50%進行一次[color=#52a5f2]額外行動[/color][color=#52a5f2]以[/color]觸發[color=#f35555]星皇之怒[/color]（boss有效）（[color=#f35555]星皇之怒[/color]：50%令對手[color=#57c975]失明[/color]，[color=#52a5f2]未觸發[/color]則2回合內令對手使用的屬性技能無效）",
         "info": "造成的攻擊傷害若低於280則令對手疲憊；未擊敗對手則令對手下1回合使用的攻擊技能無效;技能結束後對手體力值高於0，則50%進行一次額外行動以觸發星皇之怒（星皇之怒：50%令對手失明，未觸發則2回合內令對手使用的屬性技能無效）",
         "key": "",
         "param": null,
@@ -8855,7 +8855,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp][color=#57c975]致命一擊[/color]率提升20%，每次使用增加20%，最高100%（boss有效）；打出[color=#57c975]致命一擊[/color]後令自身下2次技能觸發的[color=#f35555]星皇之怒[/color]威力不再減少;技能結束後對手體力值高於0，則50%進行一次[color=#52a5f2]額外行動[/color][color=#52a5f2]以[/color]觸發[color=#f35555]星皇之怒[/color]（boss有效）（[color=#f35555]星皇之怒[/color]：下2次自身使用的攻擊[color=#52a5f2]技能先制[/color]+2）",
+        "analyze": "[sprite name=iconInherent][color=#52a5f2]致命一擊[/color]率提升20%，每次使用增加20%，最高100%（boss有效）；[sprite name=iconHit] 打出[color=#52a5f2]致命一擊[/color]後令自身下2次技能觸發的[color=#f35555]星皇之怒[/color]威力不再減少;技能結束後對手體力值高於0，則50%進行一次[color=#52a5f2]額外行動[/color][color=#52a5f2]以[/color]觸發[color=#f35555]星皇之怒[/color]（boss有效）（[color=#f35555]星皇之怒[/color]：下2次自身使用的攻擊[color=#52a5f2]技能先制[/color]+2）",
         "info": "致命一擊率提升20%，每次使用增加20%，最高100%；打出致命一擊後令自身下2次技能觸發的星皇之怒威力不再減少;技能結束後對手體力值高於0，則50%進行一次額外行動以觸發星皇之怒（星皇之怒：下2次自身使用的攻擊技能先制+2）",
         "key": "",
         "param": null,
@@ -8931,7 +8931,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]當回合[/color]造成的攻擊傷害若高於{0}則{1}%令對手[color=#57c975]{2}[/color]",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]當回合[/color]造成的[color=#52a5f2]攻擊傷害[/color]若高於{0}則{1}%令對手[color=#57c975]{2}[/color]",
         "info": "當回合造成的攻擊傷害若高於{0}則{1}%令對手{2}",
         "key": "",
         "param": [
@@ -8953,8 +8953,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身每處於一種能力提升狀態則技能連擊數+{0}，對手每處於一種弱化狀態則技能連擊數+{1}",
-        "info": "自身每處於一種能力提升狀態則技能連擊數+{0}，對手每處於一種弱化狀態則技能連擊數+{1}",
+        "analyze": "[sprite name=iconHit]自身每處於1種能力提升狀態則技能連擊數+{0}，對手每處於1種弱化狀態則技能連擊數+{1}",
+        "info": "自身每處於1種能力提升狀態則技能連擊數+{0}，對手每處於1種弱化狀態則技能連擊數+{1}",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -8971,8 +8971,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]反轉[/color]對手能力提升狀態（boss有效），反轉成功則令對手下{0}次屬性技能失效，反轉失敗則消除對手能力提升狀態",
-        "info": "反轉對手能力提升狀態，反轉成功則令對手下{0}次屬性技能失效，反轉失敗則消除對手能力提升狀態",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]反轉[/color]對手能力提升狀態（boss有效），反轉成功則對手下{0}次屬性技能失效，反轉失敗則消除對手能力提升狀態",
+        "info": "反轉對手能力提升狀態，反轉成功則對手下{0}次屬性技能失效，反轉失敗則消除對手能力提升狀態",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -9251,8 +9251,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除雙方[color=#52a5f2]回合類效果[/color]並為雙方附加{0}回合[color=#57c975]{1}[/color]，自身[color=#57c975]{2}[/color]狀態解除後則恢復自身所有體力",
-        "info": "消除雙方回合類效果並為雙方附加{0}回合{1}，自身{2}狀態解除後則恢復自身所有體力",
+        "analyze": "[sprite name=iconHit]消除雙方[color=#52a5f2]回合類效果[/color]並為雙方附加{0}回合[color=#57c975]{1}[/color]，自身[color=#57c975]{2}[/color]狀態解除後則恢復自身全部體力",
+        "info": "消除雙方回合類效果並為雙方附加{0}回合{1}，自身{2}狀態解除後則恢復自身全部體力",
         "key": "",
         "param": [
           1,
@@ -9359,7 +9359,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若先出手則將本回合受到的攻擊傷害{0}%反饋給對手（雙方同時死亡時對手殘留1點體力）",
+        "analyze": "[sprite name=iconHit]若先出手則將本回合受到的[color=#52a5f2]攻擊傷害[/color]{0}%反饋給對手（雙方同時死亡時對手殘留1點體力）",
         "info": "若先出手則將本回合受到的攻擊傷害{0}%反饋給對手（雙方同時死亡時對手殘留1點體力）",
         "key": "",
         "param": null,
@@ -9484,7 +9484,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內自身技能額外{1}%概率令對手[color=#57c975]{2}[/color]，[color=#52a5f2]未觸發[/color][color=#57c975]{3}[/color]則自身下{4}次受到的攻擊傷害減少{5}點",
+        "analyze": "[sprite name=iconHit]{0}回合內自身技能額外{1}%概率令對手[color=#57c975]{2}[/color]，[color=#52a5f2]未觸發[/color][color=#57c975]{3}[/color]則自身下{4}次受到的[color=#52a5f2]攻擊傷害[/color]減少{5}點",
         "info": "{0}回合內自身技能額外{1}%概率令對手{2}，未觸發{3}則自身下{4}次受到的攻擊傷害減少{5}點",
         "key": "",
         "param": [
@@ -9536,8 +9536,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]解除自身能力下降狀態（boss有效），解除成功則恢復自身所有體力",
-        "info": "解除自身能力下降狀態，解除成功則恢復自身所有體力",
+        "analyze": "[sprite name=iconHit]解除自身能力下降狀態（boss有效），解除成功則恢復自身全部體力",
+        "info": "解除自身能力下降狀態，解除成功則恢復自身全部體力",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -9657,7 +9657,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手能力提升狀態（boss有效），[color=#52a5f2]吸取[/color]成功則自身下{0}回合必定[color=#57c975]致命一擊[/color]",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手能力提升狀態（boss有效），[color=#52a5f2]吸取[/color]成功則自身下{0}回合必定[color=#52a5f2]致命一擊[/color]",
         "info": "吸取對手能力提升狀態，吸取成功則自身下{0}回合必定致命一擊",
         "key": "",
         "param": null,
@@ -9706,8 +9706,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身當前最大體力的1/{0}並使對手受到等量[color=#52a5f2]百分比傷害[/color]（boss有效）",
-        "info": "消耗自身當前最大體力的1/{0}並使對手受到等量百分比傷害",
+        "analyze": "[sprite name=iconHit]消耗自身當前體力的1/{0}並使對手受到等量[color=#52a5f2]百分比傷害[/color]（boss有效）",
+        "info": "消耗自身當前體力的1/{0}並使對手受到等量百分比傷害",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -9883,7 +9883,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的傷害低於{0}則自身下{1}次受到的攻擊傷害降低{2}點（boss有效）",
+        "analyze": "[sprite name=iconHit]造成的傷害低於{0}則自身下{1}次受到的[color=#52a5f2]攻擊傷害[/color]降低{2}點（boss有效）",
         "info": "造成的傷害低於{0}則自身下{1}次受到的攻擊傷害降低{2}點",
         "key": "",
         "param": null,
@@ -9901,7 +9901,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身下{0}次攻擊必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]自身下{0}次攻擊必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "自身下{0}次攻擊必定致命一擊",
         "key": "",
         "param": null,
@@ -10013,8 +10013,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]反轉[/color]對手能力提升狀態，反轉成功則恢復自身所有體力和PP值",
-        "info": "反轉對手能力提升狀態，反轉成功則恢復自身所有體力和PP值",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]反轉[/color]對手能力提升狀態，反轉成功則恢復自身全部體力和PP值",
+        "info": "反轉對手能力提升狀態，反轉成功則恢復自身全部體力和PP值",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -10049,7 +10049,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則下{0}回合自身攻擊必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則下{0}回合自身攻擊必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "消除對手能力提升狀態，消除成功則下{0}回合自身攻擊必定致命一擊",
         "key": "",
         "param": null,
@@ -10076,7 +10076,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若高於{0}則令自身下{1}回合所有[color=#52a5f2]技能先制[/color]+{2}",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若高於{0}則令自身下{1}回合所有[color=#52a5f2]技能先制[/color]+{2}",
         "info": "造成的攻擊傷害若高於{0}則令自身下{1}回合所有技能先制+{2}",
         "key": "",
         "param": null,
@@ -10085,7 +10085,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功則使自身下{0}回合必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功則使自身下{0}回合必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "消除對手回合類效果，消除成功則使自身下{0}回合必定致命一擊",
         "key": "",
         "param": null,
@@ -10103,7 +10103,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內受到攻擊傷害降低{1}點，[color=#57c975]回合結束時[/color]若[color=#52a5f2]當回合[/color]未受到攻擊傷害則[color=#52a5f2]吸取[/color]對手{2}點體力（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內受到[color=#52a5f2]攻擊傷害[/color]降低{1}點，[color=#57c975]回合結束時[/color]若[color=#52a5f2]當回合[/color]未受到[color=#52a5f2]攻擊傷害[/color]則[color=#52a5f2]吸取[/color]對手{2}點體力（boss有效）",
         "info": "{0}回合內受到攻擊傷害降低{1}點，回合結束時若當回合未受到攻擊傷害則吸取對手{2}點體力",
         "key": "",
         "param": null,
@@ -10335,7 +10335,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內自身能力提升狀態消失則下回合自身必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內自身能力提升狀態消失則下回合自身必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "{0}回合內自身能力提升狀態消失則下回合自身必定致命一擊",
         "key": "",
         "param": null,
@@ -10415,7 +10415,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若高於{0}則自身免疫下{1}次受到的異常狀態（boss有效）",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若高於{0}則自身免疫下{1}次受到的異常狀態（boss有效）",
         "info": "造成的攻擊傷害若高於{0}則自身免疫下{1}次受到的異常狀態",
         "key": "",
         "param": null,
@@ -10424,7 +10424,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內有{1}%概率免疫對手攻擊傷害，[color=#52a5f2]未觸發[/color]則對手{2}",
+        "analyze": "[sprite name=iconHit]{0}回合內有{1}%概率免疫對手[color=#52a5f2]攻擊傷害[/color]，[color=#52a5f2]未觸發[/color]則對手{2}",
         "info": "{0}回合內有{1}%概率免疫對手攻擊傷害，未觸發則對手{2}",
         "key": "",
         "param": [
@@ -10482,7 +10482,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}次受到的攻擊傷害減少{1}%（boss有效）",
+        "analyze": "[sprite name=iconHit]下{0}次受到的[color=#52a5f2]攻擊傷害[/color]減少{1}%（boss有效）",
         "info": "下{0}次受到的攻擊傷害減少{1}%",
         "key": "",
         "param": null,
@@ -10614,7 +10614,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%令對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則免疫下{2}次受到的攻擊傷害並[color=#52a5f2]反彈[/color]等量的[color=#52a5f2]固定傷害[/color]",
+        "analyze": "[sprite name=iconHit]{0}%令對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則免疫下{2}次受到的[color=#52a5f2]攻擊傷害[/color]並[color=#52a5f2]反彈[/color]等量的[color=#52a5f2]固定傷害[/color]",
         "info": "{0}%令對手{1}，未觸發則免疫下{2}次受到的攻擊傷害並反彈等量的固定傷害",
         "key": "",
         "param": [
@@ -10699,7 +10699,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手能力提升，[color=#52a5f2]吸取[/color]成功則下{0}次受到的攻擊傷害減少{1}%（boss有效）",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手能力提升，[color=#52a5f2]吸取[/color]成功則下{0}次受到的[color=#52a5f2]攻擊傷害[/color]減少{1}%（boss有效）",
         "info": "吸取對手能力提升，吸取成功則下{0}次受到的攻擊傷害減少{1}%",
         "key": "",
         "param": null,
@@ -10815,7 +10815,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]3回合內每次對手造成的攻擊傷害低於300則減少對手所有不在場精靈100點體力，每次對手使用屬性技能則恢復[color=#52a5f2]己方[/color]所有不在場精靈100點體力，使對手不在場精靈死亡時令其殘留1點體力",
+        "analyze": "[sprite name=iconHit]3回合內每次對手造成的[color=#52a5f2]攻擊傷害[/color]低於300則減少對手所有不在場精靈100點體力，每次對手使用屬性技能則恢復[color=#52a5f2]己方[/color]所有不在場精靈100點體力，使對手不在場精靈死亡時令其殘留1點體力",
         "info": "3回合內每次對手造成的攻擊傷害低於300則減少對手所有不在場精靈100點體力，每次對手使用屬性技能則恢復己方所有不在場精靈100點體力，使對手不在場精靈死亡時令其殘留1點體力",
         "key": "",
         "param": null,
@@ -10824,7 +10824,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內受到的攻擊傷害減少{1}%，受到的傷害高於{2}時隨機附加{3}種異常狀態，[color=#52a5f2]未觸發[/color]則消除對手[color=#52a5f2]回合類效果[/color]",
+        "analyze": "[sprite name=iconHit]{0}回合內受到的[color=#52a5f2]攻擊傷害[/color]減少{1}%，受到的傷害高於{2}時隨機附加{3}種異常狀態，[color=#52a5f2]未觸發[/color]則消除對手[color=#52a5f2]回合類效果[/color]",
         "info": "{0}回合內受到的攻擊傷害減少{1}%，受到的傷害高於{2}時隨機附加{3}種異常狀態，未觸發則消除對手回合類效果",
         "key": "",
         "param": null,
@@ -10887,16 +10887,16 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手則恢復[color=#52a5f2]己方[/color]所有不在場精靈100點體力（boss有效）",
-        "info": "未擊敗對手則恢復己方所有不在場精靈100點體力",
+        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手則恢復[color=#52a5f2]己方[/color]所有不在場精靈{0}點體力（boss有效）",
+        "info": "未擊敗對手則恢復己方所有不在場精靈{0}點體力",
         "key": "",
         "param": null,
-        "argsNum": 0,
+        "argsNum": 1,
         "id": 1307,
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#57c975]擊敗[/color]對手則自身下1次[color=#57c975][color=#57c975]登場[/color]時[/color]帝君之罰和帝君之賜效果不會削弱",
+        "analyze": "[sprite name=iconHit][color=#57c975]擊敗[/color]對手則自身下1次[color=#57c975]登場時[/color]帝君之罰和帝君之賜效果不會削弱",
         "info": "擊敗對手則自身下1次登場時帝君之罰和帝君之賜效果不會削弱",
         "key": "",
         "param": null,
@@ -10950,7 +10950,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]令自身下{0}次受到的攻擊傷害[color=#52a5f2]轉化[/color]為體力（boss有效）",
+        "analyze": "[sprite name=iconHit]令自身下{0}次受到的[color=#52a5f2]攻擊傷害[/color][color=#52a5f2]轉化[/color]為體力（boss有效）",
         "info": "令自身下{0}次受到的攻擊傷害轉化為體力",
         "key": "",
         "param": null,
@@ -10959,7 +10959,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]{0}%的概率打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]{0}%的概率打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "{0}%的概率打出致命一擊",
         "key": "",
         "param": null,
@@ -11043,7 +11043,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成傷害的{0}%恢復自身體力，若打出[color=#57c975]致命一擊[/color]則附加恢復體力值等量的[color=#52a5f2]百分比傷害[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]造成傷害的{0}%恢復自身體力，若打出[color=#52a5f2]致命一擊[/color]則附加恢復體力值等量的[color=#52a5f2]百分比傷害[/color]（boss有效）",
         "info": "造成傷害的{0}%恢復自身體力，若打出致命一擊則附加恢復體力值等量的百分比傷害",
         "key": "",
         "param": null,
@@ -11061,7 +11061,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]對手不處於能力下降狀態則必定打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]對手不處於能力下降狀態則必定打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "對手不處於能力下降狀態則必定打出致命一擊",
         "key": "",
         "param": null,
@@ -11116,7 +11116,7 @@
       },
       {
         "analyze": "[sprite name=iconHit][color=#57c975]擊敗[/color]對手則令對手下一隻出場的精靈[color=#57c975]{0}[/color]，且獲得{1}道[color=#f35555]邪龍之噬[/color]並附著至自身的攻擊技能",
-        "info": "擊敗對手則令對手下一隻出場的精靈{0}，且獲得{0}道邪龍之噬並附著至自身的攻擊技能",
+        "info": "擊敗對手則令對手下一隻出場的精靈{0}，且獲得{1}道邪龍之噬並附著至自身的攻擊技能",
         "key": "",
         "param": [
           1,
@@ -11311,7 +11311,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]自身處於能力提升狀態時80%打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]自身處於能力提升狀態時80%打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "自身處於能力提升狀態時80%打出致命一擊",
         "key": "",
         "param": null,
@@ -11369,7 +11369,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若打出[color=#57c975]致命一擊[/color]則自身免疫下{0}次受到的異常狀態（boss有效）",
+        "analyze": "[sprite name=iconHit]若打出[color=#52a5f2]致命一擊[/color]則自身免疫下{0}次受到的異常狀態（boss有效）",
         "info": "若打出致命一擊則自身免疫下{0}次受到的異常狀態",
         "key": "",
         "param": null,
@@ -11378,7 +11378,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]打出[color=#57c975]致命一擊[/color]則附加對手最大體力1/{0}的[color=#52a5f2]百分比傷害[/color]",
+        "analyze": "[sprite name=iconHit]打出[color=#52a5f2]致命一擊[/color]則附加對手最大體力1/{0}的[color=#52a5f2]百分比傷害[/color]",
         "info": "打出致命一擊則附加對手最大體力1/{0}的百分比傷害",
         "key": "",
         "param": null,
@@ -11423,8 +11423,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則恢復自身所有體力，若對手不處於能力提升狀態則{0}回合內對手[color=#52a5f2]無法通過自身技能恢復體力[/color]",
-        "info": "消除對手能力提升狀態，消除成功則恢復自身所有體力，若對手不處於能力提升狀態則{0}回合內對手無法通過自身技能恢復體力",
+        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則恢復自身全部體力，若對手不處於能力提升狀態則{0}回合內對手[color=#52a5f2]無法通過自身技能恢復體力[/color]",
+        "info": "消除對手能力提升狀態，消除成功則恢復自身全部體力，若對手不處於能力提升狀態則{0}回合內對手無法通過自身技能恢復體力",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -11476,7 +11476,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]附加攻擊傷害{0}%的[color=#52a5f2]百分比傷害[/color]，每次使用增加{1}%，最高{2}%（boss有效）",
+        "analyze": "[sprite name=iconHit]附加[color=#52a5f2]攻擊傷害[/color]{0}%的[color=#52a5f2]百分比傷害[/color]，每次使用增加{1}%，最高{2}%（boss有效）",
         "info": "附加攻擊傷害{0}%的百分比傷害，每次使用增加{1}%，最高{2}%",
         "key": "",
         "param": null,
@@ -11503,7 +11503,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內每回合{1}%令對手使用的攻擊技能無效，[color=#52a5f2]未觸發[/color]則[color=#52a5f2]當回合[/color]受到的攻擊傷害減少{2}%",
+        "analyze": "[sprite name=iconHit]{0}回合內每回合{1}%令對手使用的攻擊技能無效，[color=#52a5f2]未觸發[/color]則[color=#52a5f2]當回合[/color]受到的[color=#52a5f2]攻擊傷害[/color]減少{2}%",
         "info": "{0}回合內每回合{1}%令對手使用的攻擊技能無效，未觸發則當回合受到的攻擊傷害減少{2}%",
         "key": "",
         "param": null,
@@ -11547,8 +11547,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]直接造成{0}點冰系傷害，自身每處於一種能力提升狀態則造成的傷害提高{1}%（boss有效）",
-        "info": "直接造成{0}點冰系傷害，自身每處於一種能力提升狀態則造成的傷害提高{1}%",
+        "analyze": "[sprite name=iconHit]直接造成{0}點冰系傷害，自身每處於1種能力提升狀態則造成的傷害提高{1}%（boss有效）",
+        "info": "直接造成{0}點冰系傷害，自身每處於1種能力提升狀態則造成的傷害提高{1}%",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -11556,7 +11556,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]命中後100%[color=#52a5f2]秒殺[/color]對方，若MISS則自身死亡，消除對手[color=#52a5f2]回合類效果[/color]且100%令對手[color=#57c975]冰封[/color]，同時令我方下一隻出場精靈3回合內獲得[color=#f35555]冰之祝福[/color]效果",
+        "analyze": "[sprite name=iconHit]命中後100%[color=#52a5f2]秒殺[/color]對方，[sprite name=iconInherent] 若MISS則自身死亡，消除對手[color=#52a5f2]回合類效果[/color]且100%令對手[color=#57c975]冰封[/color]，同時令我方下一隻出場精靈3回合內獲得[color=#f35555]冰之祝福[/color]效果",
         "info": "命中後100%秒殺對方，若MISS則自身死亡，消除對手回合類效果且100%令對手冰封，同時令我方下一隻出場精靈3回合內獲得冰之祝福效果",
         "key": "",
         "param": null,
@@ -11587,7 +11587,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]使用後在戰鬥結束時可[color=#52a5f2]以[/color]獲得500泰坦之靈，每日上限5000（boss有效）",
+        "analyze": "[sprite name=iconHit]使用後在戰鬥結束時可以獲得500泰坦之靈，每日上限5000（boss有效）",
         "info": "使用後在戰鬥結束時可以獲得500泰坦之靈，每日上限5000",
         "key": "",
         "param": null,
@@ -11609,7 +11609,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]自身不處於能力提升狀態時50%的概率打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]自身不處於能力提升狀態時50%的概率打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "自身不處於能力提升狀態時50%的概率打出致命一擊",
         "key": "",
         "param": null,
@@ -11765,7 +11765,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]若先出手則必定打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]若先出手則必定打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "若先出手則必定打出致命一擊",
         "key": "",
         "param": null,
@@ -11834,7 +11834,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]後出手時{0}%令對手對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則使自身下{2}回合必定[color=#57c975]致命一擊[/color]",
+        "analyze": "[sprite name=iconHit]後出手時{0}%令對手對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則使自身下{2}回合必定[color=#52a5f2]致命一擊[/color]",
         "info": "後出手時{0}%令對手對手{1}，未觸發則使自身下{2}回合必定致命一擊",
         "key": "",
         "param": [
@@ -11946,7 +11946,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconComp]{0}%的概率打出[color=#57c975]致命一擊[/color]，[color=#52a5f2]未觸發[/color]則下{1}回合自身[color=#52a5f2]先制[/color]+{2}（boss有效）",
+        "analyze": "[sprite name=iconInherent]{0}%的概率打出[color=#52a5f2]致命一擊[/color]，[color=#52a5f2]未觸發[/color]則[sprite name=iconHit] 下{1}回合自身[color=#52a5f2]先制[/color]+{2}（boss有效）",
         "info": "{0}%的概率打出致命一擊，未觸發則下{1}回合自身先制+{2}",
         "key": "",
         "param": null,
@@ -12013,7 +12013,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]自身處於能力提升狀態時50%打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]自身處於能力提升狀態時50%打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "自身處於能力提升狀態時50%打出致命一擊",
         "key": "",
         "param": null,
@@ -12022,7 +12022,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]當回合[/color]打出的攻擊傷害在{0}—{1}之間則{2}%令對手[color=#57c975]{3}[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]當回合[/color]打出的[color=#52a5f2]攻擊傷害[/color]在{0}—{1}之間則{2}%令對手[color=#57c975]{3}[/color]（boss有效）",
         "info": "當回合打出的攻擊傷害在{0}—{1}之間則{2}%令對手{3}",
         "key": "",
         "param": [
@@ -12118,7 +12118,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]50%的概率打出[color=#57c975]致命一擊[/color]，[color=#52a5f2]未觸發[/color]則{0}%令對手[color=#57c975]{1}[/color]",
+        "analyze": "[sprite name=iconInherent]50%的概率打出[color=#52a5f2]致命一擊[/color]，[color=#52a5f2]未觸發[/color]則[sprite name=iconHit] {0}%令對手[color=#57c975]{1}[/color]",
         "info": "50%的概率打出致命一擊，未觸發則{0}%令對手{1}",
         "key": "",
         "param": [
@@ -12147,7 +12147,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]「[color=#f35555]辛[/color]」死亡後額外[color=#52a5f2]先制[/color]+1且25%打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]「[color=#f35555]辛[/color]」死亡後額外[color=#52a5f2]先制[/color]+1且25%打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "「辛」死亡後額外先制+1且25%打出致命一擊",
         "key": "",
         "param": null,
@@ -12165,8 +12165,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]損失「[color=#f35555]辛[/color]」所有體力，同時使對手受到[color=#52a5f2]已損失體力[/color]值1/2的[color=#52a5f2]固定傷害[/color]（boss有效）",
-        "info": "損失「辛」所有體力，同時使對手受到損失體力值1/2的固定傷害",
+        "analyze": "[sprite name=iconHit]損失「[color=#f35555]辛[/color]」全部體力，同時使對手受到[color=#52a5f2]已損失體力[/color]值1/2的[color=#52a5f2]固定傷害[/color]（boss有效）",
+        "info": "損失「辛」全部體力，同時使對手受到已損失體力值1/2的固定傷害",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -12174,7 +12174,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]「[color=#f35555]辛[/color]」死亡後令自身下1次受到的攻擊傷害減少50%（boss有效）",
+        "analyze": "[sprite name=iconHit]「[color=#f35555]辛[/color]」死亡後令自身下1次受到的[color=#52a5f2]攻擊傷害[/color]減少50%（boss有效）",
         "info": "「辛」死亡後令自身下1次受到的攻擊傷害減少50%",
         "key": "",
         "param": null,
@@ -12201,7 +12201,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]「[color=#f35555]辛[/color]」存活時造成攻擊傷害的50%恢復自身體力，「[color=#f35555]辛[/color]」死亡後造成的攻擊[color=#52a5f2]傷害額外提升[/color]50%（boss有效）",
+        "analyze": "[sprite name=iconHit]「[color=#f35555]辛[/color]」存活時造成[color=#52a5f2]攻擊傷害[/color]的50%恢復自身體力，「[color=#f35555]辛[/color]」死亡後造成的攻擊[color=#52a5f2]傷害額外提升[/color]50%（boss有效）",
         "info": "「辛」存活時造成攻擊傷害的50%恢復自身體力，「辛」死亡後造成的攻擊傷害額外提升50%",
         "key": "",
         "param": null,
@@ -12380,7 +12380,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身全部體力，使對手受到自身最大體力1/{0}的[color=#52a5f2]百分比傷害[/color]，同時使自身下只出場精靈前{1}回合免疫受到的攻擊傷害",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力，使對手受到自身最大體力1/{0}的[color=#52a5f2]百分比傷害[/color]，同時使自身下只出場精靈前{1}回合免疫受到的[color=#52a5f2]攻擊傷害[/color]",
         "info": "消耗自身全部體力，使對手受到自身最大體力1/{0}的百分比傷害，同時使自身下只出場精靈前{1}回合免疫受到的攻擊傷害",
         "key": "",
         "param": null,
@@ -12487,7 +12487,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]先出手時50%的概率打出[color=#57c975]致命一擊[/color]，[color=#52a5f2]未觸發[/color]則令對手[color=#52a5f2]全屬性[/color]-{0}（boss有效）",
+        "analyze": "[sprite name=iconComp]先出手時50%的概率打出[color=#52a5f2]致命一擊[/color]，[color=#52a5f2]未觸發[/color]則令對手[color=#52a5f2]全屬性[/color]-{0}（boss有效）",
         "info": "先出手時50%的概率打出致命一擊，未觸發則令對手全屬性-{0}",
         "key": "",
         "param": null,
@@ -12622,7 +12622,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]犧牲自己，消除對手能力提升狀態、[color=#52a5f2]回合類效果[/color]、[color=#57c975]護盾[/color]、[color=#57c975]護罩[/color]、[color=#f35555]神耀能量[/color]、[color=#f35555]自然祝福[/color]，同時令對手{0}回合內屬性技能無效",
-        "info": "犧牲自己，消除對手能力提升狀態、回合類效果、護盾效果、護罩效果、神耀能量、自然祝福，同時令對手{0}回合內屬性技能無效",
+        "info": "犧牲自己，消除對手能力提升狀態、回合類效果、護盾、護罩、神耀能量、自然祝福，同時令對手{0}回合內屬性技能無效",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -12661,7 +12661,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]本回合打出[color=#57c975]致命一擊[/color]則令對手{0}回合屬性技能無效",
+        "analyze": "[sprite name=iconHit]本回合打出[color=#52a5f2]致命一擊[/color]則令對手{0}回合屬性技能無效",
         "info": "本回合打出致命一擊則令對手{0}回合屬性技能無效",
         "key": "",
         "param": null,
@@ -12770,8 +12770,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身所有體力，令自身下只[color=#57c975]登場[/color]精靈3回合內免疫異常狀態，若自身下只[color=#57c975]登場[/color]精靈為月照星魂則轉變為5回合",
-        "info": "消耗自身所有體力，令自身下只登場精靈3回合內免疫異常狀態，若自身下只登場精靈為月照星魂則轉變為5回合",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力，令自身下只[color=#57c975]登場[/color]精靈3回合內免疫異常狀態，若自身下只[color=#57c975]登場[/color]精靈為月照星魂則轉變為5回合",
+        "info": "消耗自身全部體力，令自身下只登場精靈3回合內免疫異常狀態，若自身下只登場精靈為月照星魂則轉變為5回合",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -12905,7 +12905,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]先出手時無視攻擊免疫效果（boss有效）",
+        "analyze": "[sprite name=iconInherent]先出手時無視[color=#52a5f2]攻擊免疫效果[/color]（boss有效）",
         "info": "先出手時無視攻擊免疫效果",
         "key": "",
         "param": null,
@@ -12914,7 +12914,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconComp]令對手[color=#52a5f2]全屬性[/color]-{0}且隨機{1}個技能PP值歸零，技能無效時消耗自身全部體力並令對手[color=#52a5f2]全屬性[/color]-1，[color=#52a5f2]然後[/color]對手下3次使用技能消耗的PP值為3倍",
+        "analyze": "[sprite name=iconHit]令對手[color=#52a5f2]全屬性[/color]-{0}且隨機{1}個技能PP值歸零，[sprite name=iconInherent] 技能無效時消耗自身全部體力並令對手[color=#52a5f2]全屬性[/color]-1，[color=#52a5f2]然後[/color]對手下3次使用技能消耗的PP值為3倍",
         "info": "令對手全屬性-{0}且隨機{1}個技能PP值歸零，技能無效時消耗自身全部體力並令對手全屬性-1，然後對手下3次使用技能消耗的PP值為3倍",
         "key": "",
         "param": null,
@@ -12932,7 +12932,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]先出手時免疫[color=#52a5f2]當回合[/color]受到的攻擊傷害，若對手為自身天敵則免疫並[color=#52a5f2]反彈[/color]給對手造成傷害值{0}%的[color=#52a5f2]百分比傷害[/color]",
+        "analyze": "[sprite name=iconHit]先出手時免疫[color=#52a5f2]當回合[/color]受到的[color=#52a5f2]攻擊傷害[/color]，若對手為自身天敵則免疫並[color=#52a5f2]反彈[/color]給對手造成傷害值{0}%的[color=#52a5f2]百分比傷害[/color]",
         "info": "先出手時免疫當回合受到的攻擊傷害，若對手為自身天敵則免疫並反彈給對手造成傷害值{0}%的百分比傷害",
         "key": "",
         "param": null,
@@ -12963,8 +12963,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身所有體力，令自身下只[color=#57c975]登場[/color]精靈獲得2次八荒之力效果，若自身下只[color=#57c975]登場[/color]精靈為混元天尊則轉變為3次",
-        "info": "消耗自身所有體力，令自身下只登場精靈獲得2次八荒之力效果，若自身下只登場精靈為混元天尊則轉變為3次",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力，令自身下只[color=#57c975]登場[/color]精靈獲得2次八荒之力效果，若自身下只[color=#57c975]登場[/color]精靈為混元天尊則轉變為3次",
+        "info": "消耗自身全部體力，令自身下只登場精靈獲得2次八荒之力效果，若自身下只登場精靈為混元天尊則轉變為3次",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -12972,7 +12972,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手體力上限高於{0}則造成的攻擊傷害提升{1}%，對手體力上限低於{2}則附加自身{3}值{4}%的[color=#52a5f2]百分比傷害[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]對手體力上限高於{0}則造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%，對手體力上限低於{2}則附加自身{3}值{4}%的[color=#52a5f2]百分比傷害[/color]（boss有效）",
         "info": "對手體力上限高於{0}則造成的攻擊傷害提升{1}%，對手體力上限低於{2}則附加自身{3}值{4}%的百分比傷害",
         "key": "",
         "param": [
@@ -13003,8 +13003,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身所有體力，削減對手本場戰鬥中{0}點體力上限",
-        "info": "消耗自身所有體力，削減對手本場戰鬥中{0}點體力上限",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力，削減對手本場戰鬥中{0}點體力上限",
+        "info": "消耗自身全部體力，削減對手本場戰鬥中{0}點體力上限",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -13057,8 +13057,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]將自身能力下降狀態反饋給對手，反饋成功則恢復自身所有體力，反饋失敗則解除自身能力下降狀態",
-        "info": "將自身能力下降狀態反饋給對手，反饋成功則恢復自身所有體力，反饋失敗則解除自身能力下降狀態",
+        "analyze": "[sprite name=iconHit]將自身能力下降狀態反饋給對手，反饋成功則恢復自身全部體力，反饋失敗則解除自身能力下降狀態",
+        "info": "將自身能力下降狀態反饋給對手，反饋成功則恢復自身全部體力，反饋失敗則解除自身能力下降狀態",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -13066,7 +13066,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%的概率造成的攻擊傷害提升{1}%，若出手時自身為滿體力則概率翻倍（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}%的概率造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%，若出手時自身為滿體力則概率翻倍（boss有效）",
         "info": "{0}%的概率造成的攻擊傷害提升{1}%，若出手時自身為滿體力則概率翻倍",
         "key": "",
         "param": null,
@@ -13075,7 +13075,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]隨機附加{0}-{1}點[color=#52a5f2]固定傷害[/color]，技能無效時減少對手所有技能PP1點",
+        "analyze": "[sprite name=iconHit]隨機附加{0}-{1}點[color=#52a5f2]固定傷害[/color]，[sprite name=iconInherent] 技能無效時減少對手所有技能PP1點",
         "info": "隨機附加{0}-{1}點固定傷害，技能無效時減少對手所有技能PP1點",
         "key": "",
         "param": null,
@@ -13084,7 +13084,7 @@
         "type": 3
       },
       {
-        "analyze": "[sprite name=iconHit]後出手則必定打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]後出手則必定打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "後出手則必定打出致命一擊",
         "key": "",
         "param": null,
@@ -13133,7 +13133,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]對手不存在[color=#f35555]神印[/color]則攻擊必定打出[color=#57c975]致命一擊[/color]，對手每存在1層[color=#f35555]神印[/color]則100%使對手隨機1項技能PP值歸零",
+        "analyze": "[sprite name=iconInherent]對手不存在[color=#f35555]神印[/color]則攻擊必定打出[color=#52a5f2]致命一擊[/color]，[sprite name=iconHit] 對手每存在1層[color=#f35555]神印[/color]則100%使對手隨機1項技能PP值歸零",
         "info": "對手不存在神印則攻擊必定打出致命一擊，對手每存在1層神印則100%使對手隨機1項技能PP值歸零",
         "key": "",
         "param": null,
@@ -13142,7 +13142,7 @@
         "type": 3
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害低於{0}時附加大量[color=#52a5f2]真實傷害[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]低於{0}時附加大量[color=#52a5f2]真實傷害[/color]（boss有效）",
         "info": "造成的攻擊傷害低於{0}時附加大量真實傷害",
         "key": "",
         "param": null,
@@ -13370,7 +13370,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]本回合未打出[color=#57c975]致命一擊[/color]則令對手隨機{0}個技能PP值歸零",
+        "analyze": "[sprite name=iconHit]本回合未打出[color=#52a5f2]致命一擊[/color]則令對手隨機{0}個技能PP值歸零",
         "info": "本回合未打出致命一擊則令對手隨機{0}個技能PP值歸零",
         "key": "",
         "param": null,
@@ -13379,7 +13379,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合若打出[color=#57c975]致命一擊[/color]則造成的攻擊傷害提升{1}%",
+        "analyze": "[sprite name=iconHit]下{0}回合若打出[color=#52a5f2]致命一擊[/color]則造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%",
         "info": "下{0}回合若打出致命一擊則造成的攻擊傷害提升{1}%",
         "key": "",
         "param": null,
@@ -13532,7 +13532,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身為聖念狀態時下2回合受到的攻擊傷害減少50%，自身為邪念狀態時下2回合造成的攻擊傷害提升50%",
+        "analyze": "[sprite name=iconHit]自身為聖念狀態時下2回合受到的[color=#52a5f2]攻擊傷害[/color]減少50%，自身為邪念狀態時下2回合造成的[color=#52a5f2]攻擊傷害[/color]提升50%",
         "info": "自身為聖念狀態時下2回合受到的攻擊傷害減少50%，自身為邪念狀態時下2回合造成的攻擊傷害提升50%",
         "key": "",
         "param": null,
@@ -13642,7 +13642,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]出手時若自身未滿體力則下回合自身受到的攻擊傷害減少{0}%",
+        "analyze": "[sprite name=iconHit]出手時若自身未滿體力則下回合自身受到的[color=#52a5f2]攻擊傷害[/color]減少{0}%",
         "info": "出手時若自身未滿體力則下回合自身受到的攻擊傷害減少{0}%",
         "key": "",
         "param": null,
@@ -13703,7 +13703,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]自身體力低於對手時100%的概率打出[color=#57c975]致命一擊[/color]",
+        "analyze": "[sprite name=iconInherent]自身體力低於對手時100%的概率打出[color=#52a5f2]致命一擊[/color]",
         "info": "自身體力低於對手時100%的概率打出致命一擊",
         "key": "",
         "param": null,
@@ -13748,7 +13748,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]若對手為鹹鹹粽則100%打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]若對手為鹹鹹粽則100%打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "若對手為鹹鹹粽則100%打出致命一擊",
         "key": "",
         "param": null,
@@ -13757,7 +13757,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconInherent]若對手為甜甜粽則100%打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]若對手為甜甜粽則100%打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "若對手為甜甜粽則100%打出致命一擊",
         "key": "",
         "param": null,
@@ -13800,7 +13800,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%令對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則自身下{2}回合攻擊必定[color=#57c975]致命一擊[/color]，觸發後{3}回合內若對手[color=#52a5f2]主動切換[/color]精靈則[color=#52a5f2]當回合[/color]開始後{4}%令對手[color=#57c975]{5}[/color]",
+        "analyze": "[sprite name=iconHit]{0}%令對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則自身下{2}回合攻擊必定[color=#52a5f2]致命一擊[/color]，觸發後{3}回合內若對手[color=#52a5f2]主動切換[/color]精靈則[color=#52a5f2]當回合[/color]開始後{4}%令對手[color=#57c975]{5}[/color]",
         "info": "{0}%令對手{1}，未觸發則自身下{2}回合攻擊必定致命一擊，觸發後{3}回合內若對手主動切換精靈則當回合開始後{4}%令對手{5}",
         "key": "",
         "param": [
@@ -13816,7 +13816,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]命中後附加自身最大體力{0}%的[color=#52a5f2]百分比傷害[/color]，若打出的攻擊傷害為奇數則額外恢復等量體力值",
+        "analyze": "[sprite name=iconHit]命中後附加自身最大體力{0}%的[color=#52a5f2]百分比傷害[/color]，若打出的[color=#52a5f2]攻擊傷害[/color]為奇數則額外恢復等量體力值",
         "info": "命中後附加自身最大體力{0}%的百分比傷害，若打出的攻擊傷害為奇數則額外恢復等量體力值",
         "key": "",
         "param": null,
@@ -14012,7 +14012,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內每回合{1}%對手屬性技能無效，[color=#52a5f2]未觸發[/color]則下{2}次受到的攻擊傷害減少{3}%（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}回合內每回合{1}%對手屬性技能無效，[color=#52a5f2]未觸發[/color]則下{2}次受到的[color=#52a5f2]攻擊傷害[/color]減少{3}%（boss有效）",
         "info": "{0}回合內每回合{1}%對手屬性技能無效，未觸發則下{2}次受到的攻擊傷害減少{3}%",
         "key": "",
         "param": null,
@@ -14108,7 +14108,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內每回合若自身未受到攻擊傷害則[color=#57c975]回合結束後[/color]附加對手最大體力1/{1}的[color=#52a5f2]百分比傷害[/color]（自身體力為0時也可觸發）",
+        "analyze": "[sprite name=iconHit]{0}回合內每回合若自身未受到[color=#52a5f2]攻擊傷害[/color]則[color=#57c975]回合結束後[/color]附加對手最大體力1/{1}的[color=#52a5f2]百分比傷害[/color]（自身體力為0時也可觸發）",
         "info": "{0}回合內每回合若自身未受到攻擊傷害則回合結束後附加對手最大體力1/{1}的百分比傷害（自身體力為0時也可觸發）",
         "key": "",
         "param": null,
@@ -14175,7 +14175,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內若自身未受到攻擊傷害則令對手[color=#52a5f2]全屬性[/color]-{1}",
+        "analyze": "[sprite name=iconHit]{0}回合內若自身未受到[color=#52a5f2]攻擊傷害[/color]則令對手[color=#52a5f2]全屬性[/color]-{1}",
         "info": "{0}回合內若自身未受到攻擊傷害則令對手全屬性-{1}",
         "key": "",
         "param": null,
@@ -14184,7 +14184,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]自身處於能力提升狀態時100%打出[color=#57c975]致命一擊[/color]",
+        "analyze": "[sprite name=iconInherent]自身處於能力提升狀態時100%打出[color=#52a5f2]致命一擊[/color]",
         "info": "自身處於能力提升狀態時100%打出致命一擊",
         "key": "",
         "param": null,
@@ -14193,7 +14193,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconInherent]出手時若自身滿體力則100%打出[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconInherent]出手時若自身滿體力則100%打出[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "出手時若自身滿體力則100%打出致命一擊",
         "key": "",
         "param": null,
@@ -14238,7 +14238,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內對手使用屬性技能時自身下{1}次受到的攻擊傷害減少{2}%",
+        "analyze": "[sprite name=iconHit]{0}回合內對手使用屬性技能時自身下{1}次受到的[color=#52a5f2]攻擊傷害[/color]減少{2}%",
         "info": "{0}回合內對手使用屬性技能時自身下{1}次受到的攻擊傷害減少{2}%",
         "key": "",
         "param": null,
@@ -14274,7 +14274,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%概率造成的攻擊傷害為{1}倍，對手每存在1層[color=#f35555]致命裂痕[/color]則概率提升{2}%，[color=#52a5f2]未觸發[/color]則{3}回合內令對手使用的屬性技能無效",
+        "analyze": "[sprite name=iconHit]{0}%概率造成的[color=#52a5f2]攻擊傷害[/color]為{1}倍，對手每存在1層[color=#f35555]致命裂痕[/color]則概率提升{2}%，[color=#52a5f2]未觸發[/color]則{3}回合內令對手使用的屬性技能無效",
         "info": "{0}%概率造成的攻擊傷害為{1}倍，對手每存在1層致命裂痕則概率提升{2}%，未觸發則{3}回合內令對手使用的屬性技能無效",
         "key": "",
         "param": null,
@@ -14368,7 +14368,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]隨機附加給對手{0}-{1}點[color=#52a5f2]固定傷害[/color]，若打出[color=#57c975]致命一擊[/color]則效果轉變為[color=#52a5f2]吸取[/color]對手{2}-{3}點體力（boss有效）",
+        "analyze": "[sprite name=iconHit]隨機附加給對手{0}-{1}點[color=#52a5f2]固定傷害[/color]，若打出[color=#52a5f2]致命一擊[/color]則效果轉變為[color=#52a5f2]吸取[/color]對手{2}-{3}點體力（boss有效）",
         "info": "隨機附加給對手{0}-{1}點固定傷害，若打出致命一擊則效果轉變為吸取對手{2}-{3}點體力",
         "key": "",
         "param": null,
@@ -14422,7 +14422,7 @@
       },
       {
         "analyze": "[sprite name=iconHit][color=#52a5f2]當回合[/color]若自身先出手則令對手使用的威力值低於{0}的攻擊技能無效，若[color=#57c975]擊敗[/color]對手則攻擊無效效果延續至下回合",
-        "info": "當回合若自身先出手則令對手使用的威力低於{0}的攻擊技能無效，若擊敗對手則攻擊無效效果延續至下回合",
+        "info": "當回合若自身先出手則令對手使用的威力值低於{0}的攻擊技能無效，若擊敗對手則攻擊無效效果延續至下回合",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -14430,8 +14430,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]全屬性[/color]+{0}，自身背包內每陣亡1隻精靈則{1}%的概率強化效果翻倍（boss有效）",
-        "info": "全屬性+{0}，自身背包內每陣亡1隻精靈則{1}%的概率強化效果翻倍",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]全屬性[/color]+{0}，己方出戰陣容每有1隻陣亡精靈{1}%效果翻倍（boss有效）",
+        "info": "全屬性+{0}，己方出戰陣容每有1隻陣亡精靈{1}%效果翻倍",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -14466,8 +14466,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]全屬性[/color]+{0}，自身背包內每存活1隻精靈則{1}%的概率強化效果翻倍（boss有效）",
-        "info": "全屬性+{0}，自身背包內每存活1隻精靈則{1}%的概率強化效果翻倍",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]全屬性[/color]+{0}，己方出戰陣容每有1隻存活精靈{1}%效果翻倍（boss有效）",
+        "info": "全屬性+{0}，己方出戰陣容每有1隻存活精靈{1}%效果翻倍",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -14488,7 +14488,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害不低於{0}，若對手處於能力提升狀態則造成的攻擊傷害不低於{1}（boss有效）",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]不低於{0}，若對手處於能力提升狀態則造成的[color=#52a5f2]攻擊傷害[/color]不低於{1}（boss有效）",
         "info": "造成的攻擊傷害不低於{0}，若對手處於能力提升狀態則造成的攻擊傷害不低於{1}",
         "key": "",
         "param": null,
@@ -14546,7 +14546,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]附加給自身{0}點[color=#52a5f2]固定傷害[/color]（致死時令自身殘留1點體力），附加給對手{1}點[color=#52a5f2]固定傷害[/color]，令自身下{2}次受到的攻擊傷害[color=#52a5f2]轉化[/color]為體力",
+        "analyze": "[sprite name=iconHit]附加給自身{0}點[color=#52a5f2]固定傷害[/color]（致死時令自身殘留1點體力），附加給對手{1}點[color=#52a5f2]固定傷害[/color]，令自身下{2}次受到的[color=#52a5f2]攻擊傷害[/color][color=#52a5f2]轉化[/color]為體力",
         "info": "附加給自身{0}點固定傷害（致死時令自身殘留1點體力），附加給對手{1}點固定傷害，令自身下{2}次受到的攻擊傷害轉化為體力",
         "key": "",
         "param": null,
@@ -14586,7 +14586,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手能力提升狀態，[color=#52a5f2]吸取[/color]成功則下{0}次受到的攻擊傷害減少{1}點（boss有效）",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手能力提升狀態，[color=#52a5f2]吸取[/color]成功則下{0}次受到的[color=#52a5f2]攻擊傷害[/color]減少{1}點（boss有效）",
         "info": "吸取對手能力提升狀態，吸取成功則下{0}次受到的攻擊傷害減少{1}點",
         "key": "",
         "param": null,
@@ -14631,7 +14631,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]先出手時造成的攻擊傷害提升{0}%，若對手當前體力值高於自身則[color=#52a5f2]傷害額外提升[/color]{1}%（boss有效）",
+        "analyze": "[sprite name=iconHit]先出手時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若對手當前體力值高於自身則[color=#52a5f2]傷害額外提升[/color]{1}%（boss有效）",
         "info": "先出手時造成的攻擊傷害提升{0}%，若對手當前體力值高於自身則傷害額外提升{1}%",
         "key": "",
         "param": null,
@@ -14662,7 +14662,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]本回合未打出[color=#57c975]致命一擊[/color]則恢復自己所有技能{0}點PP值並降低對手所有技能{1}點PP值",
+        "analyze": "[sprite name=iconHit]本回合未打出[color=#52a5f2]致命一擊[/color]則恢復自己所有技能{0}點PP值並降低對手所有技能{1}點PP值",
         "info": "本回合未打出致命一擊則恢復自己所有技能{0}點PP值並降低對手所有技能{1}點PP值",
         "key": "",
         "param": null,
@@ -14819,7 +14819,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]命中後造成的攻擊傷害為0時[color=#52a5f2]吸取[/color]對手最大體力的{0}%",
+        "analyze": "[sprite name=iconHit]命中後造成的[color=#52a5f2]攻擊傷害[/color]為0時[color=#52a5f2]吸取[/color]對手最大體力的{0}%",
         "info": "命中後造成的攻擊傷害為0時吸取對手最大體力的{0}%",
         "key": "",
         "param": null,
@@ -14922,7 +14922,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內若對手使用屬性技能，則使用屬性技能後的下{1}回合造成的攻擊傷害減少{2}點",
+        "analyze": "[sprite name=iconHit]{0}回合內若對手使用屬性技能，則使用屬性技能後的下{1}回合造成的[color=#52a5f2]攻擊傷害[/color]減少{2}點",
         "info": "{0}回合內若對手使用屬性技能，則使用屬性技能後的下{1}回合造成的攻擊傷害減少{2}點",
         "key": "",
         "param": null,
@@ -14931,7 +14931,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]後出手時造成的攻擊傷害提升{0}%，若對手當前體力值高於自身則[color=#52a5f2]傷害額外提升[/color]{1}%（boss有效）",
+        "analyze": "[sprite name=iconHit]後出手時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若對手當前體力值高於自身則[color=#52a5f2]傷害額外提升[/color]{1}%（boss有效）",
         "info": "後出手時造成的攻擊傷害提升{0}%，若對手當前體力值高於自身則傷害額外提升{1}%",
         "key": "",
         "param": null,
@@ -14940,7 +14940,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#57c975]擊敗[/color]對手則下{0}回合自身造成的攻擊傷害提升{1}%，若[color=#52a5f2]以[/color][color=#57c975]致命一擊[/color][color=#57c975]擊敗[/color]對手則傷害再提升{2}%",
+        "analyze": "[sprite name=iconHit][color=#57c975]擊敗[/color]對手則下{0}回合自身造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%，若[color=#52a5f2]以[/color][color=#52a5f2]致命一擊[/color][color=#57c975]擊敗[/color]對手則傷害再提升{2}%",
         "info": "擊敗對手則下{0}回合自身造成的攻擊傷害提升{1}%，若以致命一擊擊敗對手則傷害再提升{2}%",
         "key": "",
         "param": null,
@@ -14967,7 +14967,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]未打出[color=#57c975]致命一擊[/color]則自身下{0}回合攻擊技能額外[color=#52a5f2]先制[/color]+{1}（boss有效）",
+        "analyze": "[sprite name=iconHit]未打出[color=#52a5f2]致命一擊[/color]則自身下{0}回合攻擊技能額外[color=#52a5f2]先制[/color]+{1}（boss有效）",
         "info": "未打出致命一擊則自身下{0}回合攻擊技能額外先制+{1}",
         "key": "",
         "param": null,
@@ -14985,7 +14985,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]{0}%[color=#52a5f2]秒殺[/color]對手，技能無效時消耗自身全部體力且對手下{1}回合[color=#52a5f2]先制[/color]-{2}",
+        "analyze": "[sprite name=iconHit]{0}%[color=#52a5f2]秒殺[/color]對手，[sprite name=iconInherent] 技能無效時消耗自身全部體力且對手下{1}回合[color=#52a5f2]先制[/color]-{2}",
         "info": "{0}%秒殺對手，技能無效時消耗自身全部體力且對手下{1}回合先制-{2}",
         "key": "",
         "param": null,
@@ -14994,7 +14994,7 @@
         "type": 3
       },
       {
-        "analyze": "[sprite name=iconHit]附加對手上回合造成攻擊傷害{0}%的[color=#52a5f2]百分比傷害[/color]，後出手時效果提升{1}%",
+        "analyze": "[sprite name=iconHit]附加對手上回合造成[color=#52a5f2]攻擊傷害[/color]{0}%的[color=#52a5f2]百分比傷害[/color]，後出手時效果提升{1}%",
         "info": "附加對手上回合造成攻擊傷害{0}%的百分比傷害，後出手時效果提升{1}%",
         "key": "",
         "param": null,
@@ -15025,7 +15025,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%的概率造成的攻擊傷害翻倍，[color=#52a5f2]未觸發[/color]則令自身[color=#52a5f2]全屬性[/color]+{1}（boss有效）",
+        "analyze": "[sprite name=iconHit]{0}%的概率造成的[color=#52a5f2]攻擊傷害[/color]翻倍，[color=#52a5f2]未觸發[/color]則令自身[color=#52a5f2]全屬性[/color]+{1}（boss有效）",
         "info": "{0}%的概率造成的攻擊傷害翻倍，未觸發則令自身全屬性+{1}",
         "key": "",
         "param": null,
@@ -15034,7 +15034,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]攻擊命中後50%的概率造成2倍傷害，[color=#52a5f2]未觸發[/color]則戰鬥結束後隨機獲得5000-10000泰坦之靈（泰坦之靈每日最多可[color=#52a5f2]以[/color]獲得10次）",
+        "analyze": "[sprite name=iconHit]攻擊命中後50%的概率造成2倍傷害，[color=#52a5f2]未觸發[/color]則戰鬥結束後隨機獲得5000-10000泰坦之靈（泰坦之靈每日最多可以獲得10次）",
         "info": "攻擊命中後50%的概率造成2倍傷害，未觸發則戰鬥結束後隨機獲得5000-10000泰坦之靈（泰坦之靈每日最多可以獲得10次）",
         "key": "",
         "param": null,
@@ -15043,7 +15043,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害為奇數則{0}%令對手[color=#57c975]{1}[/color]，造成的攻擊傷害為偶數則{2}%令對手[color=#57c975]{3}[/color]",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]為奇數則{0}%令對手[color=#57c975]{1}[/color]，造成的[color=#52a5f2]攻擊傷害[/color]為偶數則{2}%令對手[color=#57c975]{3}[/color]",
         "info": "造成的攻擊傷害為奇數則{0}%令對手{1}，造成的攻擊傷害為偶數則{2}%令對手{3}",
         "key": "",
         "param": [
@@ -15086,7 +15086,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功則{0}%令對手[color=#57c975]{1}[/color]，若對手不處於[color=#52a5f2]回合類效果[/color]則造成的攻擊傷害提升{2}%",
+        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功則{0}%令對手[color=#57c975]{1}[/color]，若對手不處於[color=#52a5f2]回合類效果[/color]則造成的[color=#52a5f2]攻擊傷害[/color]提升{2}%",
         "info": "消除對手回合類效果，消除成功則{0}%令對手{1}，若對手不處於回合類效果則造成的攻擊傷害提升{2}%",
         "key": "",
         "param": [
@@ -15188,7 +15188,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若對手當前精靈未攜帶技能石則造成的攻擊傷害提升{0}%（boss有效）",
+        "analyze": "[sprite name=iconHit]若對手當前精靈未攜帶技能石則造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%（boss有效）",
         "info": "若對手當前精靈未攜帶技能石則造成的攻擊傷害提升{0}%",
         "key": "",
         "param": null,
@@ -15197,7 +15197,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合自身造成物理攻擊傷害後{1}%使對手[color=#57c975]{2}[/color]",
+        "analyze": "[sprite name=iconHit]下{0}回合自身造成物理[color=#52a5f2]攻擊傷害[/color]後{1}%使對手[color=#57c975]{2}[/color]",
         "info": "下{0}回合自身造成物理攻擊傷害後{1}%使對手{2}",
         "key": "",
         "param": [
@@ -15210,7 +15210,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合自身造成特殊攻擊傷害後{1}%使對手[color=#57c975]{2}[/color]",
+        "analyze": "[sprite name=iconHit]下{0}回合自身造成特殊[color=#52a5f2]攻擊傷害[/color]後{1}%使對手[color=#57c975]{2}[/color]",
         "info": "下{0}回合自身造成特殊攻擊傷害後{1}%使對手{2}",
         "key": "",
         "param": [
@@ -15232,7 +15232,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]本回合若未打出[color=#57c975]致命一擊[/color]則下{0}回合自身攻擊必定[color=#57c975]致命一擊[/color]（boss有效）",
+        "analyze": "[sprite name=iconHit]本回合若未打出[color=#52a5f2]致命一擊[/color]則下{0}回合自身攻擊必定[color=#52a5f2]致命一擊[/color]（boss有效）",
         "info": "本回合若未打出致命一擊則下{0}回合自身攻擊必定致命一擊",
         "key": "",
         "param": null,
@@ -15428,7 +15428,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]將自身下{0}次受到的攻擊傷害[color=#52a5f2]轉化[/color]為等量[color=#57c975]護盾[/color]，最多獲得{1}點",
+        "analyze": "[sprite name=iconHit]將自身下{0}次受到的[color=#52a5f2]攻擊傷害[/color][color=#52a5f2]轉化[/color]為等量[color=#57c975]護盾[/color]，最多獲得{1}點",
         "info": "將自身下{0}次受到的攻擊傷害轉化為等量護盾，最多獲得{1}點",
         "key": "",
         "param": null,
@@ -15580,7 +15580,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內對手使用技能時自身免疫對手下1次非[color=#57c975]致命一擊[/color]造成的攻擊傷害",
+        "analyze": "[sprite name=iconHit]{0}回合內對手使用技能時自身免疫對手下1次非[color=#52a5f2]致命一擊[/color]造成的[color=#52a5f2]攻擊傷害[/color]",
         "info": "{0}回合內對手使用技能時自身免疫對手下1次非致命一擊造成的攻擊傷害",
         "key": "",
         "param": null,
@@ -15665,7 +15665,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}次受到攻擊傷害時，若傷害高於{1}，則自身恢復全部體力",
+        "analyze": "[sprite name=iconHit]下{0}次受到[color=#52a5f2]攻擊傷害[/color]時，若傷害高於{1}，則自身恢復全部體力",
         "info": "下{0}次受到攻擊傷害時，若傷害高於{1}，則自身恢復全部體力",
         "key": "",
         "param": null,
@@ -15745,7 +15745,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若上回合自身未受到攻擊傷害則附加對手最大體力1/{0}的[color=#52a5f2]百分比傷害[/color]",
+        "analyze": "[sprite name=iconHit]若上回合自身未受到[color=#52a5f2]攻擊傷害[/color]則附加對手最大體力1/{0}的[color=#52a5f2]百分比傷害[/color]",
         "info": "若上回合自身未受到攻擊傷害則附加對手最大體力1/{0}的百分比傷害",
         "key": "",
         "param": null,
@@ -15754,7 +15754,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若上回合自身受到了攻擊傷害則下{0}次受到的攻擊傷害不會超過上回合所受攻擊傷害的數額",
+        "analyze": "[sprite name=iconHit]若上回合自身受到了[color=#52a5f2]攻擊傷害[/color]則下{0}次受到的[color=#52a5f2]攻擊傷害[/color]不會超過上回合所受[color=#52a5f2]攻擊傷害[/color]的數額",
         "info": "若上回合自身受到了攻擊傷害則下{0}次受到的攻擊傷害不會超過上回合所受攻擊傷害的數額",
         "key": "",
         "param": null,
@@ -15790,8 +15790,8 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]若對手為雄性精靈，則未陷入[color=#f35555]失心迷陣[/color]時令對手陷入[color=#f35555]失心迷陣[/color]，陷入[color=#f35555]失心迷陣[/color]時當次攻擊不消耗自身PP值；若對手不為雄性精靈，則恢復自身所有體力",
-        "info": "若對手為雄性精靈，則未陷入失心迷陣時令對手陷入失心迷陣，陷入失心迷陣時當次攻擊不消耗自身PP值；若對手不為雄性精靈，則恢復自身所有體力",
+        "analyze": "[sprite name=iconHit]若對手為雄性精靈，則未陷入[color=#f35555]失心迷陣[/color]時令對手陷入[color=#f35555]失心迷陣[/color]，陷入[color=#f35555]失心迷陣[/color]時當次攻擊不消耗自身PP值；若對手不為雄性精靈，則恢復自身全部體力",
+        "info": "若對手為雄性精靈，則未陷入失心迷陣時令對手陷入失心迷陣，陷入失心迷陣時當次攻擊不消耗自身PP值；若對手不為雄性精靈，則恢復自身全部體力",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -15928,7 +15928,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若低於{0}則附加給對手{1}點[color=#52a5f2]真實傷害[/color]",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若低於{0}則附加給對手{1}點[color=#52a5f2]真實傷害[/color]",
         "info": "造成的攻擊傷害若低於{0}則附加給對手{1}點真實傷害",
         "key": "",
         "param": null,
@@ -16035,7 +16035,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#f35555][color=#f35555]聖劍[/color]重鑄[/color]期間若[color=#57c975]擊敗[/color]對手則解放雙方場上所有[color=#f35555]聖劍[/color]，每解放1柄則隨機為對方下只出戰精靈附加1種異常狀態",
+        "analyze": "[sprite name=iconHit][color=#f35555]聖劍重鑄[/color]期間若[color=#57c975]擊敗[/color]對手則解放雙方場上所有[color=#f35555]聖劍[/color]，每解放1柄則隨機為對方下只出戰精靈附加1種異常狀態",
         "info": "聖劍重鑄期間若擊敗對手則解放雙方場上所有聖劍，每解放1柄則隨機為對方下只出戰精靈附加1種異常狀態",
         "key": "",
         "param": null,
@@ -16071,7 +16071,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身下{0}次受到的攻擊傷害不超過{1}，並[color=#52a5f2]反彈[/color]給對手原本超出部分{2}%的[color=#52a5f2]百分比傷害[/color]",
+        "analyze": "[sprite name=iconHit]自身下{0}次受到的[color=#52a5f2]攻擊傷害[/color]不超過{1}，並[color=#52a5f2]反彈[/color]給對手原本超出部分{2}%的[color=#52a5f2]百分比傷害[/color]",
         "info": "自身下{0}次受到的攻擊傷害不超過{1}，並反彈給對手原本超出部分{2}%的百分比傷害",
         "key": "",
         "param": null,
@@ -16129,7 +16129,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若打出[color=#57c975]致命一擊[/color]則造成的攻擊傷害提升{0}%",
+        "analyze": "[sprite name=iconHit]若打出[color=#52a5f2]致命一擊[/color]則造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%",
         "info": "若打出致命一擊則造成的攻擊傷害提升{0}%",
         "key": "",
         "param": null,
@@ -16156,7 +16156,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若高於{0}則{1}%令對手[color=#57c975]{2}[/color]",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若高於{0}則{1}%令對手[color=#57c975]{2}[/color]",
         "info": "造成的攻擊傷害若高於{0}則{1}%令對手{2}",
         "key": "",
         "param": [
@@ -16187,7 +16187,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若本次攻擊未打出[color=#57c975]致命一擊[/color]則自身下{0}次[color=#52a5f2]技能先制[/color]+{1}",
+        "analyze": "[sprite name=iconHit]若本次攻擊未打出[color=#52a5f2]致命一擊[/color]則自身下{0}次[color=#52a5f2]技能先制[/color]+{1}",
         "info": "若本次攻擊未打出致命一擊則自身下{0}次技能先制+{1}",
         "key": "",
         "param": null,
@@ -16196,7 +16196,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身全部體力，使[color=#52a5f2]己方[/color]下只出戰精靈[color=#57c975][color=#57c975]登場[/color]時[/color]立即恢復{0}點體力且[color=#52a5f2]首次[/color]使用技能後恢復{1}點體力",
+        "analyze": "[sprite name=iconHit]消耗自身全部體力，使[color=#52a5f2]己方[/color]下只出戰精靈[color=#57c975]登場時[/color]立即恢復{0}點體力且[color=#52a5f2]首次[/color]使用技能後恢復{1}點體力",
         "info": "消耗自身全部體力，使己方下只出戰精靈登場時立即恢復{0}點體力且首次使用技能後恢復{1}點體力",
         "key": "",
         "param": null,
@@ -16268,8 +16268,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內每回合使用技能恢復自身最大體力的1/{1}，使用時若自身不處於能力提升狀態則額外附加對手最大體力1/{2}的[color=#52a5f2]百分比傷害[/color]",
-        "info": "{0}回合內每回合使用技能恢復自身最大體力的1/{1}，使用時若自身不處於能力提升狀態則額外附加對手最大體力1/{2}的百分比傷害",
+        "analyze": "[sprite name=iconHit]{0}回合內每回合使用技能額外恢復自身最大體力的1/{1}，若自身不處於能力提升狀態則附加對手最大體力1/{2}的[color=#52a5f2]百分比傷害[/color]",
+        "info": "{0}回合內每回合使用技能額外恢復自身最大體力的1/{1}，若自身不處於能力提升狀態則附加對手最大體力1/{2}的百分比傷害",
         "key": "",
         "param": null,
         "argsNum": 3,
@@ -16295,8 +16295,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身每處於一種能力提升、能力下降、異常狀態則附加{0}點[color=#52a5f2]固定傷害[/color]，自身每有1層[color=#f35555]龍膽[/color]視為自身至少處於一種",
-        "info": "自身每處於一種能力提升、能力下降、異常狀態則附加{0}點固定傷害，自身每有1層龍膽視為自身至少處於一種",
+        "analyze": "[sprite name=iconHit]自身每處於1種能力提升、能力下降、異常狀態則附加{0}點[color=#52a5f2]固定傷害[/color]，自身每有1層[color=#f35555]龍膽[/color]視為自身至少處於一種",
+        "info": "自身每處於1種能力提升、能力下降、異常狀態則附加{0}點固定傷害，自身每有1層龍膽視為自身至少處於一種",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -16400,7 +16400,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]先出手時[color=#52a5f2]吸取[/color]對手最大體力的1/{0}且[color=#52a5f2]當回合[/color]對手無法造成攻擊傷害",
+        "analyze": "[sprite name=iconHit]先出手時[color=#52a5f2]吸取[/color]對手最大體力的1/{0}且[color=#52a5f2]當回合[/color]對手無法造成[color=#52a5f2]攻擊傷害[/color]",
         "info": "先出手時吸取對手最大體力的1/{0}且當回合對手無法造成攻擊傷害",
         "key": "",
         "param": null,
@@ -16434,7 +16434,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身存在[color=#57c975]護罩[/color]則造成的攻擊傷害翻倍",
+        "analyze": "[sprite name=iconHit]自身存在[color=#57c975]護罩[/color]則造成的[color=#52a5f2]攻擊傷害[/color]翻倍",
         "info": "自身存在護罩則造成的攻擊傷害翻倍",
         "key": "",
         "param": null,
@@ -16453,7 +16453,7 @@
       },
       {
         "analyze": "[sprite name=iconHit][color=#52a5f2]當回合[/color]若自身先出手則令對手使用的威力值低於{0}的攻擊技能無效，自身每有{1}支[color=#f35555]滅神之箭[/color]則無效範圍提升{2}點[color=#52a5f2]威力[/color]，若[color=#57c975]擊敗[/color]對手則攻擊無效效果延續至下回合",
-        "info": "當回合若自身先出手則令對手使用的威力低於{0}的攻擊技能無效，自身每有{1}支滅神之箭則無效範圍提升{2}點威力，若擊敗對手則攻擊無效效果延續至下回合",
+        "info": "當回合若自身先出手則令對手使用的威力值低於{0}的攻擊技能無效，自身每有{1}支滅神之箭則無效範圍提升{2}點威力，若擊敗對手則攻擊無效效果延續至下回合",
         "key": "",
         "param": null,
         "argsNum": 3,
@@ -16528,7 +16528,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手能力提升狀態，[color=#52a5f2]吸取[/color]成功則自身下{0}回合造成的攻擊傷害提升{1}%，若對手不處於能力提升狀態則自身下{2}回合[color=#52a5f2]先制[/color]+{3}",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手能力提升狀態，[color=#52a5f2]吸取[/color]成功則自身下{0}回合造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%，若對手不處於能力提升狀態則自身下{2}回合[color=#52a5f2]先制[/color]+{3}",
         "info": "吸取對手能力提升狀態，吸取成功則自身下{0}回合造成的攻擊傷害提升{1}%，若對手不處於能力提升狀態則自身下{2}回合先制+{3}",
         "key": "",
         "param": null,
@@ -16559,7 +16559,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害提升{0}%，若未[color=#57c975]擊敗[/color]對手則對手[color=#57c975]回合結束後[/color]其恢復最大體力的1/{1}（boss有效）",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若未[color=#57c975]擊敗[/color]對手則對手[color=#57c975]回合結束後[/color]其恢復最大體力的1/{1}（boss有效）",
         "info": "造成的攻擊傷害提升{0}%，若未擊敗對手則對手回合結束後其恢復最大體力的1/{1}",
         "key": "",
         "param": null,
@@ -16617,7 +16617,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]{0}%使對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則附加{2}點[color=#52a5f2]真實傷害[/color]，技能無效時100%使對手[color=#57c975]疲憊[/color]並附加400點[color=#52a5f2]真實傷害[/color]",
+        "analyze": "[sprite name=iconHit]{0}%使對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則附加{2}點[color=#52a5f2]真實傷害[/color]，[sprite name=iconInherent] 技能無效時100%使對手[color=#57c975]疲憊[/color]並附加400點[color=#52a5f2]真實傷害[/color]",
         "info": "{0}%使對手{1}，未觸發則附加{2}點真實傷害，技能無效時100%使對手疲憊並附加400點真實傷害",
         "key": "",
         "param": [
@@ -16666,7 +16666,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconInherent]再現本次[color=#57c975]登場[/color]所[color=#f35555]解析[/color]的技能（[color=#52a5f2]當回合[/color]觸發的[color=#52a5f2]先制[/color]修改效果無法再現），若本次[color=#57c975]登場[/color]尚未[color=#f35555]解析[/color]技能或[color=#f35555]解析[/color]的技能與本技能同名，則附加300點[color=#52a5f2]真實傷害[/color]並恢復等量體力，若再現的技能為攻擊技能，則造成的攻擊傷害提升50%，若再現的技能為屬性技能，則恢復自身所有其他技能1點PP值",
+        "analyze": "[sprite name=iconInherent]再現本次[color=#57c975]登場[/color]所[color=#f35555]解析[/color]的技能（[color=#52a5f2]當回合[/color]觸發的[color=#52a5f2]先制[/color]修改效果無法再現），若本次[color=#57c975]登場[/color]尚未[color=#f35555]解析[/color]技能或[color=#f35555]解析[/color]的技能與本技能同名，則附加300點[color=#52a5f2]真實傷害[/color]並恢復等量體力，若再現的技能為攻擊技能，則造成的[color=#52a5f2]攻擊傷害[/color]提升50%，若再現的技能為屬性技能，則恢復自身所有其他技能1點PP值",
         "info": "再現本次登場所解析的技能（當回合觸發的先制修改效果無法再現），若本次登場尚未解析技能或解析的技能與本技能同名，則附加300點真實傷害並恢復等量體力，若再現的技能為攻擊技能，則造成的攻擊傷害提升50%，若再現的技能為屬性技能，則恢復自身所有其他技能1點PP值",
         "key": "",
         "param": null,
@@ -16697,7 +16697,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則{0}回合內對手造成的攻擊傷害不超過{1}點，若對手不處於能力提升狀態則{2}回合內對手所有體力恢復效果減少{3}%（boss有效）",
+        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則{0}回合內對手造成的[color=#52a5f2]攻擊傷害[/color]不超過{1}點，若對手不處於能力提升狀態則{2}回合內對手所有體力恢復效果減少{3}%（boss有效）",
         "info": "消除對手能力提升狀態，消除成功則{0}回合內對手造成的攻擊傷害不超過{1}點，若對手不處於能力提升狀態則{2}回合內對手所有體力恢復效果減少{3}%",
         "key": "",
         "param": null,
@@ -16706,7 +16706,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合自身技能將對手的能力提升效果視為能力下降效果，對手不處於能力提升狀態時改為造成的攻擊傷害翻倍",
+        "analyze": "[sprite name=iconHit]下{0}回合自身技能將對手的能力提升效果視為能力下降效果，對手不處於能力提升狀態時改為造成的[color=#52a5f2]攻擊傷害[/color]翻倍",
         "info": "下{0}回合自身技能將對手的能力提升效果視為能力下降效果，對手不處於能力提升狀態時改為造成的攻擊傷害翻倍",
         "key": "",
         "param": null,
@@ -16966,7 +16966,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}次攻擊技能無視攻擊免疫效果",
+        "analyze": "[sprite name=iconHit]下{0}次攻擊技能無視[color=#52a5f2]攻擊免疫效果[/color]",
         "info": "下{0}次攻擊技能無視攻擊免疫效果",
         "key": "",
         "param": null,
@@ -17054,7 +17054,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]己方[/color]場下每死亡一隻精靈則造成的攻擊傷害提升{0}%（boss有效）",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]己方[/color]場下每死亡一隻精靈則造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%（boss有效）",
         "info": "己方場下每死亡一隻精靈則造成的攻擊傷害提升{0}%",
         "key": "",
         "param": null,
@@ -17180,7 +17180,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}次攻擊技能必定打出偶數攻擊傷害",
+        "analyze": "[sprite name=iconHit]下{0}次攻擊技能必定打出偶數[color=#52a5f2]攻擊傷害[/color]",
         "info": "下{0}次攻擊技能必定打出偶數攻擊傷害",
         "key": "",
         "param": null,
@@ -17198,7 +17198,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]命中後[color=#52a5f2]吸取[/color]對手最大體力的{0}%，若打出的攻擊傷害為偶數則效果翻倍",
+        "analyze": "[sprite name=iconHit]命中後[color=#52a5f2]吸取[/color]對手最大體力的{0}%，若打出的[color=#52a5f2]攻擊傷害[/color]為偶數則效果翻倍",
         "info": "命中後吸取對手最大體力的{0}%，若打出的攻擊傷害為偶數則效果翻倍",
         "key": "",
         "param": null,
@@ -17238,7 +17238,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}%的概率造成的攻擊傷害為{1}倍",
+        "analyze": "[sprite name=iconHit]{0}%的概率造成的[color=#52a5f2]攻擊傷害[/color]為{1}倍",
         "info": "{0}%的概率造成的攻擊傷害為{1}倍",
         "key": "",
         "param": null,
@@ -17274,7 +17274,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身持有[color=#f35555]聖雷華冠[/color]時造成的攻擊傷害翻倍",
+        "analyze": "[sprite name=iconHit]自身持有[color=#f35555]聖雷華冠[/color]時造成的[color=#52a5f2]攻擊傷害[/color]翻倍",
         "info": "自身持有聖雷華冠時造成的攻擊傷害翻倍",
         "key": "",
         "param": null,
@@ -17283,7 +17283,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功{0}%令對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則造成的攻擊傷害翻倍",
+        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功{0}%令對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則造成的[color=#52a5f2]攻擊傷害[/color]翻倍",
         "info": "消除對手回合類效果，消除成功{0}%令對手{1}，未觸發則造成的攻擊傷害翻倍",
         "key": "",
         "param": [
@@ -17350,7 +17350,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，若消除成功且自身持有[color=#f35555]回體[/color]Ⅰ則下回合造成的攻擊傷害提升{0}%，若消除成功且對手持有[color=#f35555]失體[/color]Ⅰ則下回合造成的[color=#52a5f2]固定傷害[/color]、[color=#52a5f2]百分比傷害[/color]提升{1}%",
+        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，若消除成功且自身持有[color=#f35555]回體[/color]Ⅰ則下回合造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若消除成功且對手持有[color=#f35555]失體[/color]Ⅰ則下回合造成的[color=#52a5f2]固定傷害[/color]、[color=#52a5f2]百分比傷害[/color]提升{1}%",
         "info": "消除對手能力提升狀態，若消除成功且自身持有回體Ⅰ則下回合造成的攻擊傷害提升{0}%，若消除成功且對手持有失體Ⅰ則下回合造成的固定傷害、百分比傷害提升{1}%",
         "key": "",
         "param": null,
@@ -17447,7 +17447,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]自身持有[color=#f35555]擁君之盾[/color]時[color=#52a5f2]先制[/color]+1且造成的攻擊傷害翻倍",
+        "analyze": "[sprite name=iconComp]自身持有[color=#f35555]擁君之盾[/color]時[color=#52a5f2]先制[/color]+1且造成的[color=#52a5f2]攻擊傷害[/color]翻倍",
         "info": "自身持有擁君之盾時先制+1且造成的攻擊傷害翻倍",
         "key": "",
         "param": null,
@@ -17487,7 +17487,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若低於{0}則{1}回合內免疫並[color=#52a5f2]反彈[/color]自身受到的異常狀態",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若低於{0}則{1}回合內免疫並[color=#52a5f2]反彈[/color]自身受到的異常狀態",
         "info": "造成的攻擊傷害若低於{0}則{1}回合內免疫並反彈自身受到的異常狀態",
         "key": "",
         "param": null,
@@ -17509,7 +17509,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]雙方6項能力等級狀態全部相同時造成的攻擊傷害翻倍",
+        "analyze": "[sprite name=iconHit]雙方6項能力等級狀態全部相同時造成的[color=#52a5f2]攻擊傷害[/color]翻倍",
         "info": "雙方6項能力等級狀態全部相同時造成的攻擊傷害翻倍",
         "key": "",
         "param": null,
@@ -17536,7 +17536,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害提升{0}%，若自身持有紅色或[color=#f35555]白色龍鱗[/color]則增傷效果翻倍",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若自身持有紅色或[color=#f35555]白色龍鱗[/color]則增傷效果翻倍",
         "info": "造成的攻擊傷害提升{0}%，若自身持有紅色或白色龍鱗則增傷效果翻倍",
         "key": "",
         "param": null,
@@ -17626,7 +17626,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]該技能在戰鬥中需要通過武心嬋專屬特性解封後才可選擇使用；解放自身當前持有的全部龍鱗：每解放成功一種三色龍鱗則令自身1回合內的[color=#52a5f2]回合類效果[/color]無法被消除、令自身1回合內的能力提升狀態無法被消除或[color=#52a5f2]吸取[/color]、令對手1回合內的能力下降狀態無法被解除或反轉；若解放成功[color=#f35555]白色龍鱗[/color]則令自身下1次攻擊技能造成的傷害提升100%、附加給對手300點[color=#52a5f2]固定傷害[/color]、附加自身最大體力30%的[color=#52a5f2]百分比傷害[/color]、隨機附加2種控制類異常狀態、令對手[color=#52a5f2]全屬性[/color]-2",
+        "analyze": "[sprite name=iconInherent]該技能在戰鬥中需要通過武心嬋專屬特性解封後才可選擇使用；[sprite name=iconHit] 解放自身當前持有的全部龍鱗：每解放成功一種三色龍鱗則令自身1回合內的[color=#52a5f2]回合類效果[/color]無法被消除、令自身1回合內的能力提升狀態無法被消除或[color=#52a5f2]吸取[/color]、令對手1回合內的能力下降狀態無法被解除或反轉；若解放成功[color=#f35555]白色龍鱗[/color]則令自身下1次攻擊技能造成的傷害提升100%、附加給對手300點[color=#52a5f2]固定傷害[/color]、附加自身最大體力30%的[color=#52a5f2]百分比傷害[/color]、隨機附加2種控制類異常狀態、令對手[color=#52a5f2]全屬性[/color]-2",
         "info": "該技能在戰鬥中需要通過武心嬋專屬特性解封後才可選擇使用；解放自身當前持有的全部龍鱗：每解放成功一種三色龍鱗則令自身1回合內的回合類效果無法被消除、令自身1回合內的能力提升狀態無法被消除或吸取、令對手1回合內的能力下降狀態無法被解除或反轉；若解放成功白色龍鱗則令自身下1次攻擊技能造成的傷害提升100%、附加給對手300點固定傷害、附加自身最大體力30%的百分比傷害、隨機附加2種控制類異常狀態、令對手全屬性-2",
         "key": "",
         "param": null,
@@ -17684,11 +17684,15 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]若對手處於能力提升狀態則消除對手[color=#52a5f2]回合類效果[/color]且100%令對手[color=#57c975]臣服[/color]3回合",
-        "info": "若對手處於能力提升狀態則消除對手回合類效果且100%令對手臣服3回合",
+        "analyze": "[sprite name=iconHit]若對手處於能力提升狀態則消除對手[color=#52a5f2]回合類效果[/color]且{0}%令對手[color=#57c975]{1}[/color]{2}回合",
+        "info": "若對手處於能力提升狀態則消除對手回合類效果且{0}%令對手{1}{2}回合",
         "key": "",
-        "param": null,
-        "argsNum": 0,
+        "param": [
+          1,
+          1,
+          1
+        ],
+        "argsNum": 3,
         "id": 2001,
         "type": 0
       },
@@ -17706,7 +17710,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若對手處於能力提升狀態則造成的攻擊傷害提升{0}%，先出手時提升效果翻倍",
+        "analyze": "[sprite name=iconHit]若對手處於能力提升狀態則造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，先出手時提升效果翻倍",
         "info": "若對手處於能力提升狀態則造成的攻擊傷害提升{0}%，先出手時提升效果翻倍",
         "key": "",
         "param": null,
@@ -17777,7 +17781,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手每存在{0}點[color=#57c975]護盾[/color]則造成的攻擊傷害提升{1}倍",
+        "analyze": "[sprite name=iconHit]對手每存在{0}點[color=#57c975]護盾[/color]則造成的[color=#52a5f2]攻擊傷害[/color]提升{1}倍",
         "info": "對手每存在{0}點護盾則造成的攻擊傷害提升{1}倍",
         "key": "",
         "param": null,
@@ -17786,7 +17790,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身持有[color=#f35555]北冥狂刃[/color]時造成的攻擊傷害提升{0}%",
+        "analyze": "[sprite name=iconHit]自身持有[color=#f35555]北冥狂刃[/color]時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%",
         "info": "自身持有北冥狂刃時造成的攻擊傷害提升{0}%",
         "key": "",
         "param": null,
@@ -17898,7 +17902,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]雙方當前每損失{0}點技能PP值則造成的攻擊傷害提升{1}%",
+        "analyze": "[sprite name=iconHit]雙方當前每損失{0}點技能PP值則造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%",
         "info": "雙方當前每損失{0}點技能PP值則造成的攻擊傷害提升{1}%",
         "key": "",
         "param": null,
@@ -18008,7 +18012,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功則{0}%令對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則{2}回合內自身受到的攻擊傷害減少{3}%",
+        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功則{0}%令對手[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則{2}回合內自身受到的[color=#52a5f2]攻擊傷害[/color]減少{3}%",
         "info": "消除對手回合類效果，消除成功則{0}%令對手{1}，未觸發則{2}回合內自身受到的攻擊傷害減少{3}%",
         "key": "",
         "param": [
@@ -18133,7 +18137,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若未打出[color=#57c975]致命一擊[/color]則對手每被施加{0}道[color=#f35555]詭符[/color]令自身下次使用的攻擊[color=#52a5f2]技能先制[/color]+{1}",
+        "analyze": "[sprite name=iconHit]若未打出[color=#52a5f2]致命一擊[/color]則對手每被施加{0}道[color=#f35555]詭符[/color]令自身下次使用的攻擊[color=#52a5f2]技能先制[/color]+{1}",
         "info": "若未打出致命一擊則對手每被施加{0}道詭符令自身下次使用的攻擊技能先制+{1}",
         "key": "",
         "param": null,
@@ -18142,7 +18146,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若打出[color=#57c975]致命一擊[/color]則對手每被施加{0}道[color=#f35555]詭符[/color]恢復自身最大體力的1/{1}",
+        "analyze": "[sprite name=iconHit]若打出[color=#52a5f2]致命一擊[/color]則對手每被施加{0}道[color=#f35555]詭符[/color]恢復自身最大體力的1/{1}",
         "info": "若打出致命一擊則對手每被施加{0}道詭符恢復自身最大體力的1/{1}",
         "key": "",
         "param": null,
@@ -18160,7 +18164,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若低於{0}則令[color=#52a5f2]己方[/color]免疫下{1}次受到的異常狀態，若對手被施加的[color=#f35555]詭符[/color]數量[color=#52a5f2]達到[/color]{2}道則額外解放對手全部[color=#f35555]詭符[/color]，令[color=#52a5f2]己方[/color]免疫次數+{3}",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若低於{0}則令[color=#52a5f2]己方[/color]免疫下{1}次受到的異常狀態，若對手被施加的[color=#f35555]詭符[/color]數量[color=#52a5f2]達到[/color]{2}道則額外解放對手全部[color=#f35555]詭符[/color]，令[color=#52a5f2]己方[/color]免疫次數+{3}",
         "info": "造成的攻擊傷害若低於{0}則令己方免疫下{1}次受到的異常狀態，若對手被施加的詭符數量達到{2}道則額外解放對手全部詭符，令己方免疫次數+{3}",
         "key": "",
         "param": null,
@@ -18169,7 +18173,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害若高於{0}則附加給對手{1}點[color=#52a5f2]固定傷害[/color]，若對手被施加的[color=#f35555]詭符[/color]數量[color=#52a5f2]達到[/color]{2}道則額外解放對手全部[color=#f35555]詭符[/color]，將[color=#52a5f2]固定傷害[/color]轉變為等量的[color=#52a5f2]真實傷害[/color]",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]若高於{0}則附加給對手{1}點[color=#52a5f2]固定傷害[/color]，若對手被施加的[color=#f35555]詭符[/color]數量[color=#52a5f2]達到[/color]{2}道則額外解放對手全部[color=#f35555]詭符[/color]，將[color=#52a5f2]固定傷害[/color]轉變為等量的[color=#52a5f2]真實傷害[/color]",
         "info": "造成的攻擊傷害若高於{0}則附加給對手{1}點固定傷害，若對手被施加的詭符數量達到{2}道則額外解放對手全部詭符，將固定傷害轉變為等量的真實傷害",
         "key": "",
         "param": null,
@@ -18196,7 +18200,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內對手必定打出[color=#57c975]致命一擊[/color]",
+        "analyze": "[sprite name=iconHit]{0}回合內對手必定打出[color=#52a5f2]致命一擊[/color]",
         "info": "{0}回合內對手必定打出致命一擊",
         "key": "",
         "param": null,
@@ -18214,7 +18218,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合攻擊技能打出[color=#57c975]致命一擊[/color]後自身免疫下{1}次受到的異常狀態",
+        "analyze": "[sprite name=iconHit]下{0}回合攻擊技能打出[color=#52a5f2]致命一擊[/color]後自身免疫下{1}次受到的異常狀態",
         "info": "下{0}回合攻擊技能打出致命一擊後自身免疫下{1}次受到的異常狀態",
         "key": "",
         "param": null,
@@ -18400,8 +18404,8 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]對手每處於一種異常狀態造成的傷害提升{0}%",
-        "info": "對手每處於一種異常狀態造成的傷害提升{0}%",
+        "analyze": "[sprite name=iconHit]對手每處於1種異常狀態造成的傷害提升{0}%",
+        "info": "對手每處於1種異常狀態造成的傷害提升{0}%",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -18454,8 +18458,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]對手處於[color=#57c975]護盾[/color]狀態時[color=#52a5f2]先制[/color]+1並無視對手[color=#57c975]護盾[/color]效果",
-        "info": "對手處於護盾狀態時先制+1並無視對手護盾效果",
+        "analyze": "[sprite name=iconComp]對手處於[color=#57c975]護盾[/color]狀態時[color=#52a5f2]先制[/color]+1且無視對手[color=#57c975]護盾[/color]效果",
+        "info": "對手處於護盾狀態時先制+1且無視對手護盾效果",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -18597,7 +18601,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身每有1篇[color=#f35555]空妄詩章[/color]造成的攻擊傷害提升{0}%，若[color=#f35555]空妄詩章[/color]的篇數高於{1}則每有1篇額外附加{2}點[color=#52a5f2]真實傷害[/color]",
+        "analyze": "[sprite name=iconHit]自身每有1篇[color=#f35555]空妄詩章[/color]造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若[color=#f35555]空妄詩章[/color]的篇數高於{1}則每有1篇額外附加{2}點[color=#52a5f2]真實傷害[/color]",
         "info": "自身每有1篇空妄詩章造成的攻擊傷害提升{0}%，若空妄詩章的篇數高於{1}則每有1篇額外附加{2}點真實傷害",
         "key": "",
         "param": null,
@@ -18662,7 +18666,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身處於[color=#57c975]護盾[/color]狀態時造成的攻擊傷害翻倍",
+        "analyze": "[sprite name=iconHit]自身處於[color=#57c975]護盾[/color]狀態時造成的[color=#52a5f2]攻擊傷害[/color]翻倍",
         "info": "自身處於護盾狀態時造成的攻擊傷害翻倍",
         "key": "",
         "param": null,
@@ -18844,7 +18848,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]解除自身所處的異常狀態，解除成功則點燃[color=#f35555]燭[/color]且下{0}回合造成的攻擊傷害提升{1}%",
+        "analyze": "[sprite name=iconHit]解除自身所處的異常狀態，解除成功則點燃[color=#f35555]燭[/color]且下{0}回合造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%",
         "info": "解除自身所處的異常狀態，解除成功則點燃燭且下{0}回合造成的攻擊傷害提升{1}%",
         "key": "",
         "param": null,
@@ -18943,7 +18947,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]對手持有[color=#f35555]失能[/color]時[color=#52a5f2]必定命中[/color]且無視攻擊免疫效果",
+        "analyze": "[sprite name=iconInherent]對手持有[color=#f35555]失能[/color]時[color=#52a5f2]必定命中[/color]且無視[color=#52a5f2]攻擊免疫效果[/color]",
         "info": "對手持有失能時必定命中且無視攻擊免疫效果",
         "key": "",
         "param": null,
@@ -18979,8 +18983,8 @@
         "type": 3
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]反轉[/color]對手能力提升狀態，反轉成功則恢復自身所有體力和PP值",
-        "info": "反轉對手能力提升狀態，反轉成功則恢復自身所有體力和PP值",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]反轉[/color]對手能力提升狀態，反轉成功則恢復自身全部體力和PP值",
+        "info": "反轉對手能力提升狀態，反轉成功則恢復自身全部體力和PP值",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -19087,7 +19091,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]解除雙方的[color=#57c975]燒傷[/color]狀態，每解除1回合自身的[color=#57c975]燒傷[/color][color=#52a5f2]己方[/color]獲得1層[color=#f35555]佑靈灼火[/color]，每解除{0}回合對手的[color=#57c975]燒傷[/color]下回合造成的攻擊傷害提升{1}%",
+        "analyze": "[sprite name=iconHit]解除雙方的[color=#57c975]燒傷[/color]狀態，每解除1回合自身的[color=#57c975]燒傷[/color][color=#52a5f2]己方[/color]獲得1層[color=#f35555]佑靈灼火[/color]，每解除{0}回合對手的[color=#57c975]燒傷[/color]下回合造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%",
         "info": "解除雙方的燒傷狀態，每解除1回合自身的燒傷己方獲得1層佑靈灼火，每解除{0}回合對手的燒傷下回合造成的攻擊傷害提升{1}%",
         "key": "",
         "param": null,
@@ -19141,7 +19145,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]構造IV：先出手時造成的攻擊傷害提升50%",
+        "analyze": "[sprite name=iconHit]構造IV：先出手時造成的[color=#52a5f2]攻擊傷害[/color]提升50%",
         "info": "構造IV：先出手時造成的攻擊傷害提升50%",
         "key": "",
         "param": null,
@@ -19168,8 +19172,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp][color=#f35555]德萊赫默[/color]構造數低於2時[color=#52a5f2]先制[/color]-1並[color=#52a5f2]吸取[/color]對手最大體力的1/3，不低於2時無視自身能力下降狀態與對手能力提升狀態",
-        "info": "德萊赫默構造數低於2時先制-1並吸取對手最大體力的1/3，不低於2時無視自身能力下降狀態與對手能力提升狀態",
+        "analyze": "[sprite name=iconComp][color=#f35555]德萊赫默[/color]構造數低於2時[color=#52a5f2]先制[/color]-1且[color=#52a5f2]吸取[/color]對手最大體力的1/3，不低於2時無視自身能力下降狀態與對手能力提升狀態",
+        "info": "德萊赫默構造數低於2時先制-1且吸取對手最大體力的1/3，不低於2時無視自身能力下降狀態與對手能力提升狀態",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -19394,7 +19398,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]獲得無盡的八荒之力直到下場，若已獲得則改為使自身所有技能無視攻擊免疫效果、能力提升效果直到下場",
+        "analyze": "[sprite name=iconHit]獲得無盡的八荒之力直到下場，若已獲得則改為使自身所有技能無視[color=#52a5f2]攻擊免疫效果[/color]、能力提升效果直到下場",
         "info": "獲得無盡的八荒之力直到下場，若已獲得則改為使自身所有技能無視攻擊免疫效果、能力提升效果直到下場",
         "key": "",
         "param": null,
@@ -19403,7 +19407,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手處於[color=#f35555]星芳之纏[/color]時造成的攻擊傷害提升{0}%，若自身體力低於對手則效果翻倍（boss有效）",
+        "analyze": "[sprite name=iconHit]對手處於[color=#f35555]星芳之纏[/color]時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若自身體力低於對手則效果翻倍（boss有效）",
         "info": "對手處於星芳之纏時造成的攻擊傷害提升{0}%，若自身體力低於對手則效果翻倍",
         "key": "",
         "param": null,
@@ -19412,7 +19416,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手處於[color=#f35555]星火之灼[/color]時造成的攻擊傷害提升{0}%，若自身體力低於對手則效果翻倍（boss有效）",
+        "analyze": "[sprite name=iconHit]對手處於[color=#f35555]星火之灼[/color]時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若自身體力低於對手則效果翻倍（boss有效）",
         "info": "對手處於星火之灼時造成的攻擊傷害提升{0}%，若自身體力低於對手則效果翻倍",
         "key": "",
         "param": null,
@@ -19421,7 +19425,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手處於[color=#f35555]星海之浸[/color]時造成的攻擊傷害提升{0}%，若自身體力低於對手則效果翻倍（boss有效）",
+        "analyze": "[sprite name=iconHit]對手處於[color=#f35555]星海之浸[/color]時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若自身體力低於對手則效果翻倍（boss有效）",
         "info": "對手處於星海之浸時造成的攻擊傷害提升{0}%，若自身體力低於對手則效果翻倍",
         "key": "",
         "param": null,
@@ -19448,7 +19452,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身處於能力提升狀態時造成的攻擊傷害提升{0}%",
+        "analyze": "[sprite name=iconHit]自身處於能力提升狀態時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%",
         "info": "自身處於能力提升狀態時造成的攻擊傷害提升{0}%",
         "key": "",
         "param": null,
@@ -19656,7 +19660,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]自身攜帶技能中含有的光系不少於暗影系時必定打出[color=#57c975]致命一擊[/color]，暗影系不少於光系時[color=#52a5f2]吸取[/color]對手最大體力的1/{0}",
+        "analyze": "[sprite name=iconComp]自身攜帶技能中含有的光系不少於暗影系時必定打出[color=#52a5f2]致命一擊[/color]，暗影系不少於光系時[color=#52a5f2]吸取[/color]對手最大體力的1/{0}",
         "info": "自身攜帶技能中含有的光系不少於暗影系時必定打出致命一擊，暗影系不少於光系時吸取對手最大體力的1/{0}",
         "key": "",
         "param": null,
@@ -19747,7 +19751,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]{0}回合內對手使用威力值不高於{1}的攻擊技能時令對手[color=#57c975]{2}[/color]，[color=#52a5f2]未觸發[/color]則抵擋對手當次攻擊",
-        "info": "{0}回合內對手使用威力不高於{1}的攻擊技能時令對手{2}，未觸發則抵擋對手當次攻擊",
+        "info": "{0}回合內對手使用威力值不高於{1}的攻擊技能時令對手{2}，未觸發則抵擋對手當次攻擊",
         "key": "",
         "param": [
           1,
@@ -19777,7 +19781,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]每消耗20%的PP值則造成的攻擊傷害提升{0}%",
+        "analyze": "[sprite name=iconHit]每消耗20%的PP值則造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%",
         "info": "每消耗20%的PP值則造成的攻擊傷害提升{0}%",
         "key": "",
         "param": null,
@@ -19786,7 +19790,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]打出[color=#57c975]致命一擊[/color]時造成的攻擊傷害提升{0}%",
+        "analyze": "[sprite name=iconHit]打出[color=#52a5f2]致命一擊[/color]時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%",
         "info": "打出致命一擊時造成的攻擊傷害提升{0}%",
         "key": "",
         "param": null,
@@ -19938,7 +19942,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]下{0}回合使用技能不受PP值限制",
+        "analyze": "[sprite name=iconHit]下{0}回合使用技能[color=#52a5f2]不受PP值限制[/color]",
         "info": "下{0}回合使用技能不受PP值限制",
         "key": "",
         "param": null,
@@ -20152,7 +20156,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]消耗自身體力上限的{0}%，每消耗{1}點本場戰鬥自身造成的攻擊傷害提升{2}%",
+        "analyze": "[sprite name=iconHit]消耗自身體力上限的{0}%，每消耗{1}點本場戰鬥自身造成的[color=#52a5f2]攻擊傷害[/color]提升{2}%",
         "info": "消耗自身體力上限的{0}%，每消耗{1}點本場戰鬥自身造成的攻擊傷害提升{2}%",
         "key": "",
         "param": null,
@@ -20317,7 +20321,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內若自身能力提升狀態被消除或[color=#52a5f2]吸取[/color]則{1}%令對手[color=#57c975]{2}[/color]，[color=#52a5f2]未觸發[/color]則自身下{3}次攻擊必定[color=#57c975]致命一擊[/color]",
+        "analyze": "[sprite name=iconHit]{0}回合內若自身能力提升狀態被消除或[color=#52a5f2]吸取[/color]則{1}%令對手[color=#57c975]{2}[/color]，[color=#52a5f2]未觸發[/color]則自身下{3}次攻擊必定[color=#52a5f2]致命一擊[/color]",
         "info": "{0}回合內若自身能力提升狀態被消除或吸取則{1}%令對手{2}，未觸發則自身下{3}次攻擊必定致命一擊",
         "key": "",
         "param": [
@@ -20330,7 +20334,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]己方[/color]有其他精靈存活時造成的攻擊傷害提升{0}%",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]己方[/color]有其他精靈存活時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%",
         "info": "己方有其他精靈存活時造成的攻擊傷害提升{0}%",
         "key": "",
         "param": null,
@@ -20388,7 +20392,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若對手為[color=#f35555]狩殺之的[/color]則造成的攻擊傷害提升{0}%，若對手不為[color=#f35555]狩殺之的[/color]則自身[color=#52a5f2]當回合[/color]無法造成攻擊傷害且附加等同於[color=#f35555]狩殺之的[/color]體力{1}%的[color=#52a5f2]百分比傷害[/color]，自身擁有[color=#f35555]狩殺之魂[/color]時上述效果提升{2}%",
+        "analyze": "[sprite name=iconHit]若對手為[color=#f35555]狩殺之的[/color]則造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，若對手不為[color=#f35555]狩殺之的[/color]則自身[color=#52a5f2]當回合[/color]無法造成[color=#52a5f2]攻擊傷害[/color]且附加等同於[color=#f35555]狩殺之的[/color]體力{1}%的[color=#52a5f2]百分比傷害[/color]，自身擁有[color=#f35555]狩殺之魂[/color]時上述效果提升{2}%",
         "info": "若對手為狩殺之的則造成的攻擊傷害提升{0}%，若對手不為狩殺之的則自身當回合無法造成攻擊傷害且附加等同於狩殺之的體力{1}%的百分比傷害，自身擁有狩殺之魂時上述效果提升{2}%",
         "key": "",
         "param": null,
@@ -20434,7 +20438,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]消耗自身等同於[color=#57c975]護盾[/color]、[color=#57c975]護罩[/color]之和的體力平均恢復至不在場精靈，若消耗的點數大於{0}點則額外消除雙方的[color=#57c975]護盾[/color]、[color=#57c975]護罩[/color]並獲得消除量{1}%的[color=#57c975]臨時體力上限[/color]，最高疊加至體力上限的{2}%",
-        "info": "消耗自身等同於護盾、護罩之和的體力平均恢復至不在場精靈，若消耗的點數大於{0}點則額外消除雙方的護盾、護罩並獲得消除量{1}%的臨時體力上限直到下場，最高疊加至體力上限的{2}%",
+        "info": "消耗自身等同於護盾、護罩之和的體力平均恢復至不在場精靈，若消耗的點數大於{0}點則額外消除雙方的護盾、護罩並獲得消除量{1}%的臨時體力上限，最高疊加至體力上限的{2}%",
         "key": "",
         "param": null,
         "argsNum": 3,
@@ -20443,7 +20447,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]若對手不為普通系則剝離對手的系別，每剝離出1種單系別附加1種控制類異常狀態，每有1種異常狀態[color=#52a5f2]未觸發[/color]自身下{0}次行動結束後進行[color=#52a5f2]額外行動[/color][color=#52a5f2]以[/color]觸發咒骸魂契：附加{1}點所剝奪系別的傷害",
-        "info": "若對手不為普通系則剝奪對手的系別，每剝離出1種單系別附加1種控制類異常狀態，每有1種異常狀態未觸發自身下{0}次行動結束後進行額外行動以觸發咒骸魂契：附加{1}點所剝奪系別的傷害",
+        "info": "若對手不為普通系則剝離對手的系別，每剝離出1種單系別附加1種控制類異常狀態，每有1種異常狀態未觸發自身下{0}次行動結束後進行額外行動以觸發咒骸魂契：附加{1}點所剝奪系別的傷害",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -20469,8 +20473,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內使用技能恢復自身最大體力的1/{1}並造成等量[color=#52a5f2]百分比傷害[/color]，恢復效果溢出時[color=#52a5f2]轉化[/color]為等量的[color=#57c975]護盾[/color]",
-        "info": "{0}回合內使用技能恢復自身最大體力的1/{1}並造成等量百分比傷害，恢復效果溢出時轉化為等量的護盾",
+        "analyze": "[sprite name=iconHit]{0}回合內使用技能恢復自身最大體力的1/{1}並附加等同於恢復量的[color=#52a5f2]百分比傷害[/color]，恢復效果溢出時[color=#52a5f2]轉化[/color]為等量的[color=#57c975]護盾[/color]",
+        "info": "{0}回合內使用技能恢復自身最大體力的1/{1}並附加等同於恢復量的百分比傷害，恢復效果溢出時轉化為等量的護盾",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -20487,7 +20491,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]自身每點亮1顆雷辰[color=#52a5f2]威力[/color]提升{0}點，若自身未點亮雷辰則[color=#52a5f2]己方[/color]每存活1隻精靈造成的攻擊傷害不低於{1}",
+        "analyze": "[sprite name=iconHit]自身每點亮1顆[color=#f35555]雷辰[/color][color=#52a5f2]威力[/color]提升{0}點，若自身未點亮[color=#f35555]雷辰[/color]則[color=#52a5f2]己方[/color]每存活1隻精靈造成的[color=#52a5f2]攻擊傷害[/color]不低於{1}",
         "info": "自身每點亮1顆雷辰威力提升{0}點，若自身未點亮雷辰則己方每存活1隻精靈造成的攻擊傷害不低於{1}",
         "key": "",
         "param": null,
@@ -20505,7 +20509,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身武道衍化軌跡為正轉時{0}回合內對手無法通過技能恢復體力，為逆轉時{1}回合內對手造成的攻擊傷害減少{2}%",
+        "analyze": "[sprite name=iconHit]自身[color=#f35555]武道[/color]衍化[color=#f35555]軌跡[/color]為正轉時{0}回合內對手無法通過技能恢復體力，為逆轉時{1}回合內對手造成的[color=#52a5f2]攻擊傷害[/color]減少{2}%",
         "info": "自身武道衍化軌跡為正轉時{0}回合內對手無法通過技能恢復體力，為逆轉時{1}回合內對手造成的攻擊傷害減少{2}%",
         "key": "",
         "param": null,
@@ -20514,7 +20518,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]將自身的武道衍化軌跡改為逆轉並將武道正轉期間抵擋的傷害[color=#52a5f2]以[/color][color=#52a5f2]固定傷害[/color]的形式反饋給對手，最高不超過自身最大體力的{0}%",
+        "analyze": "[sprite name=iconHit]將自身的[color=#f35555]武道[/color]衍化[color=#f35555]軌跡[/color]改為逆轉並將武道正轉期間抵擋的傷害以[color=#52a5f2]固定傷害[/color]的形式反饋給對手，最高不超過自身最大體力的{0}%",
         "info": "將自身的武道衍化軌跡改為逆轉並將武道正轉期間抵擋的傷害以固定傷害的形式反饋給對手，最高不超過自身最大體力的{0}%",
         "key": "",
         "param": null,
@@ -20523,7 +20527,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]復原自身的武道衍化軌跡，下{0}次衍化時時[color=#52a5f2]全屬性[/color]+1",
+        "analyze": "[sprite name=iconHit]復原自身的[color=#f35555]武道[/color]衍化[color=#f35555]軌跡[/color]，下{0}次衍化時時[color=#52a5f2]全屬性[/color]+1",
         "info": "復原自身的武道衍化軌跡，下{0}次衍化時時全屬性+1",
         "key": "",
         "param": null,
@@ -20532,7 +20536,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]衍化自身的武道",
+        "analyze": "[sprite name=iconHit]衍化自身的[color=#f35555]武道[/color]",
         "info": "衍化自身的武道",
         "key": "",
         "param": null,
@@ -20541,7 +20545,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]廢除此技能，恢復對方精靈的全部體力，消耗此技能的全部PP值並獲得等量的[color=#f35555]魔王咒怨[/color]，[color=#52a5f2]然後[/color]若[color=#f35555]魔王咒怨[/color]層數高於5則[color=#52a5f2]秒殺[/color]對手且造成的攻擊傷害不低於對方精靈體力上限之和",
+        "analyze": "[sprite name=iconHit]廢除此技能，恢復對方精靈的全部體力，消耗此技能的全部PP值並獲得等量的[color=#f35555]魔王咒怨[/color]，[color=#52a5f2]然後[/color]若[color=#f35555]魔王咒怨[/color]層數高於5則[color=#52a5f2]秒殺[/color]對手且造成的[color=#52a5f2]攻擊傷害[/color]不低於對方精靈體力上限之和",
         "info": "廢除此技能，恢復對方精靈的全部體力，消耗此技能的全部PP值並獲得等量的魔王咒怨，然後若魔王咒怨層數高於5則秒殺對手且造成的攻擊傷害不低於對方精靈體力上限之和",
         "key": "",
         "param": null,
@@ -20586,7 +20590,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]攻擊傷害被限制時{0}%令對手[color=#57c975]{1}[/color]",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]攻擊傷害[/color]被限制時{0}%令對手[color=#57c975]{1}[/color]",
         "info": "攻擊傷害被限制時{0}%令對手{1}",
         "key": "",
         "param": [
@@ -20639,7 +20643,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]雙方的此條效果本場戰鬥只能生效1次，若[color=#52a5f2]己方[/color]存在[color=#f35555][color=#f35555]希望[/color]之花[/color]則消耗自身全部體力並使[color=#52a5f2]己方[/color]的[color=#57c975]危機感[/color]+1，若[color=#52a5f2]己方[/color]的[color=#f35555][color=#f35555]希望[/color]之花[/color]已被摧毀則使自身獲得10層[color=#f35555]魔王咒怨[/color]",
+        "analyze": "[sprite name=iconHit]雙方的此條效果本場戰鬥只能生效1次，若[color=#52a5f2]己方[/color]存在[color=#f35555]希望之花[/color]則消耗自身全部體力並使[color=#52a5f2]己方[/color]的[color=#57c975]危機感[/color]+1，若[color=#52a5f2]己方[/color]的[color=#f35555]希望之花[/color]已被摧毀則使自身獲得10層[color=#f35555]魔王咒怨[/color]",
         "info": "雙方的此條效果本場戰鬥只能生效1次，若己方存在希望之花則消耗自身全部體力並使己方的危機感+1，若己方的希望之花已被摧毀則使自身獲得10層魔王咒怨",
         "key": "",
         "param": null,
@@ -20661,7 +20665,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害低於{0}時附加{1}點[color=#52a5f2]固定傷害[/color]，若本次攻擊微弱對手則附加的[color=#52a5f2]固定傷害[/color]除[color=#52a5f2]以[/color]克制倍數",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]低於{0}時附加{1}點[color=#52a5f2]固定傷害[/color]，若本次攻擊微弱對手則附加的[color=#52a5f2]固定傷害[/color]除[color=#52a5f2]以[/color]克制倍數",
         "info": "造成的攻擊傷害低於{0}時附加{1}點固定傷害，若本次攻擊微弱對手則附加的固定傷害除以克制倍數",
         "key": "",
         "param": null,
@@ -20670,7 +20674,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]打出[color=#57c975]致命一擊[/color]時令對手隨機{0}個技能PP值歸0",
+        "analyze": "[sprite name=iconHit]打出[color=#52a5f2]致命一擊[/color]時令對手隨機{0}個技能PP值歸0",
         "info": "打出致命一擊時令對手隨機{0}個技能PP值歸0",
         "key": "",
         "param": null,
@@ -20719,7 +20723,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]無視攻擊免疫效果，對手不處於攻擊免疫效果時[color=#52a5f2]吸取[/color]對手最大體力的1/{0}",
+        "analyze": "[sprite name=iconHit]無視[color=#52a5f2]攻擊免疫效果[/color]，對手不處於[color=#52a5f2]攻擊免疫效果[/color]時[color=#52a5f2]吸取[/color]對手最大體力的1/{0}",
         "info": "無視攻擊免疫效果，對手不處於攻擊免疫效果時吸取對手最大體力的1/{0}",
         "key": "",
         "param": null,
@@ -20795,7 +20799,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害低於{0}則令對手{1}回合內屬性技能無效",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]低於{0}則令對手{1}回合內屬性技能無效",
         "info": "造成的攻擊傷害低於{0}則令對手{1}回合內屬性技能無效",
         "key": "",
         "param": null,
@@ -20889,7 +20893,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]無視對手攻擊免疫效果，無視成功消除對手[color=#52a5f2]回合類效果[/color]",
+        "analyze": "[sprite name=iconInherent]無視對手[color=#52a5f2]攻擊免疫效果[/color]，無視成功[sprite name=iconHit] 消除對手[color=#52a5f2]回合類效果[/color]",
         "info": "無視對手攻擊免疫效果，無視成功消除對手回合類效果",
         "key": "",
         "param": null,
@@ -20916,7 +20920,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]打出[color=#57c975]致命一擊[/color]時下{0}回合[color=#52a5f2]免疫對手的攻擊[/color]",
+        "analyze": "[sprite name=iconHit]打出[color=#52a5f2]致命一擊[/color]時下{0}回合[color=#52a5f2]免疫對手的攻擊[/color]",
         "info": "打出致命一擊時下{0}回合免疫對手的攻擊",
         "key": "",
         "param": null,
@@ -20943,7 +20947,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害高於{0}時隨機附加{1}種非限制類異常狀態",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]高於{0}時隨機附加{1}種非限制類異常狀態",
         "info": "造成的攻擊傷害高於{0}時隨機附加{1}種非限制類異常狀態",
         "key": "",
         "param": null,
@@ -20961,7 +20965,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]對手選擇非第五技能的回合此[color=#52a5f2]技能先制[/color]-3且造成的攻擊傷害不低於[color=#52a5f2]當回合[/color]所受攻擊傷害的3倍，否則恢復自身最大體力的1/3",
+        "analyze": "[sprite name=iconComp]對手選擇非第五技能的回合此[color=#52a5f2]技能先制[/color]-3且造成的[color=#52a5f2]攻擊傷害[/color]不低於[color=#52a5f2]當回合[/color]所受[color=#52a5f2]攻擊傷害[/color]的3倍，否則恢復自身最大體力的1/3",
         "info": "對手選擇非第五技能的回合此技能先制-3且造成的攻擊傷害不低於當回合所受攻擊傷害的3倍，否則恢復自身最大體力的1/3",
         "key": "",
         "param": null,
@@ -21015,7 +21019,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent][color=#f35555]英雄之耀[/color][color=#52a5f2]達到[/color]3層時此技能不受PP值限制且額外[color=#52a5f2]先制[/color]+1",
+        "analyze": "[sprite name=iconInherent][color=#f35555]英雄之耀[/color][color=#52a5f2]達到[/color]3層時此技能[color=#52a5f2]不受PP值限制[/color]且額外[color=#52a5f2]先制[/color]+1",
         "info": "英雄之耀達到3層時此技能不受PP值限制且額外先制+1",
         "key": "",
         "param": null,
@@ -21024,7 +21028,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconInherent][color=#f35555]英雄之耀[/color][color=#52a5f2]達到[/color]3層時此技能不受PP值限制且使用時解除自身所處的異常狀態",
+        "analyze": "[sprite name=iconInherent][color=#f35555]英雄之耀[/color][color=#52a5f2]達到[/color]3層時此技能[color=#52a5f2]不受PP值限制[/color]且使用時解除自身所處的異常狀態",
         "info": "英雄之耀達到3層時此技能不受PP值限制且使用時解除自身所處的異常狀態",
         "key": "",
         "param": null,
@@ -21033,7 +21037,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconInherent][color=#f35555]英雄之耀[/color][color=#52a5f2]達到[/color]3層時此技能不受PP值限制且使用時消除自身[color=#52a5f2]回合類效果[/color]",
+        "analyze": "[sprite name=iconInherent][color=#f35555]英雄之耀[/color][color=#52a5f2]達到[/color]3層時此技能[color=#52a5f2]不受PP值限制[/color]且使用時消除自身[color=#52a5f2]回合類效果[/color]",
         "info": "英雄之耀達到3層時此技能不受PP值限制且使用時消除自身回合類效果",
         "key": "",
         "param": null,
@@ -21060,7 +21064,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害不低於[color=#52a5f2]已損失體力[/color]值的{0}%，若對手不處於能力下降則效果翻倍且造成的攻擊傷害額外恢復至體力",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]不低於[color=#52a5f2]已損失體力[/color]值的{0}%，若對手不處於能力下降則效果翻倍且造成的[color=#52a5f2]攻擊傷害[/color]額外恢復至體力",
         "info": "造成的攻擊傷害不低於已損失體力值的{0}%，若對手不處於能力下降則效果翻倍且造成的攻擊傷害額外恢復至體力",
         "key": "",
         "param": null,
@@ -21078,7 +21082,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害提升{0}%，對手處於異常狀態時效果翻倍",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，對手處於異常狀態時效果翻倍",
         "info": "造成的攻擊傷害提升{0}%，對手處於異常狀態時效果翻倍",
         "key": "",
         "param": null,
@@ -21136,7 +21140,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]玄源之㡣陣亡時不受PP值限制、無視對手的能力提升效果",
+        "analyze": "[sprite name=iconInherent]玄源之㡣陣亡時[color=#52a5f2]不受PP值限制[/color]、無視對手的能力提升效果",
         "info": "玄源之㡣陣亡時不受PP值限制、無視對手的能力提升效果",
         "key": "1_玄源之㡣_1_300",
         "param": null,
@@ -21145,7 +21149,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconInherent]金祖之龍陣亡時不受PP值限制、無視對手的攻擊免疫效果",
+        "analyze": "[sprite name=iconInherent]金祖之龍陣亡時[color=#52a5f2]不受PP值限制[/color]、無視對手的[color=#52a5f2]攻擊免疫效果[/color]",
         "info": "金祖之龍陣亡時不受PP值限制、無視對手的攻擊免疫效果",
         "key": "1_金祖之龍_1_300",
         "param": null,
@@ -21212,7 +21216,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害高於{0}時{1}回合內對手體力恢復效果減少{2}%",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]高於{0}時{1}回合內對手體力恢復效果減少{2}%",
         "info": "造成的攻擊傷害高於{0}時{1}回合內對手體力恢復效果減少{2}%",
         "key": "",
         "param": null,
@@ -21252,7 +21256,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]恢復自身最大體力的1/{0}，技能無效時恢復自身最大體力的1/3並令對手[color=#57c975]石化[/color]",
+        "analyze": "[sprite name=iconHit]恢復自身最大體力的1/{0}，[sprite name=iconInherent] 技能無效時恢復自身最大體力的1/3並令對手[color=#57c975]石化[/color]",
         "info": "恢復自身最大體力的1/{0}，技能無效時恢復自身最大體力的1/3並令對手石化",
         "key": "",
         "param": null,
@@ -21292,7 +21296,7 @@
         "type": 1
       },
       {
-        "analyze": "[sprite name=iconInherent]拉的敘事詩:自身受到攻擊傷害後，若對手處於能力提升狀態，則下回合令對手的[color=#52a5f2]技能先制[/color]-1",
+        "analyze": "[sprite name=iconInherent]拉的敘事詩:自身受到[color=#52a5f2]攻擊傷害[/color]後，若對手處於能力提升狀態，則下回合令對手的[color=#52a5f2]技能先制[/color]-1",
         "info": "拉的敘事詩:自身受到攻擊傷害後，若對手處於能力提升狀態，則下回合令對手的技能先制-1",
         "key": "",
         "param": null,
@@ -21346,7 +21350,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身下{0}次[color=#57c975]致命一擊[/color]視為命中並強制[color=#52a5f2]執行[/color]命中效果",
+        "analyze": "[sprite name=iconHit]自身下{0}次[color=#52a5f2]致命一擊[/color]視為命中並強制[color=#52a5f2]執行[/color]命中效果",
         "info": "自身下{0}次致命一擊視為命中並強制執行命中效果",
         "key": "",
         "param": null,
@@ -21355,7 +21359,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp][color=#52a5f2]吸取[/color]對手最大體力的{0}%，自身擁有[color=#57c975]護盾[/color]、[color=#57c975]護罩[/color]時全部消耗並改為汲取",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手最大體力的{0}%，自身擁有[color=#57c975]護盾[/color]、[color=#57c975]護罩[/color]時全部消耗並改為汲取",
         "info": "吸取對手最大體力的{0}%，自身擁有護盾、護罩時全部消耗並改為汲取",
         "key": "2_吸取_1_117 2_護盾_1_111 2_護罩_1_112",
         "param": null,
@@ -21400,7 +21404,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手最大體力的1/{0}，對手免疫百分比傷害時當回合造成的攻擊傷害提升{1}%",
+        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手最大體力的1/{0}，對手免疫百分比傷害時當回合造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%",
         "info": "吸取對手最大體力的1/{0}，對手免疫百分比傷害時當回合造成的攻擊傷害提升{1}%",
         "key": "",
         "param": null,
@@ -21493,7 +21497,7 @@
       },
       {
         "analyze": "[sprite name=iconInherent]每次登場時移除自身專屬特性中的「回合開始時」，之後自身的符文鎖鏈效果改為[color=#f35555]符文咒印[/color]",
-        "info": "攜帶此技能時，每次登場時移除自身專屬特性中的「回合開始時」，之後自身的符文鎖鏈效果改為符文咒印",
+        "info": "每次登場時移除自身專屬特性中的「回合開始時」，之後自身的符文鎖鏈效果改為符文咒印",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -21502,7 +21506,7 @@
       },
       {
         "analyze": "[sprite name=iconInherent]每次使用後自身造成的攻擊[color=#52a5f2]傷害額外提升[/color]30%，最高120%",
-        "info": "每次使用後此技能造成的攻擊傷害額外提升30%，最高120%",
+        "info": "每次使用後自身造成的攻擊傷害額外提升30%，最高120%",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -21520,7 +21524,7 @@
       },
       {
         "analyze": "[sprite name=iconHit][color=#52a5f2]全屬性[/color]+{0}，自身處於異常狀態時恢復[color=#52a5f2]己方[/color]上只在場精靈自身最大體力的1/{1}，自身不處於異常狀態時附加1層[color=#f35555]宙變之殢[/color]",
-        "info": "全屬性+{0}，自身處於異常狀態時己方上只在場精靈恢復自身最大體力的1/{1}，自身不處於異常狀態時附加1層宙變之殢",
+        "info": "全屬性+{0}，自身處於異常狀態時恢復己方上只在場精靈自身最大體力的1/{1}，自身不處於異常狀態時附加1層宙變之殢",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -21529,7 +21533,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]雙方任意一方處於屬性[color=#52a5f2]技能無效[/color]效果時，令對手的[color=#57c975]衰弱[/color]回合數歸1，自身每有1層[color=#f35555]舊日之晷[/color]效果+1，若對手不處於異常狀態則附加1層[color=#f35555]宙變之殢[/color]",
-        "info": "雙方任意一方處於屬性技能無效效果時，令對手的衰弱回合數歸1，自身每有1層舊日之晷數值+1，若對手不處於異常狀態則附加1層宙變之殢",
+        "info": "雙方任意一方處於屬性技能無效效果時，令對手的衰弱回合數歸1，自身每有1層舊日之晷效果+1，若對手不處於異常狀態則附加1層宙變之殢",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -21546,8 +21550,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]本場戰鬥雙方每使1隻精靈[color=#57c975]消逝[/color]，自身的[color=#f35555]舊日之晷[/color]觸發閾值-1且此技能造成的攻擊傷害提升30%，[color=#52a5f2]吸取[/color]對手最大體力的10%",
-        "info": "本場戰鬥雙方每使1隻精靈消逝，自身的舊日之晷觸發閾值-1且此技能造成的攻擊傷害提升30%，吸取對手最大體力的10%",
+        "analyze": "[sprite name=iconComp]本場戰鬥雙方每使1隻精靈[color=#57c975]消逝[/color]，自身的[color=#f35555]舊日之晷[/color]觸發閾值-1且此技能造成的[color=#52a5f2]攻擊傷害[/color]提升30%、[color=#52a5f2]吸取[/color]對手最大體力的10%",
+        "info": "本場戰鬥雙方每使1隻精靈消逝，自身的舊日之晷觸發閾值-1且此技能造成的攻擊傷害提升30%、吸取對手最大體力的10%",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -21647,8 +21651,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]未擊敗對手時[/color]解除自身的[color=#f35555]懷生菩憐態[/color]、[color=#f35555]拒赦怒威態[/color][color=#52a5f2]以[/color]進入3回合的[color=#f35555]百天浮世絡[/color]，解除[color=#f35555]懷生菩憐態[/color]時令對手2回合內的屬性[color=#52a5f2]技能無效[/color]且[color=#52a5f2]對方[/color]下只精靈[color=#57c975]出戰時[/color][color=#57c975]疲憊[/color]，解除[color=#f35555]拒赦怒威態[/color]時令對手2回合內攻擊[color=#52a5f2]技能無效[/color]且[color=#52a5f2]對方[/color]下只精靈[color=#57c975]出戰時[/color][color=#57c975]害怕[/color]",
-        "info": "未擊敗對手時解除自身的懷生菩憐態、拒赦怒威態並進入3回合的百天浮世絡，解除懷生菩憐態時令對手2回合內的屬性技能無效且對方下只精靈出戰時疲憊，解除拒赦怒威態時令對手2回合內攻擊技能無效且對方下只精靈出戰時害怕",
+        "analyze": "[sprite name=iconHit]未擊敗對手時解除自身的[color=#f35555]懷生菩憐態[/color]、[color=#f35555]拒赦怒威態[/color][color=#52a5f2]以[/color]進入3回合的[color=#f35555]百天浮世絡[/color]，解除[color=#f35555]懷生菩憐態[/color]時令對手2回合內的屬性[color=#52a5f2]技能無效[/color]且[color=#52a5f2]對方[/color]下只精靈[color=#57c975]出戰時[/color][color=#57c975]疲憊[/color]，解除[color=#f35555]拒赦怒威態[/color]時令對手2回合內攻擊[color=#52a5f2]技能無效[/color]且[color=#52a5f2]對方[/color]下只精靈[color=#57c975]出戰時[/color][color=#57c975]害怕[/color]",
+        "info": "未擊敗對手時解除自身的懷生菩憐態、拒赦怒威態以進入3回合的百天浮世絡，解除懷生菩憐態時令對手2回合內的屬性技能無效且對方下只精靈出戰時疲憊，解除拒赦怒威態時令對手2回合內攻擊技能無效且對方下只精靈出戰時害怕",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -21678,7 +21682,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害低於{0}時恢復自身最大體力的{1}%",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]低於{0}時恢復自身最大體力的{1}%",
         "info": "造成的攻擊傷害低於{0}時恢復自身最大體力的{1}%",
         "key": "",
         "param": null,
@@ -21688,7 +21692,7 @@
       },
       {
         "analyze": "[sprite name=iconInherent]自身進入的[color=#f35555]百天浮世絡[/color]增加1回合，且若自身未攜帶一蓮託生·世母則自身進入的[color=#f35555]懷生菩憐態[/color]改為[color=#f35555]拒赦怒威態[/color]",
-        "info": "攜帶此技能時，自身進入的百天浮世絡增加1回合，且若自身未攜帶一蓮託生·世母則自身進入的懷生菩憐態改為拒赦怒威態",
+        "info": "自身進入的百天浮世絡增加1回合，且若自身未攜帶一蓮託生·世母則自身進入的懷生菩憐態改為拒赦怒威態",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -21697,7 +21701,7 @@
       },
       {
         "analyze": "[sprite name=iconInherent]自身進入的[color=#f35555]百天浮世絡[/color]增加1回合，且若自身未攜帶一蓮託生·孽妣則自身進入的[color=#f35555]拒赦怒威態[/color]改為[color=#f35555]懷生菩憐態[/color]",
-        "info": "攜帶此技能時，自身進入的百天浮世絡增加1回合，且若自身未攜帶一蓮託生·孽妣則自身進入的拒赦怒威態改為懷生菩憐態",
+        "info": "自身進入的百天浮世絡增加1回合，且若自身未攜帶一蓮託生·孽妣則自身進入的拒赦怒威態改為懷生菩憐態",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -21768,8 +21772,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]攜帶此技能時，自身觸發[color=#f35555]霜浮之刃[/color]與[color=#f35555]灼掠之刃[/color]的概率提升50%，每回合開始時減少自身體力上限的1%，然後己方獲得等量的[color=#f35555]暖雪[/color]，自身獲得等量的[color=#57c975]護盾[/color]、[color=#57c975]護罩[/color]，可疊加",
-        "info": "攜帶此技能時，自身觸髮霜浮之刃與灼掠之刃的概率提升50%，每回合開始時減少自身體力上限的1%並獲得等量的護盾、護罩，可疊加，然後己方獲得等量的暖雪",
+        "analyze": "[sprite name=iconInherent]攜帶此技能時，自身觸發[color=#f35555]霜浮之刃[/color]與[color=#f35555]灼掠之刃[/color]的概率提升50%，每回合開始時減少自身體力上限的1%，然後己方獲得等量的[color=#f35555]暖雪[/color]、自身獲得等量的[color=#57c975]護盾[/color]與[color=#57c975]護罩[/color]，均可疊加",
+        "info": "攜帶此技能時，自身觸髮霜浮之刃與灼掠之刃的概率提升50%，每回合開始時減少自身體力上限的1%，然後己方獲得等量的暖雪、自身獲得等量的護盾與護罩，均可疊加",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -21822,7 +21826,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]未造成攻擊傷害時消除對手[color=#52a5f2]回合類效果[/color]並令對手[color=#57c975]{0}[/color]",
+        "analyze": "[sprite name=iconHit]未造成[color=#52a5f2]攻擊傷害[/color]時消除對手[color=#52a5f2]回合類效果[/color]並令對手[color=#57c975]{0}[/color]",
         "info": "未造成攻擊傷害時消除對手回合類效果並令對手{0}",
         "key": "",
         "param": [
@@ -21835,7 +21839,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]",
+        "analyze": "[sprite name=iconHit]下{0}回合自身的屬性[color=#52a5f2]技能先制[/color]+{1}",
         "info": "下{0}回合自身的屬性技能先制+{1}",
         "key": "",
         "param": null,
@@ -21844,8 +21848,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]每造成{0}次攻擊傷害，[color=#52a5f2]己方[/color]下只精靈[color=#57c975]出戰時[/color]恢復{1}點PP值",
-        "info": "每造成{0}次攻擊傷害，己方下只精靈出戰時隨機恢復{1}點PP值",
+        "analyze": "[sprite name=iconHit]每造成{0}次[color=#52a5f2]攻擊傷害[/color]，[color=#52a5f2]己方[/color]下只精靈[color=#57c975]出戰時[/color]恢復{1}點PP值",
+        "info": "每造成{0}次攻擊傷害，己方下只精靈出戰時恢復{1}點PP值",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -21881,7 +21885,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]自身上回合每有1級[color=#52a5f2]先制(340)[/color]，此[color=#52a5f2]技能先制[/color]+1，最高+3",
-        "info": "自身上回合每有1級先制，先制+1，最高+3",
+        "info": "自身上回合每有1級先制，此技能先制+1，最高+3",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -21889,7 +21893,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]無視對手能力提升效果，無視成功則消除對手[color=#52a5f2]回合類效果[/color]",
+        "analyze": "[sprite name=iconInherent]無視對手能力提升效果，無視成功則[sprite name=iconHit] 消除對手[color=#52a5f2]回合類效果[/color]",
         "info": "無視對手能力提升效果，無視成功則消除對手回合類效果",
         "key": "",
         "param": null,
@@ -21923,7 +21927,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手時恢復[color=#52a5f2]當回合(411)[/color]所造成攻擊傷害的{0}%的體力，若未造成攻擊傷害則對手{1}回合內無法[color=#52a5f2]主動切換[/color]精靈",
+        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手時恢復[color=#52a5f2]當回合(411)[/color]所造成[color=#52a5f2]攻擊傷害[/color]的{0}%的體力，若未造成[color=#52a5f2]攻擊傷害[/color]則對手{1}回合內無法[color=#52a5f2]主動切換[/color]精靈",
         "info": "未擊敗對手時恢復當回合所造成攻擊傷害的{0}%的體力，若未造成攻擊傷害則對手{1}回合內無法主動切換精靈",
         "key": "",
         "param": null,
@@ -21932,7 +21936,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]自身免疫並反彈受到的[color=#57c975]睡眠[/color]、[color=#57c975]疲憊[/color]狀態，反彈成功時本次在場自身專屬特性中的「受到的攻擊傷害減少」改為「造成的攻擊傷害提升」",
+        "analyze": "[sprite name=iconInherent]自身免疫並反彈受到的[color=#57c975]睡眠[/color]、[color=#57c975]疲憊[/color]狀態，反彈成功時本次在場自身專屬特性中的「受到的[color=#52a5f2]攻擊傷害[/color]減少」改為「造成的[color=#52a5f2]攻擊傷害[/color]提升」",
         "info": "自身免疫並反彈受到的睡眠、疲憊狀態，反彈成功時本次在場自身專屬特性中的「受到的攻擊傷害減少」改為「造成的攻擊傷害提升」",
         "key": "",
         "param": null,
@@ -21942,7 +21946,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]並{0}%令自身[color=#57c975]{1}[/color]，附加成功則{2}%令對手[color=#57c975]{3}[/color]",
-        "info": "消除對手回合類效果並{0}%令自身{1}，附加成功則額外{2}%令對手{3}",
+        "info": "消除對手回合類效果並{0}%令自身{1}，附加成功則{2}%令對手{3}",
         "key": "",
         "param": [
           1,
@@ -21957,7 +21961,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手{0}回合內受到的攻擊必定為[color=#57c975]致命一擊[/color]",
+        "analyze": "[sprite name=iconHit]對手{0}回合內受到的攻擊必定為[color=#52a5f2]致命一擊[/color]",
         "info": "對手{0}回合內受到的攻擊必定為致命一擊",
         "key": "",
         "param": null,
@@ -21975,7 +21979,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]自身處於能力提升狀態時{0}%令自身[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color] 則{2}回合內自身能力提升狀態無法被消除或吸取",
+        "analyze": "[sprite name=iconHit]自身處於能力提升狀態時{0}%令自身[color=#57c975]{1}[/color]，[color=#52a5f2]未觸發[/color]則{2}回合內自身能力提升狀態無法被消除或吸取",
         "info": "自身處於能力提升狀態時{0}%令自身{1}，未觸發則{2}回合內自身能力提升狀態無法被消除或吸取",
         "key": "",
         "param": [
@@ -21997,8 +22001,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]",
-        "info": "D",
+        "analyze": "[sprite name=iconHit]若對手存在[color=#f35555]致命裂痕[/color]則為對手當回合所使用的技能附加等量的[color=#f35555]致命印記[/color]",
+        "info": "若對手存在致命裂痕則為對手當回合所使用的技能附加等量的致命印記",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -22024,7 +22028,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]獲得1分[color=#f35555]{0}音[/color] ",
+        "analyze": "[sprite name=iconHit]獲得1分[color=#f35555]{0}音[/color]",
         "info": "獲得1分{0}音",
         "key": "",
         "param": [
@@ -22068,7 +22072,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]打出[color=#57c975]致命一擊[/color]時[color=#52a5f2]威力[/color]提升{0}%",
+        "analyze": "[sprite name=iconHit]打出[color=#52a5f2]致命一擊[/color]時[color=#52a5f2]威力[/color]提升{0}%",
         "info": "打出致命一擊時威力提升{0}%",
         "key": "",
         "param": null,
@@ -22095,7 +22099,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]",
+        "analyze": "[sprite name=iconHit]下次[color=#57c975]被擊敗[/color]後，對手下次攻擊技能、下次屬性技能無效",
         "info": "下次被擊敗後，對手下次攻擊技能、下次屬性技能無效",
         "key": "",
         "param": null,
@@ -22113,7 +22117,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]與對手交換自身低於對手的能力等級，[color=#52a5f2]然後[/color]若對手處於能力下降狀態則自身免疫下{0}次受到的攻擊，若自身處於能力提升狀態則自身下回合造成的攻擊傷害提升{1}%",
+        "analyze": "[sprite name=iconHit]與對手交換自身低於對手的能力等級，[color=#52a5f2]然後[/color]若對手處於能力下降狀態則自身免疫下{0}次受到的攻擊，若自身處於能力提升狀態則自身下回合造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%",
         "info": "與對手交換自身低於對手的能力等級，然後若對手處於能力下降狀態則自身免疫下{0}次受到的攻擊，若自身處於能力提升狀態則自身下回合造成的攻擊傷害提升{1}%",
         "key": "",
         "param": null,
@@ -22132,7 +22136,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]{0}回合內使用技能額外[color=#52a5f2]吸取[/color]對手最大體力的1/{1}，若[color=#52a5f2]使用技能時[/color]自身不處於能力提升狀態則效果翻倍",
-        "info": "{0}回合內使用技能額外吸取對手最大體力的1/{1}，若使用時自身不處於能力提升狀態則效果翻倍",
+        "info": "{0}回合內使用技能額外吸取對手最大體力的1/{1}，若使用技能時自身不處於能力提升狀態則效果翻倍",
         "key": "",
         "param": null,
         "argsNum": 2,
@@ -22149,7 +22153,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]戰鬥開始時，剝離自身的邪靈系並轉化為[color=#f35555]縛神結界[/color]附加至對方，之後戰鬥階段結束時，若當回合自身未使用技能，則觸發自身專屬特性的所有效果",
+        "analyze": "[sprite name=iconInherent]戰鬥開始時，剝離自身的邪靈系並轉化為[color=#f35555]縛神結界[/color]附加至對方，之後本場戰鬥戰鬥階段結束時，若當回合自身未使用技能，則觸發自身專屬特性的所有效果",
         "info": "戰鬥開始時，剝離自身的邪靈系並轉化為縛神結界附加至對方，之後本場戰鬥戰鬥階段結束時，若當回合自身未使用技能，則觸發自身專屬特性的所有效果",
         "key": "",
         "param": null,
@@ -22176,7 +22180,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]打出[color=#57c975]致命一擊[/color]時消除對手[color=#52a5f2]回合類效果[/color]、能力提升效果",
+        "analyze": "[sprite name=iconHit]打出[color=#52a5f2]致命一擊[/color]時消除對手[color=#52a5f2]回合類效果[/color]、能力提升效果",
         "info": "打出致命一擊時消除對手回合類效果、能力提升效果",
         "key": "",
         "param": null,
@@ -22194,8 +22198,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]",
-        "info": "",
+        "analyze": "[sprite name=iconInherent]自身每獲得1層[color=#f35555]神途之熠[/color]，此技能擁有[color=#f35555]闢邪斬[/color]、[color=#f35555]聖世鋒芒斬[/color]、[color=#f35555]神聖領域[/color]、[color=#f35555]誅魔殺陣[/color]、[color=#f35555]光輝審判[/color]、[color=#f35555]王凌盛世[/color]、[color=#f35555]神詔之救贖[/color]中前1個技能的效果與25%的威力值",
+        "info": "自身每獲得1層神途之熠，此技能擁有闢邪斬、聖世鋒芒斬、神聖領域、誅魔殺陣、光輝審判、王凌盛世、神詔之救贖中前1個技能的效果與25%的威力值",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -22323,7 +22327,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合內若對手的體力低於{1}%則所有技能先制效果失效",
+        "analyze": "[sprite name=iconHit]{0}回合內若對手的體力低於{1}%則對手所有技能先制效果失效",
         "info": "{0}回合內若對手的體力低於{1}%則對手所有技能先制效果失效",
         "key": "",
         "param": null,
@@ -22393,7 +22397,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手每處於{0}項異常狀態造成的攻擊傷害額外提升{1}%",
+        "analyze": "[sprite name=iconHit]對手每處於{0}項異常狀態造成的[color=#52a5f2]攻擊傷害[/color]額外提升{1}%",
         "info": "對手每處於{0}項異常狀態造成的攻擊傷害額外提升{1}%",
         "key": "",
         "param": null,
@@ -22448,7 +22452,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]消除雙方的[color=#57c975]護盾[/color]、[color=#57c975]護罩[/color]效果，若消除的護盾數額與護罩相等則對手{0}回合內無法[color=#52a5f2]主動切換[/color]精靈且屬性[color=#52a5f2]技能無效[/color]",
-        "info": "消除雙方的護盾、護罩效果，若消除的數額相等則對手{0}回合內無法主動切換精靈且屬性技能無效",
+        "info": "消除雙方的護盾、護罩效果，若消除的護盾數額與護罩相等則對手{0}回合內無法主動切換精靈且屬性技能無效",
         "key": "",
         "param": null,
         "argsNum": 1,
@@ -22465,7 +22469,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若自身於上回合受到了攻擊傷害則附加{0}點的{1}系傷害，此攻擊傷害對應的攻擊值每有{2}點效果翻倍{3}次",
+        "analyze": "[sprite name=iconHit]若自身於上回合受到了[color=#52a5f2]攻擊傷害[/color]則附加{0}點的{1}系傷害，此[color=#52a5f2]攻擊傷害[/color]對應的攻擊值每有{2}點效果翻倍{3}次",
         "info": "若自身於上回合受到了攻擊傷害則附加{0}點的{1}系傷害，此攻擊傷害對應的攻擊值每有{2}點效果翻倍{3}次",
         "key": "",
         "param": [
@@ -22478,7 +22482,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]若自身未於上回合受到攻擊傷害則獲得自身最大體力的{0}%的[color=#57c975]護盾[/color]、[color=#57c975]護罩[/color]",
+        "analyze": "[sprite name=iconHit]若自身未於上回合受到[color=#52a5f2]攻擊傷害[/color]則獲得自身最大體力的{0}%的[color=#57c975]護盾[/color]、[color=#57c975]護罩[/color]",
         "info": "若自身未於上回合受到攻擊傷害則獲得自身最大體力的{0}%的護盾、護罩",
         "key": "",
         "param": null,
@@ -22487,8 +22491,8 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]造成的攻擊傷害為0時，與對手交換體力",
-        "info": "造成的攻擊傷害為0時，與對手交換體力",
+        "analyze": "[sprite name=iconHit]造成的[color=#52a5f2]攻擊傷害[/color]為0時，若自身體力低於對手則與對手交換體力",
+        "info": "造成的攻擊傷害為0時，若自身體力低於對手則與對手交換體力",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -22521,7 +22525,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]無視雙方的能力提升、下降效果，無視成功則[color=#52a5f2]當回合[/color]造成的攻擊傷害提升100%",
+        "analyze": "[sprite name=iconInherent]無視雙方的能力提升、下降效果，無視成功則[color=#52a5f2]當回合[/color]造成的[color=#52a5f2]攻擊傷害[/color]提升100%",
         "info": "無視雙方的能力提升、下降效果，無視成功則當回合造成的攻擊傷害提升100%",
         "key": "",
         "param": null,
@@ -22557,7 +22561,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手處於騎士決鬥類狀態時，[color=#52a5f2]當回合[/color]無視對手的攻擊傷害減少類效果",
+        "analyze": "[sprite name=iconHit]對手處於騎士決鬥類狀態時，[color=#52a5f2]當回合[/color]無視對手的[color=#52a5f2]攻擊傷害[/color]減少類效果",
         "info": "對手處於騎士決鬥類狀態時，當回合無視對手的攻擊傷害減少類效果",
         "key": "",
         "param": null,
@@ -22566,7 +22570,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]無視對手的正[color=#52a5f2]先制[/color]等級，命中時此效果本次在場失效",
+        "analyze": "[sprite name=iconInherent]無視對手的正[color=#52a5f2]先制[/color]等級，[sprite name=iconHit] 此效果本次在場失效",
         "info": "無視對手的正先制等級，命中時此效果本次在場失效",
         "key": "",
         "param": null,
@@ -22638,7 +22642,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconComp]對手處於能力提升狀態時先制+3且[sprite name=iconHit] 複製對手的能力提升，複製成功則對手{0}回合內屬性技能命中效果失效，對手不處於能力提升狀態時令雙方全屬性+{1}",
+        "analyze": "[sprite name=iconComp]對手處於能力提升狀態時先制+3且命中時複製對手的能力提升，複製成功則對手{0}回合內屬性技能命中效果失效，對手不處於能力提升狀態時令雙方全屬性+{1}",
         "info": "對手處於能力提升狀態時先制+3且命中時複製對手的能力提升，複製成功則對手{0}回合內屬性技能命中效果失效，對手不處於能力提升狀態時令雙方全屬性+{1}",
         "key": "",
         "param": null,
@@ -22692,7 +22696,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]對手每處於1級能力下降狀態，當回合對手造成的攻擊傷害減少{0}%，最高{1}%",
+        "analyze": "[sprite name=iconHit]對手每處於1級能力下降狀態，當回合對手造成的[color=#52a5f2]攻擊傷害[/color]減少{0}%，最高{1}%",
         "info": "對手每處於1級能力下降狀態，當回合對手造成的攻擊傷害減少{0}%，最高{1}%",
         "key": "",
         "param": null,
@@ -22791,7 +22795,7 @@
         "type": 0
       },
       {
-        "analyze": "",
+        "analyze": "[sprite name=iconHit]雙方場上的[color=#f35555]五行印記[/color]每剩餘{0}回合，[color=#52a5f2]己方[/color]{1}回合內免疫[color=#52a5f2]固定傷害[/color]、[color=#52a5f2]百分比傷害[/color]",
         "info": "雙方場上的五行印記每剩餘{0}回合，己方{1}回合內免疫固定傷害、百分比傷害",
         "key": "",
         "param": null,
@@ -22800,7 +22804,7 @@
         "type": 0
       },
       {
-        "analyze": "",
+        "analyze": "[sprite name=iconHit][color=#57c975]擊敗[/color]對手時，自身下[color=#52a5f2]回合開始[/color]時恢復最大體力的1/{0}並使自身下次攻擊後附加恢復量{1}%的[color=#52a5f2]百分比傷害[/color]",
         "info": "擊敗對手時，自身下回合開始時恢復最大體力的1/{0}並使自身下次攻擊後附加恢復量{1}%的百分比傷害",
         "key": "",
         "param": null,
@@ -22809,25 +22813,33 @@
         "type": 0
       },
       {
-        "analyze": "",
-        "info": "{0}回合內若對手處於{1}則無法行動",
+        "analyze": "[sprite name=iconHit]{0}回合內若對手處於[color=#57c975]{1}[/color]則對手無法行動",
+        "info": "{0}回合內若對手處於{1}則對手無法行動",
         "key": "",
-        "param": null,
+        "param": [
+          1,
+          1,
+          1
+        ],
         "argsNum": 2,
         "id": 2529,
         "type": 0
       },
       {
-        "analyze": "",
+        "analyze": "[sprite name=iconHit]{0}%令對手[color=#57c975]{1}[/color]，未觸發則解除自身所處的異常狀態",
         "info": "{0}%令對手{1}，未觸發則解除自身所處的異常狀態",
         "key": "",
-        "param": null,
+        "param": [
+          1,
+          1,
+          1
+        ],
         "argsNum": 2,
         "id": 2530,
         "type": 0
       },
       {
-        "analyze": "",
+        "analyze": "[sprite name=iconHit]場上每有1種[color=#f35555]五行印記[/color]，自身造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%",
         "info": "場上每有1種五行印記，自身造成的攻擊傷害提升{0}%",
         "key": "",
         "param": null,
@@ -22836,7 +22848,7 @@
         "type": 0
       },
       {
-        "analyze": "",
+        "analyze": "[sprite name=iconHit]本場戰鬥[color=#52a5f2]己方[/color]精靈每在場下受到{0}點傷害，汲取對手{1}點體力恢復至[color=#52a5f2]己方[/color]不在場精靈，最高不超過對手最大體力的{2}%",
         "info": "本場戰鬥己方精靈每在場下受到{0}點傷害，汲取對手{1}點體力恢復至己方不在場精靈，最高不超過對手最大體力的{2}%",
         "key": "",
         "param": null,
@@ -22845,16 +22857,20 @@
         "type": 0
       },
       {
-        "analyze": "",
+        "analyze": "[sprite name=iconHit]{0}%令對手[color=#57c975]{1}[/color]，未觸發則恢復自身所有技能{2}點PP值",
         "info": "{0}%令對手{1}，未觸發則恢復自身所有技能{2}點PP值",
         "key": "",
-        "param": null,
+        "param": [
+          1,
+          1,
+          1
+        ],
         "argsNum": 3,
         "id": 2533,
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent][color=#52a5f2]己方[/color]擁有[color=#f35555]蜃都之序[/color]時，若[color=#52a5f2]己方[/color][color=#f35555]蜃都之序[/color]的轉化順序位於[color=#f35555]蜃都之理[/color]之後則[color=#57c975]不受PP值限制[/color]",
+        "analyze": "[sprite name=iconInherent][color=#52a5f2]己方[/color]擁有[color=#f35555]蜃都之序[/color]時，若[color=#52a5f2]己方[/color][color=#f35555]蜃都之序[/color]的轉化順序位於[color=#f35555]蜃都之理[/color]之後則[color=#52a5f2]不受PP值限制[/color]",
         "info": "己方擁有蜃都之序時，若己方蜃都之序的轉化順序位於蜃都之理之後則不受PP值限制",
         "key": "",
         "param": null,
@@ -22864,7 +22880,7 @@
       },
       {
         "analyze": "[sprite name=iconInherent][color=#52a5f2]己方[/color]擁有[color=#f35555]蜃都之源[/color]時，若[color=#52a5f2]己方[/color][color=#f35555]蜃都之源[/color]的轉化順序位於[color=#f35555]蜃都之序[/color]之後則此[color=#52a5f2]技能先制[/color]+1",
-        "info": "己方擁有蜃都之源時，若己方蜃都之源的轉化順序位於蜃都之序之後則先制+1",
+        "info": "己方擁有蜃都之源時，若己方蜃都之源的轉化順序位於蜃都之序之後則此技能先制+1",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -22882,7 +22898,7 @@
       },
       {
         "analyze": "[sprite name=iconInherent][color=#52a5f2]己方[/color]擁有[color=#f35555]蜃都之理[/color]時，若[color=#52a5f2]己方[/color][color=#f35555]蜃都之理[/color]的轉化順序位於[color=#f35555]蜃都之逐[/color]之後則此技能克制係數至少為1",
-        "info": "己方擁有蜃都之理時，若己方蜃都之理的轉化順序位於蜃都之逐之後則克制係數至少為1",
+        "info": "己方擁有蜃都之理時，若己方蜃都之理的轉化順序位於蜃都之逐之後則此技能克制係數至少為1",
         "key": "",
         "param": null,
         "argsNum": 0,
@@ -22899,7 +22915,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconInherent]自身處於領域效果時使用技能不受PP值限制，對手無法通過技能恢復PP值",
+        "analyze": "[sprite name=iconInherent]自身處於領域效果時使用技能[color=#52a5f2]不受PP值限制[/color]，對手無法通過技能恢復PP值",
         "info": "自身處於領域效果時使用技能不受PP值限制，對手無法通過技能恢復PP值",
         "key": "",
         "param": null,
@@ -22909,7 +22925,7 @@
       },
       {
         "analyze": "[sprite name=iconHit]雙方每有1方[color=#52a5f2]精靈先制[/color]為{0}，對手下{1}回合[color=#52a5f2]技能先制[/color]-{2}",
-        "info": "雙方每有1方精靈先制為{0}，對手下{1}回合所有技能先制-{2}",
+        "info": "雙方每有1方精靈先制為{0}，對手下{1}回合技能先制-{2}",
         "key": "",
         "param": null,
         "argsNum": 3,
@@ -22997,7 +23013,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]先出手時{0}%令對手{1}，[color=#52a5f2]未觸發[/color]則[color=#52a5f2]當回合[/color]受到的攻擊傷害減少{2}%",
+        "analyze": "[sprite name=iconHit]先出手時{0}%令對手{1}，[color=#52a5f2]未觸發[/color]則[color=#52a5f2]當回合[/color]受到的[color=#52a5f2]攻擊傷害[/color]減少{2}%",
         "info": "先出手時{0}%令對手{1}，未觸發則當回合受到的攻擊傷害減少{2}%",
         "key": "",
         "param": [
@@ -23010,7 +23026,7 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]為對手附加{0}層[color=#f35555]榮光之裁[/color]，溢出時自身下{1}回合攻擊必定打出[color=#57c975]致命一擊[/color]",
+        "analyze": "[sprite name=iconHit]為對手附加{0}層[color=#f35555]榮光之裁[/color]，溢出時自身下{1}回合攻擊必定打出[color=#52a5f2]致命一擊[/color]",
         "info": "為對手附加{0}層榮光之裁，溢出時自身下{1}回合攻擊必定打出致命一擊",
         "key": "",
         "param": null,
@@ -23044,6 +23060,822 @@
         "argsNum": 0,
         "id": 2553,
         "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]將自身攻擊、特攻值之和作為攻擊、特攻值進行傷害計算",
+        "info": "將自身攻擊、特攻值之和作為攻擊、特攻值進行傷害計算",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2554,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]擊敗對手時，3回合內自身的[color=#f35555]法之意念[/color]不會減少",
+        "info": "擊敗對手時，3回合內自身的法之意念不會減少",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2555,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]戰鬥開始時，己方獲得[color=#f35555]熔之加護[/color]、[color=#f35555]霜之加護[/color]、[color=#f35555]燦之加護[/color]",
+        "info": "戰鬥開始時，己方獲得熔之加護、霜之加護、燦之加護",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2556,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功則令對手[color=#57c975]{0}[/color]、[color=#57c975]{1}[/color]、[color=#57c975]{2}[/color]",
+        "info": "消除對手回合類效果，消除成功則令對手{0}、{1}、{2}",
+        "key": "",
+        "param": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "argsNum": 3,
+        "id": 2557,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]消除對手能力提升狀態，消除成功則令對手[color=#57c975]{0}[/color]、[color=#57c975]{1}[/color]、[color=#57c975]{2}[/color]",
+        "info": "消除對手能力提升狀態，消除成功則令對手{0}、{1}、{2}",
+        "key": "",
+        "param": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "argsNum": 3,
+        "id": 2558,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]戰鬥開始時，剝離自身的混沌系並轉化為[color=#f35555]混沌魔眼[/color]，之後本場戰鬥自身免疫[color=#57c975]詛咒[/color]狀態",
+        "info": "戰鬥開始時，剝離自身的混沌系並轉化為混沌魔眼，之後本場戰鬥自身免疫詛咒狀態",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2559,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}回合內每回合使用技能額外{1}%令對手[color=#57c975]{2}[/color]，未觸發則恢復自身最大體力的1/{3}",
+        "info": "{0}回合內每回合使用技能額外{1}%令對手{2}，未觸發則恢復自身最大體力的1/{3}",
+        "key": "",
+        "param": [
+          1,
+          2,
+          2
+        ],
+        "argsNum": 4,
+        "id": 2560,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]戰鬥開始時，剝離自身的混沌系並轉化為[color=#f35555]墮靈神諭[/color]，之後本場戰鬥自身每次登場時若對手不處於控制類異常狀態則令對手下1次屬性技能無效",
+        "info": "戰鬥開始時，剝離自身的混沌系並轉化為墮靈神諭，之後本場戰鬥自身每次登場時若對手不處於控制類異常狀態則令對手下1次屬性技能無效",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2561,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若上回合結束時自身不處於異常狀態，則消除對手[color=#52a5f2]回合類效果[/color]並令對手[color=#57c975]{0}[/color]",
+        "info": "若上回合結束時自身不處於異常狀態，則消除對手回合類效果並令對手{0}",
+        "key": "",
+        "param": [
+          1,
+          0,
+          0
+        ],
+        "argsNum": 1,
+        "id": 2562,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]為自身附加{0}回合[color=#57c975]{1}[/color]，未觸發則對手{2}回合內屬性技能命中效果失效",
+        "info": "為自身附加{0}回合{1}，未觸發則對手{2}回合內屬性技能命中效果失效",
+        "key": "",
+        "param": [
+          1,
+          1,
+          1
+        ],
+        "argsNum": 3,
+        "id": 2563,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]吸取對手所有技能{0}點PP值",
+        "info": "吸取對手所有技能{0}點PP值",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2564,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]獲得等同於自身能力下降的能力提升狀態，若自身不處於能力下降狀態則消除對手[color=#52a5f2]回合類效果[/color]",
+        "info": "獲得等同於自身能力下降的能力提升狀態，若自身不處於能力下降狀態則消除對手回合類效果",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2565,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]此技能額外擁有零·神庭轟墜的效果，自身擁有來自[color=#f35555]執行者[/color]的傷害免疫效果時，此技能的所有效果取消觸發條件",
+        "info": "此技能額外擁有零·神庭轟墜的效果，自身擁有來自執行者的傷害免疫效果時，此技能的所有效果取消觸發條件",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2566,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]獲得{0}回合[color=#f35555]冰呪[/color]",
+        "info": "獲得{0}回合冰呪",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2567,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]反轉自身能力下降狀態，反轉成功則令對手下{0}次屬性技能無效",
+        "info": "反轉自身能力下降狀態，反轉成功則令對手下{0}次屬性技能無效",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2568,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent][color=#52a5f2]對方[/color]存在含有[color=#52a5f2]「秒殺」[/color]特性的精靈時，自身專屬特性中的被擊敗效果取消被擊敗要求，且每有1個含有[color=#52a5f2]「秒殺」[/color]的特性，此技能命中值提升100、20%的概率不消耗PP值",
+        "info": "對方存在含有「秒殺」特性的精靈時，自身專屬特性中的被擊敗效果取消被擊敗要求，且每有1個含有「秒殺」的特性，此技能命中值提升100、20%的概率不消耗PP值",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2569,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit][color=#52a5f2]技能無效[/color]時，消除對手[color=#52a5f2]回合類效果[/color]並恢復自身所有體力",
+        "info": "技能無效時，消除對手回合類效果並恢復自身所有體力",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2570,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手時消耗自身末位的點亮的[color=#f35555]雷辰[/color]以聲明對手為[color=#52a5f2]秒殺[/color]對象，自身下次對[color=#52a5f2]秒殺[/color]對象使用攻擊技能時，[color=#52a5f2]秒殺[/color]對手",
+        "info": "未擊敗對手時消耗自身末位的點亮的雷辰以聲明對手為秒殺對象，自身下次對秒殺對象使用攻擊技能時，秒殺對手",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2571,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit][color=#57c975]擊敗[/color]對手時令自身[color=#57c975]雷解[/color]且[color=#52a5f2]己方[/color]獲得1點辰律",
+        "info": "擊敗對手時令自身雷解且己方獲得1點辰律",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2572,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]自身擁有點亮的[color=#f35555]雷辰[/color]時[color=#52a5f2]威力[/color]提高160點",
+        "info": "自身擁有點亮的雷辰時威力提高160點",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2573,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}回合內，雙方的在場精靈無法成為場下精靈的效果目標",
+        "info": "{0}回合內，雙方的在場精靈無法成為場下精靈的效果目標",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2574,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit][color=#52a5f2]自身[/color]擁有[color=#f35555]武道[/color]時，消除[color=#52a5f2]對手[/color]的[color=#f35555]武道[/color]並令對手[color=#57c975]衰弱[/color]{0}回合，[color=#52a5f2]未觸發[/color]則對手{1}回合內無法行動",
+        "info": "自身擁有武道時，消除對手的武道並令對手衰弱{0}回合，未觸發則對手{1}回合內無法行動",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2575,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}回合內自身受到的[color=#52a5f2]固定傷害[/color]、[color=#52a5f2]百分比傷害[/color]不超過{1}點",
+        "info": "{0}回合內自身受到的固定傷害、百分比傷害不超過{1}點",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2576,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若對手處於[color=#57c975]{0}[/color]狀態，則5回合內在場精靈所處的[color=#57c975]{1}[/color]狀態結束時，其體力值歸{2}",
+        "info": "若對手處於{0}狀態，則5回合內在場精靈所處的{1}狀態結束時，其體力值歸{2}",
+        "key": "",
+        "param": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "argsNum": 3,
+        "id": 2577,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]將[color=#52a5f2]對方[/color]的[color=#f35555]月類星體[/color]轉移至[color=#52a5f2]己方[/color]",
+        "info": "將對方的月類星體轉移至己方",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2578,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]使雙方所處的異常狀態回合數-{0}，對自身觸發成功時{1}%令對手{2}，對對手觸發成功時{3}%令對手{4}，減少效果均[color=#52a5f2]未觸發[/color]則為[color=#52a5f2]對方[/color]附加1回合[color=#f35555]沒夜之月[/color]，自身每有1面[color=#f35555]彌淪之鏡[/color]回合數+1",
+        "info": "使雙方所處的異常狀態回合數-{0}，對自身觸發成功時{1}%令對手{2}，對對手觸發成功時{3}%令對手{4}，減少效果均未觸發則為對方附加1回合沒夜之月，自身每有1面彌淪之鏡回合數+1",
+        "key": "",
+        "param": [
+          1,
+          2,
+          2,
+          1,
+          4,
+          4
+        ],
+        "argsNum": 5,
+        "id": 2579,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]帝皇之鉞擔任[color=#52a5f2]主位[/color]時解除自身所處的異常狀態，帝皇之御擔任[color=#52a5f2]主位[/color]時消除對手的能力提升狀態，任意一項觸發成功對手{0}回合內無法[color=#52a5f2]主動切換[/color]精靈",
+        "info": "帝皇之鉞擔任主位時解除自身所處的異常狀態，帝皇之御擔任主位時消除對手的能力提升狀態，任意一項觸發成功對手{0}回合內無法主動切換精靈",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2580,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]交換自身[color=#52a5f2]主位[/color]、[color=#52a5f2]副位[/color]的擔任精靈，[color=#52a5f2]然後[/color]若帝皇之鉞為[color=#52a5f2]主位[/color]精靈則下{0}次攻擊取技能系別、聖靈戰鬥系中的[color=#52a5f2]最優系別[/color]計算克制係數，若帝皇之御為[color=#52a5f2]主位[/color]精靈則下{1}次攻擊取技能系別、戰鬥自然系中的[color=#52a5f2]最優系別[/color]計算克制係數",
+        "info": "交換自身主位、副位的擔任精靈，然後若帝皇之鉞為主位精靈則下{0}次攻擊取技能系別、聖靈戰鬥系中的最優系別計算克制係數，若帝皇之御為主位精靈則下{1}次攻擊取技能系別、戰鬥自然系中的最優系別計算克制係數",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2581,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]此技能的選擇[color=#52a5f2]不受PP值限制[/color]",
+        "info": "此技能的選擇不受PP值限制",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2582,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若帝皇之鉞擔任[color=#52a5f2]主位[/color]，則令對手1回合內屬性[color=#52a5f2]技能無效[/color]，對手處於[color=#f35555]討[/color]或[color=#f35555]連誅[/color]狀態時回合數+1，若帝皇之御擔任[color=#52a5f2]主位[/color]，則令對手[color=#57c975]疲憊[/color]1回合，對手處於[color=#f35555]討[/color]或[color=#f35555]連誅[/color]狀態時改為[color=#57c975]癱瘓[/color]",
+        "info": "若帝皇之鉞擔任主位，則令對手1回合內屬性技能無效，對手處於討或連誅狀態時回合數+1，若帝皇之御擔任主位，則令對手疲憊1回合，對手處於討或連誅狀態時改為癱瘓",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2583,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit][color=#57c975]擊敗[/color]對手時，若[color=#52a5f2]己方[/color]沒有瀚宇星皇，則將瀚宇星皇作為額外精靈加入到[color=#52a5f2]己方[/color]的出戰背包中",
+        "info": "擊敗對手時，若己方沒有瀚宇星皇，則將瀚宇星皇作為額外精靈加入到己方的出戰背包中",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2584,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]對手擁有[color=#f35555]討[/color]時，{0}回合內免疫受到的攻擊，對手擁有[color=#f35555]連誅[/color]時，自身免疫下{1}次受到的攻擊、下{2}次受到的異常狀態",
+        "info": "對手擁有討時，{0}回合內免疫受到的攻擊，對手擁有連誅時，自身免疫下{1}次受到的攻擊、下{2}次受到的異常狀態",
+        "key": "",
+        "param": null,
+        "argsNum": 3,
+        "id": 2585,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]下{0}次攻擊無視對手的傷害減少類效果的{1}%",
+        "info": "下{0}次攻擊無視對手的傷害減少類效果的{1}%",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2586,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]消除對手所處的異常狀態，每消除{0}種對手{1}回合內無法行動",
+        "info": "消除對手所處的異常狀態，每消除{0}種對手{1}回合內無法行動",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2587,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]先出手時造成的[color=#52a5f2]攻擊傷害[/color]提升{0}%，自身每[color=#52a5f2]出戰[/color]{1}次，效果減少{2}%，最低{3}%",
+        "info": "先出手時造成的攻擊傷害提升{0}%，自身每出戰{1}次，效果減少{2}%，最低{3}%",
+        "key": "",
+        "param": null,
+        "argsNum": 4,
+        "id": 2588,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]帝皇之鉞擔任[color=#52a5f2]主位[/color]時造成的傷害額外恢復至自身體力，帝皇之御擔任[color=#52a5f2]主位[/color]時此技能無法造成傷害",
+        "info": "帝皇之鉞擔任主位時造成的傷害額外恢復至自身體力，帝皇之御擔任主位時此技能無法造成傷害",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2589,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit][color=#52a5f2]吸取[/color]對手最大體力的{0}%，並使本次攻擊造成的攻擊[color=#52a5f2]傷害額外提升[/color]此效果[color=#52a5f2]吸取[/color]百分比，自身每有1面[color=#f35555]彌淪之鏡[/color]，[color=#52a5f2]吸取[/color]百分比增加{1}%",
+        "info": "吸取對手最大體力的{0}%，並使本次攻擊造成的攻擊傷害額外提升此效果吸取百分比，自身每有1面彌淪之鏡，吸取百分比增加{1}%",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2590,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]未[color=#57c975]擊敗[/color]對手則恢復自身所有技能{0}點PP值且1回合內造成的[color=#52a5f2]攻擊傷害[/color]提升{1}%",
+        "info": "未擊敗對手則恢復自身所有技能{0}點PP值且1回合內造成的攻擊傷害提升{1}%",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2591,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]未造成[color=#52a5f2]攻擊傷害[/color]時附加{0}{1}值的[color=#52a5f2]固定傷害[/color]",
+        "info": "未造成攻擊傷害時附加{0}{1}值的固定傷害",
+        "key": "",
+        "param": [
+          4,
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        "argsNum": 2,
+        "id": 2592,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent][color=#52a5f2]技能無效[/color]時，消除對手[color=#52a5f2]回合類效果[/color]並令對手[color=#57c975]石化[/color]",
+        "info": "技能無效時，消除對手回合類效果並令對手石化",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2593,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]戰鬥開始時，自身獲得50隻[color=#f35555]巫祖之眸[/color]（boss有效）",
+        "info": "戰鬥開始時，自身獲得50隻巫祖之眸",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2594,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}%令對手[color=#57c975]{1}[/color]，未觸發則[color=#52a5f2]吸取[/color]對手最大體力的{2}%，自身每有{3}種能力值低於對手此效果重複{4}次（boss有效）",
+        "info": "{0}%令對手{1}，未觸發則吸取對手最大體力的{2}%，自身每有{3}種能力值低於對手此效果重複{4}次",
+        "key": "",
+        "param": [
+          1,
+          1,
+          1
+        ],
+        "argsNum": 5,
+        "id": 2595,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]解除自身所處的異常狀態並獲得3回合[color=#f35555]嫉妒[/color]，每解除1種異常狀態，額外獲得1回合（boss有效）",
+        "info": "解除自身所處的異常狀態並獲得3回合嫉妒，每解除1種異常狀態，額外獲得1回合",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2596,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}回合內，自身{1}技能額外附加[color=#52a5f2]上回合[/color]自身執行過的[color=#57c975]異常狀態[/color]附加效果對應的異常狀態（boss有效）",
+        "info": "{0}回合內，自身{1}技能額外附加上回合自身執行過的異常狀態附加效果對應的異常狀態",
+        "key": "",
+        "param": [
+          15,
+          1,
+          1
+        ],
+        "argsNum": 2,
+        "id": 2597,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}回合內，自身每次受到[color=#52a5f2]固定傷害[/color]、[color=#52a5f2]百分比傷害[/color]後，{1}%令對手[color=#57c975]{2}[/color]（boss有效）",
+        "info": "{0}回合內，自身每次受到固定傷害、百分比傷害後，{1}%令對手{2}",
+        "key": "",
+        "param": [
+          1,
+          2,
+          1
+        ],
+        "argsNum": 3,
+        "id": 2598,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]自身位於場下時，為己方提供[color=#f35555]聖荷慰心[/color]支援；戰鬥中，己方縹緲幽芙的擊敗效果也計入自身的被擊敗效果（boss有效）",
+        "info": "自身位於場下時，為己方提供聖荷慰心支援；戰鬥中，己方縹緲幽芙的擊敗效果也計入自身的被擊敗效果",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2599,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若己方擁有[color=#f35555]起[/color]/[color=#f35555]承[/color]/[color=#f35555]轉[/color]/[color=#f35555]合[/color]，則對應的為對手附加[color=#f35555]謀死A[/color]/[color=#f35555]B(583)[/color]/[color=#f35555]C(584)[/color]/[color=#f35555]D(585)[/color]，對方存在對應的謀死且對手沒有謀死時改為將對方的隨機1種謀死轉移至對手，若轉移後對手擁有順序最靠後的謀死，則自身觸發己方擁有過的[color=#f35555]起[/color]、[color=#f35555]承[/color]、[color=#f35555]轉[/color]中的己方效果",
+        "info": "若己方擁有起/承/轉/合，則對應的為對手附加謀死A/B/C/D，對方存在對應的謀死且對手沒有謀死時改為將對方的隨機1種謀死轉移至對手，若轉移後對手擁有順序最靠後的謀死，則自身觸發己方擁有過的起、承、轉中的己方效果",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2600,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若對手當回合選擇的技能威力[color=#57c975]{0}[/color]此技能，則{1}%令對手[color=#57c975]{2}[/color]",
+        "info": "若對手當回合選擇的技能威力{0}此技能，則{1}%令對手{2}",
+        "key": "",
+        "param": [
+          7,
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "argsNum": 3,
+        "id": 2601,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]消除對手[color=#52a5f2]回合類效果[/color]，消除成功則令對手[color=#57c975]{0}[/color]，若對手回合類效果無法被消除則令對手{1}回合內無法行動",
+        "info": "消除對手回合類效果，消除成功則令對手{0}，若對手回合類效果無法被消除則令對手{1}回合內無法行動",
+        "key": "",
+        "param": [
+          1,
+          0,
+          0
+        ],
+        "argsNum": 2,
+        "id": 2602,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]自身為神靈系時，此技能[color=#52a5f2]轉化(357)[/color]為神靈系且無視對手[color=#52a5f2]先制[/color]等級",
+        "info": "自身為神靈系時，此技能轉化為神靈系且無視對手先制等級",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2603,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]自身為神靈系時，此技能[color=#52a5f2]轉化(357)[/color]為神靈系且無視對手[color=#52a5f2]攻擊傷害減少[/color]效果",
+        "info": "自身為神靈系時，此技能轉化為神靈系且無視對手攻擊傷害減少效果",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2604,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]自身為神靈系時，此技能[color=#52a5f2]轉化(357)[/color]為神靈系且選擇[color=#52a5f2]不受PP值限制[/color]，自身不為神靈系時，若己方[color=#f35555]神魂之器[/color]中的記錄數大於1，則視為自身受到1次[color=#52a5f2]致死傷害[/color]",
+        "info": "自身為神靈系時，此技能轉化為神靈系且選擇不受PP值限制，自身不為神靈系時，若己方神魂之器中的記錄數大於1，則視為自身受到1次致死傷害",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2605,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若{0}{1}[color=#52a5f2]異常狀態免疫效果[/color]，則令對手[color=#57c975]{2}[/color]",
+        "info": "若{0}{1}異常狀態免疫效果，則令對手{2}",
+        "key": "",
+        "param": [
+          4,
+          0,
+          0,
+          35,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "argsNum": 3,
+        "id": 2606,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若{0}{1}[color=#52a5f2]能力下降狀態免疫效果[/color]，則令對手[color=#52a5f2]全屬性[/color]-{2}",
+        "info": "若{0}{1}能力下降狀態免疫效果，則令對手全屬性-{2}",
+        "key": "",
+        "param": [
+          4,
+          0,
+          0,
+          35,
+          1,
+          1
+        ],
+        "argsNum": 3,
+        "id": 2607,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若{0}{1}[color=#52a5f2]固定傷害免疫效果[/color]，則附加{2}點[color=#52a5f2]固定傷害[/color]",
+        "info": "若{0}{1}固定傷害免疫效果，則附加{2}點固定傷害",
+        "key": "",
+        "param": [
+          4,
+          0,
+          0,
+          35,
+          1,
+          1
+        ],
+        "argsNum": 3,
+        "id": 2608,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若{0}{1}[color=#52a5f2]百分比傷害免疫效果[/color]，則附加對手最大體力{2}%的[color=#52a5f2]百分比傷害[/color]",
+        "info": "若{0}{1}百分比傷害免疫效果，則附加對手最大體力{2}%的百分比傷害",
+        "key": "",
+        "param": [
+          4,
+          0,
+          0,
+          35,
+          1,
+          1
+        ],
+        "argsNum": 3,
+        "id": 2609,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]自身可以儲存7層[color=#f35555]神途之熠[/color]，自身受到[color=#52a5f2]致死傷害[/color]時，獲得1層[color=#f35555]神途之熠[/color]",
+        "info": "自身可以儲存7層神途之熠，自身受到致死傷害時，獲得1層神途之熠",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2610,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]本場戰鬥首次生效時，自身獲得2層[color=#f35555]神途之熠[/color]",
+        "info": "本場戰鬥首次生效時，自身獲得2層神途之熠",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2611,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]消除雙方能力提升、下降狀態，每消除{0}種能力的狀態，附加{1}點[color=#52a5f2]固定傷害[/color]",
+        "info": "消除雙方能力提升、下降狀態，每消除{0}種能力的狀態，附加{1}點固定傷害",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2612,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]恢復自身最大體力的1/{0}，體力少於1/{1}時恢復效果翻倍，自身體力為滿時改為恢復[color=#52a5f2]己方[/color]所有精靈{2}點體力",
+        "info": "恢復自身最大體力的1/{0}，體力少於1/{1}時恢復效果翻倍，自身體力為滿時改為恢復己方所有精靈{2}點體力",
+        "key": "",
+        "param": null,
+        "argsNum": 3,
+        "id": 2613,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]造成的[color=#52a5f2]攻擊傷害[/color]不低於180",
+        "info": "造成的攻擊傷害不低於180",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2614,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}回合內{1}%閃避對手攻擊，對手攻擊技能命中時令對手[color=#57c975]{2}[/color]",
+        "info": "{0}回合內{1}%閃避對手攻擊，對手攻擊技能命中時令對手{2}",
+        "key": "",
+        "param": [
+          1,
+          2,
+          2
+        ],
+        "argsNum": 3,
+        "id": 2615,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}%令對手[color=#57c975]{1}[/color]，未觸發則對手{2}回合內屬性技能無效",
+        "info": "{0}%令對手{1}，未觸發則對手{2}回合內屬性技能無效",
+        "key": "",
+        "param": [
+          1,
+          1,
+          1
+        ],
+        "argsNum": 3,
+        "id": 2616,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]本場戰鬥首次生效時，自身獲得2層[color=#f35555]神途之熠[/color]",
+        "info": "本場戰鬥首次生效時，自身獲得2層神途之熠",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2617,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]本場戰鬥首次生效時，自身獲得2層[color=#f35555]神途之熠[/color]",
+        "info": "本場戰鬥首次生效時，自身獲得2層神途之熠",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2618,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]未打出致命一擊則恢復自身最大體力的1/{0}",
+        "info": "未打出致命一擊則恢復自身最大體力的1/{0}",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2619,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]擊敗對手時，自身獲得2層[color=#f35555]神途之熠[/color]",
+        "info": "擊敗對手時，自身獲得2層神途之熠",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2620,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]全屬性+{0}，雙方任意一方處於異常狀態則效果翻倍並解除自身所處的異常狀態",
+        "info": "全屬性+{0}，雙方任意一方處於異常狀態則效果翻倍並解除自身所處的異常狀態",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2621,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}回合內自身使用{1}技能時令對手[color=#52a5f2]全屬性[/color]-{2}",
+        "info": "{0}回合內自身使用{1}技能時令對手全屬性-{2}",
+        "key": "",
+        "param": [
+          15,
+          1,
+          1
+        ],
+        "argsNum": 3,
+        "id": 2622,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]{0}回合內自身使用{1}技能時使自身[color=#52a5f2]全屬性[/color]+{2}",
+        "info": "{0}回合內自身使用{1}技能時使自身全屬性+{2}",
+        "key": "",
+        "param": [
+          15,
+          1,
+          1
+        ],
+        "argsNum": 3,
+        "id": 2623,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]獲得1點[color=#f35555]洞天機[/color]，然後將自身的[color=#f35555]洞天機[/color][color=#52a5f2]轉化[/color]為等回合的[color=#f35555]變天機[/color]",
+        "info": "獲得1點洞天機，然後將自身的洞天機轉化為等回合的變天機",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2624,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit][color=#52a5f2]反轉[/color]對手能力提升狀態，反轉成功則消除對手[color=#52a5f2]回合類效果[/color]，反轉失敗則消除對手能力提升狀態，消除成功則對手下{0}次攻擊技能無效",
+        "info": "反轉對手能力提升狀態，反轉成功則消除對手回合類效果，反轉失敗則消除對手能力提升狀態，消除成功則對手下{0}次攻擊技能無效",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2625,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]對手的屬性技能處於無效狀態時，此技能使用時將對手的系別變為暗影系",
+        "info": "對手的屬性技能處於無效狀態時，此技能使用時將對手的系別變為暗影系",
+        "key": "",
+        "param": null,
+        "argsNum": 0,
+        "id": 2626,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]對手每有1級能力提升狀態，附加對手最大體力{0}%的[color=#52a5f2]百分比傷害[/color]，最高{1}%",
+        "info": "對手每有1級能力提升狀態，附加對手最大體力{0}%的百分比傷害，最高{1}%",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2627,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]對手每有1級能力提升狀態，下一次受到的[color=#52a5f2]攻擊傷害[/color]減少{0}%，最高{1}%",
+        "info": "對手每有1級能力提升狀態，下一次受到的攻擊傷害減少{0}%，最高{1}%",
+        "key": "",
+        "param": null,
+        "argsNum": 2,
+        "id": 2628,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]擊敗對手時，自身獲得{0}點[color=#f35555]洞天機[/color]",
+        "info": "擊敗對手時，自身獲得{0}點洞天機",
+        "key": "",
+        "param": null,
+        "argsNum": 1,
+        "id": 2629,
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]造成[color=#52a5f2]攻擊傷害[/color]的{0}%額外恢復至自身體力，若對手的體力低於最大體力的{1}%則附加恢復量{2}%的[color=#52a5f2]百分比傷害[/color]",
+        "info": "造成攻擊傷害的{0}%額外恢復至自身體力，若對手的體力低於最大體力的{1}%則附加恢復量{2}%的百分比傷害",
+        "key": "",
+        "param": null,
+        "argsNum": 3,
+        "id": 2630,
+        "type": 0
       }
     ],
     "ParamType": [
@@ -23052,7 +23884,7 @@
         "id": 0
       },
       {
-        "params": "麻痺|中毒|燒傷||寄生|凍傷|害怕|疲憊|睡眠|石化|混亂|衰弱|山神守護|易燃|狂暴|冰封|流血|XX|XX|癱瘓|失明|XX|焚燼|詛咒|烈焰詛咒|致命詛咒|虛弱詛咒|感染|束縛|失神|沉默|臣服|凝滯|星賜|星哲|超頻|沸湧|砥礪|星贖|神遊|空定|狂信|雷解|漸凍",
+        "params": "麻痺|中毒|燒傷||寄生|凍傷|害怕|疲憊|睡眠|石化|混亂|衰弱|山神守護|易燃|狂暴|冰封|流血|XX|XX|癱瘓|失明|XX|焚燼|詛咒|烈焰詛咒|致命詛咒|虛弱詛咒|感染|束縛|失神|沉默|臣服|凝滯|星賜|星哲|超頻|沸湧|砥礪|星贖|神遊|空定|狂信|雷解|漸凍|魘昧",
         "id": 1
       },
       {
@@ -23108,7 +23940,7 @@
         "id": 14
       },
       {
-        "params": "|物理|特殊||屬性",
+        "params": "|物理攻擊|特殊攻擊|攻擊|屬性",
         "id": 15
       },
       {
@@ -23186,6 +24018,10 @@
       {
         "params": "點固定傷害，若自身體力低於對手則效果翻倍（boss有效）|%對手最大體力的百分比傷害，若自身體力低於對手則效果翻倍",
         "id": 34
+      },
+      {
+        "params": "處於|不處於",
+        "id": 35
       }
     ]
   }

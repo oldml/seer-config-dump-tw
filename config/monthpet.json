@@ -49,52 +49,52 @@
       "showskill": 38403
     },
     {
-      "title": "七月神寵",
+      "title": "追求自我之人",
       "id": 202607,
       "month": 7,
-      "reward": 0,
+      "reward": 141019,
       "showpet": 4918,
-      "showskill": 0
+      "showskill": 38443
     },
     {
-      "title": "八月神寵",
+      "title": "勵精圖治之人",
       "id": 202608,
       "month": 8,
-      "reward": 0,
+      "reward": 141020,
       "showpet": 4928,
-      "showskill": 0
+      "showskill": 38479
     },
     {
-      "title": "九月神寵",
+      "title": "探索真理之人",
       "id": 202609,
       "month": 9,
-      "reward": 0,
-      "showpet": 0,
-      "showskill": 0
+      "reward": 141021,
+      "showpet": 4938,
+      "showskill": 38509
     },
     {
-      "title": "十月神寵",
+      "title": "庸碌無奇之人",
       "id": 202610,
       "month": 10,
-      "reward": 0,
-      "showpet": 0,
-      "showskill": 0
+      "reward": 141022,
+      "showpet": 4945,
+      "showskill": 38535
     },
     {
-      "title": "十一月神寵",
+      "title": "匆匆忙忙之人",
       "id": 202611,
       "month": 11,
-      "reward": 0,
-      "showpet": 0,
-      "showskill": 0
+      "reward": 141023,
+      "showpet": 4924,
+      "showskill": 38620
     },
     {
-      "title": "十二月神寵",
+      "title": "剪接靈魂之人",
       "id": 202612,
       "month": 12,
-      "reward": 0,
-      "showpet": 0,
-      "showskill": 0
+      "reward": 141024,
+      "showpet": 4972,
+      "showskill": 38667
     }
   ]
 }

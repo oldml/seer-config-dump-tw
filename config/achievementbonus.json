@@ -9898,6 +9898,190 @@
     },
     {
       "rewardcnt": "10000",
+      "rewardid": "3",
+      "Branch": 172,
+      "id": 1236,
+      "rewardtype": 1,
+      "Rule": 17
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1400352",
+      "Branch": 172,
+      "id": 1237,
+      "rewardtype": 1,
+      "Rule": 18
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1",
+      "Branch": 162,
+      "id": 1238,
+      "rewardtype": 1,
+      "Rule": 4
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "3",
+      "Branch": 162,
+      "id": 1239,
+      "rewardtype": 1,
+      "Rule": 5
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1400352",
+      "Branch": 162,
+      "id": 1240,
+      "rewardtype": 1,
+      "Rule": 6
+    },
+    {
+      "rewardcnt": "100",
+      "rewardid": "1728396",
+      "Branch": 175,
+      "id": 1241,
+      "rewardtype": 1,
+      "Rule": 5
+    },
+    {
+      "rewardcnt": "200",
+      "rewardid": "1728396",
+      "Branch": 175,
+      "id": 1242,
+      "rewardtype": 1,
+      "Rule": 6
+    },
+    {
+      "rewardcnt": "300",
+      "rewardid": "1728396",
+      "Branch": 175,
+      "id": 1243,
+      "rewardtype": 1,
+      "Rule": 7
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1",
+      "Branch": 176,
+      "id": 1244,
+      "rewardtype": 1,
+      "Rule": 12
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "3",
+      "Branch": 176,
+      "id": 1245,
+      "rewardtype": 1,
+      "Rule": 13
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1400352",
+      "Branch": 176,
+      "id": 1246,
+      "rewardtype": 1,
+      "Rule": 14
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1",
+      "Branch": 176,
+      "id": 1247,
+      "rewardtype": 1,
+      "Rule": 15
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "3",
+      "Branch": 161,
+      "id": 1248,
+      "rewardtype": 1,
+      "Rule": 27
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1400352",
+      "Branch": 172,
+      "id": 1249,
+      "rewardtype": 1,
+      "Rule": 19
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1",
+      "Branch": 174,
+      "id": 1250,
+      "rewardtype": 1,
+      "Rule": 13
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "3",
+      "Branch": 174,
+      "id": 1251,
+      "rewardtype": 1,
+      "Rule": 14
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1400352",
+      "Branch": 174,
+      "id": 1252,
+      "rewardtype": 1,
+      "Rule": 15
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1",
+      "Branch": 174,
+      "id": 1253,
+      "rewardtype": 1,
+      "Rule": 16
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "3",
+      "Branch": 176,
+      "id": 1254,
+      "rewardtype": 1,
+      "Rule": 16
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1400352",
+      "Branch": 176,
+      "id": 1255,
+      "rewardtype": 1,
+      "Rule": 17
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1",
+      "Branch": 171,
+      "id": 1256,
+      "rewardtype": 1,
+      "Rule": 17
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "3",
+      "Branch": 161,
+      "id": 1257,
+      "rewardtype": 1,
+      "Rule": 28
+    },
+    {
+      "rewardcnt": "10000",
+      "rewardid": "1400352",
+      "Branch": 58,
+      "id": 1258,
+      "rewardtype": 1,
+      "Rule": 10
+    },
+    {
+      "rewardcnt": "10000",
       "rewardid": "1",
       "Branch": 511,
       "id": 3001,

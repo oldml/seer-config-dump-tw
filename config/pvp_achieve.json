@@ -1,39 +1,39 @@
 {
   "data": [
     {
-      "describe": "玩家在S11賽季競技/狂野模式中首次達到猛將段位",
-      "rewardinfo": "1506_174_9",
-      "title": "S11賽季猛將",
+      "describe": "玩家在S12賽季競技/大師/狂野模式中首次達到猛將段位",
+      "rewardinfo": "1526_174_13",
+      "title": "S12賽季猛將",
       "foreverType": 1,
       "id": 1,
       "value": 1
     },
     {
-      "describe": "玩家在S11賽季競技/狂野模式中首次達到天驕段位",
-      "rewardinfo": "1507_174_10",
-      "title": "S11賽季天驕",
+      "describe": "玩家在S12賽季競技/大師/狂野模式中首次達到天驕段位",
+      "rewardinfo": "1527_174_14",
+      "title": "S12賽季天驕",
       "foreverType": 1,
       "id": 2,
       "value": 2
     },
     {
-      "describe": "玩家在S11賽季競技/狂野模式中首次達到王者段位",
-      "rewardinfo": "1508_174_11",
-      "title": "S11賽季王者",
+      "describe": "玩家在S12賽季競技/大師/狂野模式中首次達到王者段位",
+      "rewardinfo": "1528_174_15",
+      "title": "S12賽季王者",
       "foreverType": 1,
       "id": 3,
       "value": 3
     },
     {
-      "describe": "玩家在S11賽季競技/狂野模式中首次達到聖皇段位",
-      "rewardinfo": "1509_174_12",
-      "title": "S11賽季聖皇",
+      "describe": "玩家在S12賽季競技/大師/狂野模式中首次達到聖皇段位",
+      "rewardinfo": "1529_174_16",
+      "title": "S12賽季聖皇",
       "foreverType": 1,
       "id": 4,
       "value": 4
     },
     {
-      "describe": "玩家在任意賽季競技模式中首次達到猛將段位",
+      "describe": "玩家在任意賽季競技/大師模式中首次達到猛將段位",
       "rewardinfo": "1317_164_1",
       "title": "無敵猛將",
       "foreverType": 1,
@@ -41,7 +41,7 @@
       "value": 1
     },
     {
-      "describe": "玩家在任意賽季競技模式中首次達到天驕段位",
+      "describe": "玩家在任意賽季競技/大師模式中首次達到天驕段位",
       "rewardinfo": "1318_164_2",
       "title": "出世天驕",
       "foreverType": 1,
@@ -49,7 +49,7 @@
       "value": 2
     },
     {
-      "describe": "玩家在任意賽季競技模式中首次達到王者段位",
+      "describe": "玩家在任意賽季競技/大師模式中首次達到王者段位",
       "rewardinfo": "1319_164_3",
       "title": "巔峰王者",
       "foreverType": 1,
@@ -57,7 +57,7 @@
       "value": 3
     },
     {
-      "describe": "玩家在任意賽季競技模式中首次達到聖皇段位",
+      "describe": "玩家在任意賽季競技/大師模式中首次達到聖皇段位",
       "rewardinfo": "1320_164_4",
       "title": "宇宙聖皇",
       "foreverType": 1,
@@ -65,7 +65,7 @@
       "value": 4
     },
     {
-      "describe": "玩家在任意賽季競技/休閒模式中進行1次對戰",
+      "describe": "玩家在任意賽季競技/大師等非自由模式中進行1次對戰",
       "rewardinfo": "1321_163_1",
       "title": "初入巔峰",
       "foreverType": 2,
@@ -73,7 +73,7 @@
       "value": 1
     },
     {
-      "describe": "玩家在任意賽季競技/休閒模式中進行50次對戰",
+      "describe": "玩家在任意賽季競技/大師等非自由模式中進行50次對戰",
       "rewardinfo": "1322_163_2",
       "title": "巔峰對戰（一）",
       "foreverType": 2,
@@ -81,7 +81,7 @@
       "value": 50
     },
     {
-      "describe": "玩家在任意賽季競技/休閒模式中進行500次對戰",
+      "describe": "玩家在任意賽季競技/大師等非自由模式中進行500次對戰",
       "rewardinfo": "1323_163_3",
       "title": "巔峰對戰（二）",
       "foreverType": 2,
@@ -89,7 +89,7 @@
       "value": 500
     },
     {
-      "describe": "玩家在任意賽季競技/休閒模式中進行5000次對戰",
+      "describe": "玩家在任意賽季競技/大師等非自由模式中進行5000次對戰",
       "rewardinfo": "1324_163_4",
       "title": "巔峰對戰（三）",
       "foreverType": 2,
@@ -118,6 +118,30 @@
       "title": "不可能完成的任務",
       "foreverType": 3,
       "id": 15,
+      "value": 30
+    },
+    {
+      "describe": "玩家在任意賽季大師模式中首次達成5連勝",
+      "rewardinfo": "1514_162_4",
+      "title": "戰皇·大師",
+      "foreverType": 3,
+      "id": 16,
+      "value": 5
+    },
+    {
+      "describe": "玩家在任意賽季大師模式中首次達成10連勝",
+      "rewardinfo": "1515_162_5",
+      "title": "戰神·大師",
+      "foreverType": 3,
+      "id": 17,
+      "value": 10
+    },
+    {
+      "describe": "玩家在任意賽季大師模式中首次達成30連勝",
+      "rewardinfo": "1516_162_6",
+      "title": "不可能完成的任務·大師",
+      "foreverType": 3,
+      "id": 18,
       "value": 30
     }
   ]

@@ -1,0 +1,60 @@
+{
+  "data": [
+    {
+      "animate": "2",
+      "text": "在您離開的期間，NoNo幫你找到{0}枚樂享幣，快點收下吧！",
+      "id": 1,
+      "order": 1,
+      "talkType": 1
+    },
+    {
+      "animate": "1",
+      "text": "累計登錄遊戲7天，即可領取2枚樂享幣！",
+      "id": 2,
+      "order": 1,
+      "talkType": 2
+    },
+    {
+      "animate": "5",
+      "text": "每獲得10個VIP積分，就能兌換1枚樂享幣哦。",
+      "id": 3,
+      "order": 1,
+      "talkType": 2
+    },
+    {
+      "animate": "6",
+      "text": "怎麼還沒有樂享幣可以領取。",
+      "id": 4,
+      "order": 1,
+      "talkType": 2
+    },
+    {
+      "animate": "4",
+      "text": "讓我看看今天商店上了什麼新貨！",
+      "id": 5,
+      "order": 1,
+      "talkType": 2
+    },
+    {
+      "animate": "5",
+      "text": "同一商品當年補購次數越多，價格就越貴哦。",
+      "id": 6,
+      "order": 1,
+      "talkType": 2
+    },
+    {
+      "animate": "5",
+      "text": "記得留意樂享幣重置倒計時，及時使用哦！",
+      "id": 7,
+      "order": 1,
+      "talkType": 2
+    },
+    {
+      "animate": "3",
+      "text": "當月沒用完的限購次數，可以順延到下個月使用哦。",
+      "id": 8,
+      "order": 1,
+      "talkType": 2
+    }
+  ]
+}

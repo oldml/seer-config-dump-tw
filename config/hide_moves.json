@@ -13292,6 +13292,312 @@
         "petId": 4928
       },
       {
+        "moveName1": "狂沙",
+        "moveName2": "行者破",
+        "moveId": 38482,
+        "petId": 4929
+      },
+      {
+        "moveName1": "帝皇降魔",
+        "moveName2": "殲滅斬",
+        "moveId": 38485,
+        "petId": 4930
+      },
+      {
+        "moveName1": "封魔",
+        "moveName2": "斬",
+        "moveId": 38488,
+        "petId": 4931
+      },
+      {
+        "moveName1": "TH",
+        "moveName2": "地基搖撼",
+        "moveId": 38491,
+        "petId": 4932
+      },
+      {
+        "moveName1": "神魔",
+        "moveName2": "滅絕劈",
+        "moveId": 38494,
+        "petId": 4933
+      },
+      {
+        "moveName1": "刑天",
+        "moveName2": "必殺術",
+        "moveId": 38497,
+        "petId": 4934
+      },
+      {
+        "moveName1": "沙海",
+        "moveName2": "芒芒",
+        "moveId": 38500,
+        "petId": 4935
+      },
+      {
+        "moveName1": "焰炬",
+        "moveName2": "熔麟煞",
+        "moveId": 38503,
+        "petId": 4936
+      },
+      {
+        "moveName1": "星光",
+        "moveName2": "魔動能量",
+        "moveId": 38506,
+        "petId": 4937
+      },
+      {
+        "moveName1": "強植",
+        "moveName2": "自髓",
+        "moveId": 38509,
+        "petId": 4938
+      },
+      {
+        "moveName1": "幽骸",
+        "moveName2": "鎖魂陣",
+        "moveId": 38514,
+        "petId": 4939
+      },
+      {
+        "moveName1": "源",
+        "moveName2": "神庭轟墜",
+        "moveId": 38515,
+        "petId": 4258
+      },
+      {
+        "moveName1": "奔雷",
+        "moveName2": "極光斬",
+        "moveId": 38518,
+        "petId": 4940
+      },
+      {
+        "moveName1": "知識",
+        "moveName2": "滲透壓",
+        "moveId": 38521,
+        "petId": 4941
+      },
+      {
+        "moveName1": "極度",
+        "moveName2": "忘川",
+        "moveId": 38524,
+        "petId": 4942
+      },
+      {
+        "moveName1": "混沌",
+        "moveName2": "君臨詔",
+        "moveId": 38526,
+        "petId": 3683
+      },
+      {
+        "moveName1": "亂石",
+        "moveName2": "落土擊",
+        "moveId": 38529,
+        "petId": 4943
+      },
+      {
+        "moveName1": "萬雷",
+        "moveName2": "俯首令",
+        "moveId": 38532,
+        "petId": 4944
+      },
+      {
+        "moveName1": "地巖",
+        "moveName2": "暗能擊",
+        "moveId": 38535,
+        "petId": 4945
+      },
+      {
+        "moveName1": "雷",
+        "moveName2": "神天明閃",
+        "moveId": 38538,
+        "petId": 4946
+      },
+      {
+        "moveName1": "戰",
+        "moveName2": "神破天閃",
+        "moveId": 38541,
+        "petId": 4947
+      },
+      {
+        "moveName1": "靈火",
+        "moveName2": "焚訣",
+        "moveId": 38544,
+        "petId": 4948
+      },
+      {
+        "moveName1": "至高",
+        "moveName2": "的喝彩",
+        "moveId": 38547,
+        "petId": 4949
+      },
+      {
+        "moveName1": "帕諾",
+        "moveName2": "七星陣列",
+        "moveId": 38550,
+        "petId": 4995
+      },
+      {
+        "moveName1": "王",
+        "moveName2": "冥津啞噤",
+        "moveId": 38553,
+        "petId": 3432
+      },
+      {
+        "moveName1": "群辰",
+        "moveName2": "萬煌戎行",
+        "moveId": 38568,
+        "petId": 4950
+      },
+      {
+        "moveName1": "秘術",
+        "moveName2": "疾風擊",
+        "moveId": 38572,
+        "petId": 4951
+      },
+      {
+        "moveName1": "神代",
+        "moveName2": "靈絕擊",
+        "moveId": 38575,
+        "petId": 4952
+      },
+      {
+        "moveName1": "神代",
+        "moveName2": "巨龍之擊",
+        "moveId": 38578,
+        "petId": 4953
+      },
+      {
+        "moveName1": "神代",
+        "moveName2": "捨身撞擊",
+        "moveId": 38581,
+        "petId": 4954
+      },
+      {
+        "moveName1": "碧水",
+        "moveName2": "映星天",
+        "moveId": 38587,
+        "petId": 4955
+      },
+      {
+        "moveName1": "紙帷幕",
+        "moveName2": "詭敘使",
+        "moveId": 29485,
+        "petId": 4956
+      },
+      {
+        "moveName1": "拉卡伊",
+        "moveName2": "呼喚",
+        "moveId": 38602,
+        "petId": 4957
+      },
+      {
+        "moveName1": "瓶中海",
+        "moveName2": "",
+        "moveId": 38605,
+        "petId": 4958
+      },
+      {
+        "moveName1": "銘千古",
+        "moveName2": "",
+        "moveId": 38608,
+        "petId": 4959
+      },
+      {
+        "moveName1": "戰翼",
+        "moveName2": "天鱗裂",
+        "moveId": 38611,
+        "petId": 4960
+      },
+      {
+        "moveName1": "踏焰來",
+        "moveName2": "",
+        "moveId": 38614,
+        "petId": 4961
+      },
+      {
+        "moveName1": "中原",
+        "moveName2": "斬魔劍",
+        "moveId": 38617,
+        "petId": 4962
+      },
+      {
+        "moveName1": "天門躍",
+        "moveName2": "",
+        "moveId": 38620,
+        "petId": 4963
+      },
+      {
+        "moveName1": "觸手",
+        "moveName2": "可及",
+        "moveId": 38623,
+        "petId": 4924
+      },
+      {
+        "moveName1": "神念",
+        "moveName2": "淨世斬",
+        "moveId": 38626,
+        "petId": 13311
+      },
+      {
+        "moveName1": "阿卡伊",
+        "moveName2": "守候",
+        "moveId": 38629,
+        "petId": 4964
+      },
+      {
+        "moveName1": "神詔",
+        "moveName2": "之訣別",
+        "moveId": 38635,
+        "petId": 3311
+      },
+      {
+        "moveName1": "翻騰",
+        "moveName2": "之震怒",
+        "moveId": 38640,
+        "petId": 4965
+      },
+      {
+        "moveName1": "空盈",
+        "moveName2": "幻光",
+        "moveId": 38643,
+        "petId": 4966
+      },
+      {
+        "moveName1": "時間",
+        "moveName2": "漫旅",
+        "moveId": 38646,
+        "petId": 4967
+      },
+      {
+        "moveName1": "阿卡",
+        "moveName2": "伊狂歡",
+        "moveId": 38655,
+        "petId": 4968
+      },
+      {
+        "moveName1": "步延",
+        "moveName2": "星空",
+        "moveId": 38658,
+        "petId": 4969
+      },
+      {
+        "moveName1": "廣域",
+        "moveName2": "風壓",
+        "moveId": 38661,
+        "petId": 4970
+      },
+      {
+        "moveName1": "洞觀",
+        "moveName2": "玄機變",
+        "moveId": 38664,
+        "petId": 4971
+      },
+      {
+        "moveName1": "遊影",
+        "moveName2": "摹心",
+        "moveId": 38667,
+        "petId": 4972
+      },
+      {
         "moveName1": "神靈",
         "moveName2": "救世光",
         "moveId": 31143,
@@ -13301,79 +13607,79 @@
         "moveName1": "雷神",
         "moveName2": "天明閃",
         "moveId": 37946,
-        "petId": 5818
+        "petId": 15818
       },
       {
         "moveName1": "戰神",
         "moveName2": "破天閃",
         "moveId": 37951,
-        "petId": 5819
+        "petId": 15819
       },
       {
         "moveName1": "雷神",
         "moveName2": "萬霆閃",
         "moveId": 37954,
-        "petId": 5795
+        "petId": 15795
       },
       {
         "moveName1": "天崩",
         "moveName2": "萬界破",
         "moveId": 37957,
-        "petId": 5796
+        "petId": 15796
       },
       {
         "moveName1": "",
         "moveName2": "",
         "moveId": 19783,
-        "petId": 5440
+        "petId": 15440
       },
       {
         "moveName1": "",
         "moveName2": "",
         "moveId": 35620,
-        "petId": 5605
+        "petId": 15605
       },
       {
         "moveName1": "",
         "moveName2": "",
         "moveId": 37283,
-        "petId": 5786
+        "petId": 15786
       },
       {
         "moveName1": "",
         "moveName2": "",
         "moveId": 37286,
-        "petId": 5787
+        "petId": 15787
       },
       {
         "moveName1": "",
         "moveName2": "",
         "moveId": 37289,
-        "petId": 5788
+        "petId": 15788
       },
       {
         "moveName1": "",
         "moveName2": "",
         "moveId": 33404,
-        "petId": 5823
+        "petId": 15823
       },
       {
         "moveName1": "",
         "moveName2": "",
         "moveId": 40013,
-        "petId": 5800
+        "petId": 15800
       },
       {
         "moveName1": "雷神",
         "moveName2": "天明閃",
         "moveId": 37908,
-        "petId": 5830
+        "petId": 15830
       },
       {
         "moveName1": "戰神",
         "moveName2": "破天閃",
         "moveId": 37911,
-        "petId": 5831
+        "petId": 15831
       }
     ]
   }

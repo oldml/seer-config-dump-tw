@@ -1,0 +1,179 @@
+{
+  "data": [
+    {
+      "character": "????",
+      "image": "act1",
+      "name": "賽爾",
+      "changey": -80,
+      "id": 1
+    },
+    {
+      "character": "沉穩威嚴",
+      "image": "act2",
+      "name": "帝皇鎧甲",
+      "changey": 20,
+      "id": 2
+    },
+    {
+      "character": "均衡穩重",
+      "image": "act3",
+      "name": "炎龍鎧甲",
+      "changey": 20,
+      "id": 3
+    },
+    {
+      "character": "剛毅執著",
+      "image": "act4",
+      "name": "刑天鎧甲",
+      "changey": 20,
+      "id": 4
+    },
+    {
+      "character": "陽光熱忱",
+      "image": "act5",
+      "name": "拿瓦鎧甲",
+      "changey": 20,
+      "id": 5
+    },
+    {
+      "character": "兇煞孤傲",
+      "image": "act6",
+      "name": "修羅鎧甲",
+      "changey": 20,
+      "id": 6
+    },
+    {
+      "character": "無私",
+      "image": "act7",
+      "name": "羅傑船長",
+      "changey": -80,
+      "id": 7
+    },
+    {
+      "character": "英勇",
+      "image": "act8",
+      "name": "賈斯汀",
+      "changey": -80,
+      "id": 8
+    },
+    {
+      "character": "莽撞",
+      "image": "act9",
+      "name": "鋼傀",
+      "changey": 20,
+      "id": 9
+    },
+    {
+      "character": "儒雅隨和？",
+      "image": "act10",
+      "name": "格勞瑞",
+      "changey": 30,
+      "id": 10
+    },
+    {
+      "character": "囂張",
+      "image": "act11",
+      "name": "爆破先鋒",
+      "changey": -60,
+      "id": 11
+    },
+    {
+      "character": "存在感低",
+      "image": "act12",
+      "name": "列奧尼達",
+      "changey": 20,
+      "id": 12
+    },
+    {
+      "character": "帥氣",
+      "image": "act13",
+      "name": "歐德奈瑞",
+      "changey": 30,
+      "id": 13
+    },
+    {
+      "character": "惡劣",
+      "image": "act14",
+      "name": "斯摩亞蒂",
+      "changey": -50,
+      "id": 14
+    },
+    {
+      "character": "正直",
+      "image": "act15",
+      "name": "萊因哈特",
+      "changey": 20,
+      "id": 15
+    },
+    {
+      "character": "成熟",
+      "image": "act16",
+      "name": "海瑟薇",
+      "changey": 20,
+      "id": 16
+    },
+    {
+      "character": "機敏",
+      "image": "act17",
+      "name": "繆斯",
+      "changey": -60,
+      "id": 17
+    },
+    {
+      "character": "勇敢",
+      "image": "act18",
+      "name": "雷伊",
+      "changey": -50,
+      "id": 18
+    },
+    {
+      "character": "神秘",
+      "image": "act19",
+      "name": "布萊克",
+      "changey": -50,
+      "id": 19
+    },
+    {
+      "character": "理智",
+      "image": "act20",
+      "name": "卡修斯",
+      "changey": -60,
+      "id": 20
+    },
+    {
+      "character": "機械熱血",
+      "image": "act21",
+      "name": "機械蓋亞",
+      "changey": -50,
+      "id": 21
+    },
+    {
+      "character": "快樂",
+      "image": "act22",
+      "name": "西塔倫",
+      "changey": 20,
+      "id": 22
+    },
+    {
+      "character": "寡言",
+      "image": "act23",
+      "name": "逐界蒼星",
+      "changey": 20,
+      "id": 23
+    },
+    {
+      "character": "智慧",
+      "image": "act24",
+      "name": "奧菲利婭",
+      "changey": 20,
+      "id": 24
+    },
+    {
+      "character": "單純",
+      "image": "act25",
+      "name": "梅赫維特",
+      "changey": 20,
+      "id": 25
+    }
+  ]
+}

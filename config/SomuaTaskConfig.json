@@ -1,0 +1,494 @@
+{
+  "data": [
+    {
+      "describe": "累計培養3隻成年蘇摩",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 1,
+      "period": 0,
+      "season": 0,
+      "tasktype": 1,
+      "value": 3
+    },
+    {
+      "describe": "《每日祈願》中累計祈願1次",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 2,
+      "period": 0,
+      "season": 0,
+      "tasktype": 8,
+      "value": 1
+    },
+    {
+      "describe": "累計餵食蘇摩10次",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 3,
+      "period": 0,
+      "season": 0,
+      "tasktype": 3,
+      "value": 10
+    },
+    {
+      "describe": "累計累計培養5隻成年蘇摩",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 4,
+      "period": 0,
+      "season": 0,
+      "tasktype": 1,
+      "value": 5
+    },
+    {
+      "describe": "參加3次《亂鬥競技場》",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 5,
+      "period": 0,
+      "season": 0,
+      "tasktype": 9,
+      "value": 3
+    },
+    {
+      "describe": "解鎖3個基地",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 6,
+      "period": 0,
+      "season": 0,
+      "tasktype": 7,
+      "value": 3
+    },
+    {
+      "describe": "累計培養10隻成年蘇摩",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 7,
+      "period": 0,
+      "season": 0,
+      "tasktype": 1,
+      "value": 10
+    },
+    {
+      "describe": "《每日祈願》中累計祈願2次",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 8,
+      "period": 0,
+      "season": 0,
+      "tasktype": 8,
+      "value": 2
+    },
+    {
+      "describe": "累計參加10次《亂鬥競技場》",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 9,
+      "period": 0,
+      "season": 0,
+      "tasktype": 9,
+      "value": 10
+    },
+    {
+      "describe": "累計培養20隻成年蘇摩",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 10,
+      "period": 0,
+      "season": 0,
+      "tasktype": 1,
+      "value": 20
+    },
+    {
+      "describe": "《每日祈願》中累計祈願3次",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 11,
+      "period": 0,
+      "season": 0,
+      "tasktype": 8,
+      "value": 3
+    },
+    {
+      "describe": "累計進行3次蘇摩貼貼",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 12,
+      "period": 0,
+      "season": 0,
+      "tasktype": 10,
+      "value": 3
+    },
+    {
+      "describe": "累計培養30隻成年蘇摩",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 13,
+      "period": 0,
+      "season": 0,
+      "tasktype": 1,
+      "value": 30
+    },
+    {
+      "describe": "累計派遣3次《模擬宇宙》",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 14,
+      "period": 0,
+      "season": 0,
+      "tasktype": 4,
+      "value": 3
+    },
+    {
+      "describe": "累計進行10次蘇摩貼貼",
+      "rewardinfo": "",
+      "group": 1,
+      "id": 15,
+      "period": 0,
+      "season": 0,
+      "tasktype": 10,
+      "value": 10
+    },
+    {
+      "describe": "圖鑑解鎖10種蘇摩",
+      "rewardinfo": "",
+      "group": 2,
+      "id": 16,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 10
+    },
+    {
+      "describe": "圖鑑解鎖20種蘇摩",
+      "rewardinfo": "",
+      "group": 2,
+      "id": 17,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 20
+    },
+    {
+      "describe": "圖鑑解鎖30種蘇摩",
+      "rewardinfo": "",
+      "group": 2,
+      "id": 18,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 30
+    },
+    {
+      "describe": "圖鑑解鎖40種蘇摩",
+      "rewardinfo": "",
+      "group": 2,
+      "id": 19,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 40
+    },
+    {
+      "describe": "圖鑑解鎖50種蘇摩",
+      "rewardinfo": "",
+      "group": 2,
+      "id": 20,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 50
+    },
+    {
+      "describe": "《每日祈願》中祈願1次",
+      "rewardinfo": "1_1400162_3600",
+      "group": 3,
+      "id": 21,
+      "period": 1,
+      "season": 0,
+      "tasktype": 8,
+      "value": 1
+    },
+    {
+      "describe": "培養3隻成年蘇摩",
+      "rewardinfo": "1_1400162_7200",
+      "group": 3,
+      "id": 22,
+      "period": 1,
+      "season": 0,
+      "tasktype": 1,
+      "value": 3
+    },
+    {
+      "describe": "參加3次《亂鬥競技場》",
+      "rewardinfo": "1_1728448_3",
+      "group": 3,
+      "id": 23,
+      "period": 1,
+      "season": 0,
+      "tasktype": 9,
+      "value": 3
+    },
+    {
+      "describe": "培養20隻成年蘇摩",
+      "rewardinfo": "1_1728448_5",
+      "group": 3,
+      "id": 24,
+      "period": 2,
+      "season": 0,
+      "tasktype": 1,
+      "value": 20
+    },
+    {
+      "describe": "參加20次《亂鬥競技場》",
+      "rewardinfo": "1_1400162_24000",
+      "group": 3,
+      "id": 25,
+      "period": 2,
+      "season": 0,
+      "tasktype": 9,
+      "value": 20
+    },
+    {
+      "describe": "派遣10次《模擬宇宙》",
+      "rewardinfo": "1_1400162_24000",
+      "group": 3,
+      "id": 26,
+      "period": 2,
+      "season": 0,
+      "tasktype": 4,
+      "value": 10
+    },
+    {
+      "describe": "《每日祈願》中祈願5次",
+      "rewardinfo": "1_1728448_10",
+      "group": 3,
+      "id": 27,
+      "period": 2,
+      "season": 0,
+      "tasktype": 8,
+      "value": 5
+    },
+    {
+      "describe": "圖鑑解鎖6種蘇摩",
+      "rewardinfo": "1_1728448_1",
+      "group": 3,
+      "id": 28,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 6
+    },
+    {
+      "describe": "圖鑑解鎖12種蘇摩",
+      "rewardinfo": "1_1728448_2",
+      "group": 3,
+      "id": 29,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 12
+    },
+    {
+      "describe": "圖鑑解鎖18種蘇摩",
+      "rewardinfo": "1_1728448_3",
+      "group": 3,
+      "id": 30,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 18
+    },
+    {
+      "describe": "圖鑑解鎖24種蘇摩",
+      "rewardinfo": "1_1728448_4",
+      "group": 3,
+      "id": 31,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 24
+    },
+    {
+      "describe": "圖鑑解鎖32種蘇摩",
+      "rewardinfo": "1_1728448_5",
+      "group": 3,
+      "id": 32,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 32
+    },
+    {
+      "describe": "圖鑑解鎖46種蘇摩",
+      "rewardinfo": "1_1728448_6",
+      "group": 3,
+      "id": 33,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 46
+    },
+    {
+      "describe": "圖鑑解鎖52種蘇摩",
+      "rewardinfo": "1_1728448_7",
+      "group": 3,
+      "id": 34,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 52
+    },
+    {
+      "describe": "圖鑑解鎖56種蘇摩",
+      "rewardinfo": "1_1728448_8",
+      "group": 3,
+      "id": 35,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 56
+    },
+    {
+      "describe": "圖鑑解鎖60種蘇摩",
+      "rewardinfo": "1_1728448_9",
+      "group": 3,
+      "id": 36,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 60
+    },
+    {
+      "describe": "圖鑑解鎖65種蘇摩",
+      "rewardinfo": "1_1728448_10",
+      "group": 3,
+      "id": 37,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 65
+    },
+    {
+      "describe": "圖鑑解鎖68種蘇摩",
+      "rewardinfo": "1_1728448_10",
+      "group": 3,
+      "id": 38,
+      "period": 0,
+      "season": 0,
+      "tasktype": 6,
+      "value": 68
+    },
+    {
+      "describe": "生涯最高段位到達-青銅I",
+      "rewardinfo": "1_1400162_10000",
+      "group": 3,
+      "id": 39,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 1
+    },
+    {
+      "describe": "生涯最高段位到達-青銅III",
+      "rewardinfo": "1_1728448_3",
+      "group": 3,
+      "id": 40,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 3
+    },
+    {
+      "describe": "生涯最高段位到達-白銀I",
+      "rewardinfo": "1_1400162_12000",
+      "group": 3,
+      "id": 41,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 4
+    },
+    {
+      "describe": "生涯最高段位到達-白銀III",
+      "rewardinfo": "1_1728448_4",
+      "group": 3,
+      "id": 42,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 6
+    },
+    {
+      "describe": "生涯最高段位到達-黃金I",
+      "rewardinfo": "1_1400162_14000",
+      "group": 3,
+      "id": 43,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 7
+    },
+    {
+      "describe": "生涯最高段位到達-黃金III",
+      "rewardinfo": "1_1728448_5",
+      "group": 3,
+      "id": 44,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 9
+    },
+    {
+      "describe": "生涯最高段位到達-鉑金I",
+      "rewardinfo": "1_1400162_17000",
+      "group": 3,
+      "id": 45,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 10
+    },
+    {
+      "describe": "生涯最高段位到達-鉑金III",
+      "rewardinfo": "1_1728448_6",
+      "group": 3,
+      "id": 46,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 12
+    },
+    {
+      "describe": "生涯最高段位到達-鑽石I",
+      "rewardinfo": "1_1400162_20000",
+      "group": 3,
+      "id": 47,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 13
+    },
+    {
+      "describe": "生涯最高段位到達-鑽石III",
+      "rewardinfo": "1_1728448_7",
+      "group": 3,
+      "id": 48,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 15
+    },
+    {
+      "describe": "生涯最高段位到達-蘇摩大師",
+      "rewardinfo": "1_1728448_10",
+      "group": 3,
+      "id": 49,
+      "period": 0,
+      "season": 0,
+      "tasktype": 5,
+      "value": 16
+    }
+  ]
+}

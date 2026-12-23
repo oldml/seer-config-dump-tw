@@ -4010,7 +4010,7 @@
       "resConfig": null,
       "currAppDo": 1,
       "id": 702,
-      "isFullScreen": 1
+      "isFullScreen": 0
     },
     {
       "moduleName": "dangoActivity",
@@ -5448,6 +5448,188 @@
       "isFullScreen": 1
     },
     {
+      "moduleName": "getDhkj",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 899,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "getDhkjSkin",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 900,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "getXlkj",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 901,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "SuolunsenVoteSkin",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 902,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "DeathAngelMorty",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 903,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "getWtslRay",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 904,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getBmzhGaia",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 905,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getRayGaiaChoose",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 906,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "GetHdmz",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 907,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "extremeIceAksia",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 908,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "huanBack",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 909,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "autoCardDialogS2",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 910,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "zhenshixuanwu",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 911,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "liumengSkin",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 912,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "sign260924",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 913,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "getLySkin",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 914,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "hundiTianxundao",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 915,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "aolan",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 916,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getHySkin",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 917,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "aosilan",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 918,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "xuanminghunzhe",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 919,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "findDifferentGameEntry",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 920,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "findDifferentGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 921,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "templeHeroesNew",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 922,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getPdlSkin",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 923,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "vip17Mint",
+      "resConfig": null,
+      "currAppDo": 0,
+      "id": 924,
+      "isFullScreen": 0
+    },
+    {
       "moduleName": "zuma",
       "resConfig": null,
       "currAppDo": 1,
@@ -5949,7 +6131,7 @@
       "resConfig": null,
       "currAppDo": 1,
       "id": 1124,
-      "isFullScreen": 0
+      "isFullScreen": 1
     },
     {
       "moduleName": "gettxjsmain",
@@ -6159,6 +6341,762 @@
       "resConfig": null,
       "currAppDo": 1,
       "id": 1187,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "activityDuel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1188,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getDragonManPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1189,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "armorHeroBattlePassMainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1190,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "kaijiayongshiEmoji",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1191,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "kjysyypanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1192,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "kaijiayongshiFramePanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1193,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "armorHeroXTGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1194,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "kaijiayongshiMintmarkPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1195,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "asuraArmorShow",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1196,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "armorHeroNWGameEntry",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1197,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "armorHeroNWGameEntry",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1198,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "niedaluoActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1199,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "getalktmain",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1200,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "niedaluozhilianSkinSell",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1201,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "rayGaiaAssembleMainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1202,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "dangoFood",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1203,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "countgameActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1204,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "CyrenaicaMainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1205,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "assiyaHeroActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1206,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "turnofLuckSkinActivityPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1207,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "LevantMainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1208,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "CatRun",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1209,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "brickBreakerGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1210,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "brickBreakerGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1211,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "signBackSchool",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1212,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "autocardSessionStore",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1213,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "roundgame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1214,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "hundunmoshiMainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1215,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "akxySummerSkin",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1216,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "hollyWillingShow",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1217,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "bubbleActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1218,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "akexiyaGoods",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1219,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "2026NationalDayPerksPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1220,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getkehd",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1221,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getkehd",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1222,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "ShenglingshouhuaosikaMegaPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1223,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getzksnewskinpanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1224,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "rayGaiaUniversalWelfareMainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1225,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "activityMineralSorter",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1226,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "midAutumnSkinReturnSell",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1227,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "wargame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1228,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "yanmiezhizhuzhakesiSkinActivityPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1229,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "xingyuankafeitingSkinActivityPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1230,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "dihuangzhirongPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1231,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "organizeFireworkGamePanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1232,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "ShenglingzhihunmaiersiMainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1233,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "stonebattleActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1234,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "ancientThreeMainPets",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1235,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "story2027yearsummon",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1236,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "formaSwtichPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1237,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "farSkyFallingStageMain",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1238,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "SignInRewardStarBeanPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1239,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "trainGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1240,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "bargainKingMainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1241,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "treasureOfKukuSharkPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1242,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "henanTravelSubsidy",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1243,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "xfhty",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1244,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "lingyaoqianyouSkinSell1st",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1245,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "jiaguwenGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1246,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "centralPlains",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1247,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "hnldjumppanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1248,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "starBeanShopEnterPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1249,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "csdwmainpanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1250,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "hnldmainpanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1251,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "starbeanPraemium",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1252,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "SpaceShipPilotLicense",
+      "resConfig": null,
+      "currAppDo": 2,
+      "id": 1253,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "exploreZhongyuanCursus",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1254,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "ShengguanglinghuangFreeGift",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1255,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "autocardfun",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1256,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "xiaochuGame",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1257,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "lubbockActivityMainPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1258,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "lingyaoqianyouSkinSell2nd",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1259,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "fourSpiritsActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1260,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "dangoActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1300,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "dangoActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1301,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "dangoActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1302,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "mingwangGet",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1303,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "minghuangxiuluo",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1304,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "minghuangxiuluo",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1305,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "ringgameActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1306,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "lingshenSkinRoll",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1307,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "somuaNewActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1308,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "montaArtwork",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1309,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "sglsuppanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1310,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "lingShenSp",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1311,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "shengguanglingshengjump",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1312,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "transTycoonCover",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1320,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getxlwqt",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1321,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "getxlwqt",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1322,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "2026YearEndLiveReservation",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1323,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "travelGameEntry",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1324,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "year2027heiva",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1325,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "rubberHoseGameEntry",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1326,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "MilingnaSkinCover",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1327,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "AnniversaryGift",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1328,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "vipFreeTryCover",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1329,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "luckystarRota",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1330,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "annualSkinPresale2026",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1331,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "lingShenNewMarkAndNono",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1332,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "limitedSkinReturnPanel",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1333,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "VIPHappyStoreActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1334,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "seerStealth",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1335,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "sendmailActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1336,
+      "isFullScreen": 0
+    },
+    {
+      "moduleName": "getblglrmain",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1337,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "petSaleHyy",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1338,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "memoryHit",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1339,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "gethjjsmain",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1340,
+      "isFullScreen": 1
+    },
+    {
+      "moduleName": "swordcoralActivity",
+      "resConfig": null,
+      "currAppDo": 1,
+      "id": 1341,
       "isFullScreen": 1
     }
   ]

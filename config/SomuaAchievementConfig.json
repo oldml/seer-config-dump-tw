@@ -1,0 +1,324 @@
+{
+  "data": [
+    {
+      "desc": "6種基因完全匹配",
+      "name": "完美基因",
+      "condition": 6,
+      "icon": 1,
+      "id": 1,
+      "type": 1
+    },
+    {
+      "desc": "父母均擁有完美基因/完美父母",
+      "name": "完美父母",
+      "condition": 66,
+      "icon": 2,
+      "id": 2,
+      "type": 1
+    },
+    {
+      "desc": "第1~99世代",
+      "name": "0世代",
+      "condition": 0,
+      "icon": 3,
+      "id": 3,
+      "type": 2
+    },
+    {
+      "desc": "第100~199世代",
+      "name": "1世代",
+      "condition": 99,
+      "icon": 4,
+      "id": 4,
+      "type": 2
+    },
+    {
+      "desc": "第200~299世代",
+      "name": "2世代",
+      "condition": 199,
+      "icon": 5,
+      "id": 5,
+      "type": 2
+    },
+    {
+      "desc": "第300~399世代",
+      "name": "3世代",
+      "condition": 299,
+      "icon": 6,
+      "id": 6,
+      "type": 2
+    },
+    {
+      "desc": "第400~499世代",
+      "name": "4世代",
+      "condition": 399,
+      "icon": 7,
+      "id": 7,
+      "type": 2
+    },
+    {
+      "desc": "第500~599世代",
+      "name": "5世代",
+      "condition": 499,
+      "icon": 8,
+      "id": 8,
+      "type": 2
+    },
+    {
+      "desc": "第600~699世代",
+      "name": "6世代",
+      "condition": 599,
+      "icon": 9,
+      "id": 9,
+      "type": 2
+    },
+    {
+      "desc": "第700~799世代",
+      "name": "7世代",
+      "condition": 699,
+      "icon": 10,
+      "id": 10,
+      "type": 2
+    },
+    {
+      "desc": "第800~899世代",
+      "name": "8世代",
+      "condition": 799,
+      "icon": 11,
+      "id": 11,
+      "type": 2
+    },
+    {
+      "desc": "第900~999世代",
+      "name": "9世代",
+      "condition": 899,
+      "icon": 12,
+      "id": 12,
+      "type": 2
+    },
+    {
+      "desc": "第1000+世代",
+      "name": "n世代",
+      "condition": 999,
+      "icon": 13,
+      "id": 13,
+      "type": 2
+    },
+    {
+      "desc": "累計贏得3場戰鬥",
+      "name": "初嘗勝果",
+      "condition": 3,
+      "icon": 14,
+      "id": 14,
+      "type": 3
+    },
+    {
+      "desc": "累計贏得10場戰鬥",
+      "name": "漸入佳境",
+      "condition": 10,
+      "icon": 15,
+      "id": 15,
+      "type": 3
+    },
+    {
+      "desc": "累計贏得30場戰鬥",
+      "name": "鬥技新星",
+      "condition": 30,
+      "icon": 16,
+      "id": 16,
+      "type": 3
+    },
+    {
+      "desc": "累計贏得50場戰鬥",
+      "name": "百戰先鋒",
+      "condition": 50,
+      "icon": 17,
+      "id": 17,
+      "type": 3
+    },
+    {
+      "desc": "累計贏得75場戰鬥",
+      "name": "常勝搭檔",
+      "condition": 75,
+      "icon": 18,
+      "id": 18,
+      "type": 3
+    },
+    {
+      "desc": "累計贏得100場戰鬥",
+      "name": "鬥技達人",
+      "condition": 100,
+      "icon": 19,
+      "id": 19,
+      "type": 3
+    },
+    {
+      "desc": "累計贏得200場戰鬥",
+      "name": "身經百戰",
+      "condition": 200,
+      "icon": 20,
+      "id": 20,
+      "type": 3
+    },
+    {
+      "desc": "累計贏得300場戰鬥",
+      "name": "榮耀名將",
+      "condition": 300,
+      "icon": 21,
+      "id": 21,
+      "type": 3
+    },
+    {
+      "desc": "累計贏得500場戰鬥",
+      "name": "制勝傳奇",
+      "condition": 500,
+      "icon": 22,
+      "id": 22,
+      "type": 3
+    },
+    {
+      "desc": "累計贏得1000場戰鬥",
+      "name": "千勝之星",
+      "condition": 1000,
+      "icon": 23,
+      "id": 23,
+      "type": 3
+    },
+    {
+      "desc": "累計經歷10場戰鬥失敗",
+      "name": "初識挫折",
+      "condition": 10,
+      "icon": 24,
+      "id": 24,
+      "type": 4
+    },
+    {
+      "desc": "累計經歷30場戰鬥失敗",
+      "name": "再接再厲",
+      "condition": 30,
+      "icon": 25,
+      "id": 25,
+      "type": 4
+    },
+    {
+      "desc": "累計經歷50場戰鬥失敗",
+      "name": "越挫越勇",
+      "condition": 50,
+      "icon": 26,
+      "id": 26,
+      "type": 4
+    },
+    {
+      "desc": "累計經歷100場戰鬥失敗",
+      "name": "百折不撓",
+      "condition": 100,
+      "icon": 27,
+      "id": 27,
+      "type": 4
+    },
+    {
+      "desc": "累計經歷150場戰鬥失敗",
+      "name": "韌性初成",
+      "condition": 150,
+      "icon": 28,
+      "id": 28,
+      "type": 4
+    },
+    {
+      "desc": "累計經歷200場戰鬥失敗",
+      "name": "久經沙場",
+      "condition": 200,
+      "icon": 29,
+      "id": 29,
+      "type": 4
+    },
+    {
+      "desc": "累計經歷250場戰鬥失敗",
+      "name": "磨礪之路",
+      "condition": 250,
+      "icon": 30,
+      "id": 30,
+      "type": 4
+    },
+    {
+      "desc": "累計經歷300場戰鬥失敗",
+      "name": "千錘百鍊",
+      "condition": 300,
+      "icon": 31,
+      "id": 31,
+      "type": 4
+    },
+    {
+      "desc": "累計經歷400場戰鬥失敗",
+      "name": "百鍊成鋼",
+      "condition": 400,
+      "icon": 32,
+      "id": 32,
+      "type": 4
+    },
+    {
+      "desc": "累計經歷500場戰鬥失敗",
+      "name": "不屈之心",
+      "condition": 500,
+      "icon": 33,
+      "id": 33,
+      "type": 4
+    },
+    {
+      "desc": "累計無傷贏得10場戰鬥",
+      "name": "乾淨利落",
+      "condition": 10,
+      "icon": 34,
+      "id": 34,
+      "type": 5
+    },
+    {
+      "desc": "累計無傷贏得30場戰鬥",
+      "name": "片塵不染",
+      "condition": 30,
+      "icon": 35,
+      "id": 35,
+      "type": 5
+    },
+    {
+      "desc": "累計無傷贏得50場戰鬥",
+      "name": "無瑕傳奇",
+      "condition": 50,
+      "icon": 36,
+      "id": 36,
+      "type": 5
+    },
+    {
+      "desc": "好感度達到100",
+      "name": "心心相印",
+      "condition": 100,
+      "icon": 37,
+      "id": 37,
+      "type": 6
+    },
+    {
+      "desc": "累計結合50次",
+      "name": "開枝散葉",
+      "condition": 50,
+      "icon": 38,
+      "id": 38,
+      "type": 7
+    },
+    {
+      "desc": "累計結合150次",
+      "name": "家族興旺",
+      "condition": 150,
+      "icon": 39,
+      "id": 39,
+      "type": 7
+    },
+    {
+      "desc": "累計結合300次",
+      "name": "子孫滿堂",
+      "condition": 300,
+      "icon": 40,
+      "id": 40,
+      "type": 7
+    }
+  ]
+}

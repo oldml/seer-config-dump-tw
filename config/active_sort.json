@@ -257,7 +257,7 @@
     {
       "controller": "",
       "dest": "508",
-      "finishtime": "2026/12/6 00:00:00",
+      "finishtime": "2026/9/5 00:00:00",
       "image": "diamondCard",
       "name": "鑽石月卡",
       "statlog": "",
@@ -297,21 +297,21 @@
     {
       "controller": "",
       "dest": "",
-      "finishtime": "2025/10/10 10:00:00",
+      "finishtime": "2026/10/9 10:00:00",
       "image": "nationalDayCard",
       "name": "鑽石金卡",
       "statlog": "",
       "reddotid": [
-        111
+        411
       ],
       "dailyRed": 0,
       "id": 19,
       "iOSreviewshow": 0,
       "isdeadline": 1,
-      "isshow": 0,
+      "isshow": 1,
       "jumptarget": 113044,
       "priority": 14,
-      "truepos": 0,
+      "truepos": 1,
       "type": 2
     },
     {
@@ -337,7 +337,7 @@
     {
       "controller": "",
       "dest": "664",
-      "finishtime": "2026/12/23 14:00:00",
+      "finishtime": "2025/12/12 10:00:00",
       "image": "sixThousandCelebration",
       "name": "6000天慶典",
       "statlog": "",
@@ -348,10 +348,10 @@
       "id": 21,
       "iOSreviewshow": 0,
       "isdeadline": 1,
-      "isshow": 1,
+      "isshow": 0,
       "jumptarget": 0,
       "priority": 16,
-      "truepos": 1,
+      "truepos": 0,
       "type": 2
     },
     {
@@ -455,7 +455,7 @@
       "dest": "848",
       "finishtime": "",
       "image": "skinStore",
-      "name": "造型商城",
+      "name": "皮膚商城",
       "statlog": "",
       "reddotid": [
         550001
@@ -503,6 +503,104 @@
       "isshow": 1,
       "jumptarget": 0,
       "priority": 22,
+      "truepos": 1,
+      "type": 2
+    },
+    {
+      "controller": "",
+      "dest": "1190",
+      "finishtime": "2026/9/4 10:00:00",
+      "image": "armorHeroBattlePass",
+      "name": "極光御令",
+      "statlog": "",
+      "reddotid": [
+        368
+      ],
+      "dailyRed": 0,
+      "id": 30,
+      "iOSreviewshow": 0,
+      "isdeadline": 1,
+      "isshow": 1,
+      "jumptarget": 0,
+      "priority": 23,
+      "truepos": 1,
+      "type": 2
+    },
+    {
+      "controller": "",
+      "dest": "1220",
+      "finishtime": "2026/10/9 10:00:00",
+      "image": "2026NationalDayPerks",
+      "name": "國慶狂歡",
+      "statlog": "",
+      "reddotid": null,
+      "dailyRed": 0,
+      "id": 31,
+      "iOSreviewshow": 0,
+      "isdeadline": 1,
+      "isshow": 1,
+      "jumptarget": 0,
+      "priority": 24,
+      "truepos": 1,
+      "type": 2
+    },
+    {
+      "controller": "",
+      "dest": "1251",
+      "finishtime": "2026/11/20 10:00:00",
+      "image": "hnldicon",
+      "name": "天地中原",
+      "statlog": "",
+      "reddotid": [
+        441
+      ],
+      "dailyRed": 0,
+      "id": 32,
+      "iOSreviewshow": 0,
+      "isdeadline": 1,
+      "isshow": 1,
+      "jumptarget": 0,
+      "priority": 25,
+      "truepos": 1,
+      "type": 2
+    },
+    {
+      "controller": "",
+      "dest": "1250",
+      "finishtime": "2026/11/20 10:00:00",
+      "image": "csdwicon",
+      "name": "開倉節",
+      "statlog": "",
+      "reddotid": [
+        440
+      ],
+      "dailyRed": 0,
+      "id": 33,
+      "iOSreviewshow": 0,
+      "isdeadline": 1,
+      "isshow": 1,
+      "jumptarget": 0,
+      "priority": 26,
+      "truepos": 1,
+      "type": 2
+    },
+    {
+      "controller": "",
+      "dest": "Somua",
+      "finishtime": "2030/12/12 10:00:00",
+      "image": "somua",
+      "name": "",
+      "statlog": "蘇摩系統,主界面,點擊【蘇摩莊園】入口",
+      "reddotid": [
+        600000
+      ],
+      "dailyRed": 0,
+      "id": 34,
+      "iOSreviewshow": 0,
+      "isdeadline": 0,
+      "isshow": 1,
+      "jumptarget": 0,
+      "priority": 27,
       "truepos": 1,
       "type": 2
     }

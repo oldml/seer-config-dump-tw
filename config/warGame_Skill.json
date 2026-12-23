@@ -1,0 +1,134 @@
+{
+  "data": [
+    {
+      "buff": "1",
+      "describe": "同時攻擊4個目標",
+      "name": "水之力 ",
+      "id": 1,
+      "value1": 5,
+      "value2": 0,
+      "valueLvUp1": 0,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "2",
+      "describe": "攻擊附帶麻痺2秒",
+      "name": "電之力 ",
+      "id": 2,
+      "value1": 2,
+      "value2": 0,
+      "valueLvUp1": 0,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "3",
+      "describe": "附加灼燒：每秒15傷持續4秒，可疊加（每級+3傷）",
+      "name": "火之力",
+      "id": 3,
+      "value1": 15,
+      "value2": 4,
+      "valueLvUp1": 3,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "4",
+      "describe": "附加永久中毒：每秒40傷（每級+5）",
+      "name": "草之力",
+      "id": 4,
+      "value1": 40,
+      "value2": 0,
+      "valueLvUp1": 5,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "5",
+      "describe": "附帶遲緩：降低敵人1次/秒攻頻",
+      "name": "冰之力 ",
+      "id": 5,
+      "value1": 1,
+      "value2": 0,
+      "valueLvUp1": 0,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "",
+      "describe": "只能近身攻擊敵人",
+      "name": "龍之力",
+      "id": 6,
+      "value1": 0,
+      "value2": 0,
+      "valueLvUp1": 0,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "1",
+      "describe": "同時攻擊6個目標，每級+1目標",
+      "name": "王·洛水驚鴻",
+      "id": 7,
+      "value1": 6,
+      "value2": 0,
+      "valueLvUp1": 1,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "1,2",
+      "describe": "同時攻擊6目標並麻痺30秒，每2級增加1個攻擊目標",
+      "name": "王·風雷嘯世",
+      "id": 8,
+      "value1": 6,
+      "value2": 30,
+      "valueLvUp1": 2,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "3",
+      "describe": "保護性火環：每秒60傷持續10秒，每級+10",
+      "name": "王·焚世烈焰",
+      "id": 9,
+      "value1": 15,
+      "value2": 10,
+      "valueLvUp1": 10,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "1,4",
+      "describe": "同時攻擊6目標並附加中毒6，每級+10毒傷，每5級增加1個攻擊目標",
+      "name": "王·春暖花開",
+      "id": 10,
+      "value1": 6,
+      "value2": 6,
+      "valueLvUp1": 5,
+      "valueLvUp2": 10
+    },
+    {
+      "buff": "6",
+      "describe": "大範圍持續傷害：每秒100傷持續30秒，每級+20",
+      "name": "極度·忘川",
+      "id": 11,
+      "value1": 100,
+      "value2": 30,
+      "valueLvUp1": 20,
+      "valueLvUp2": 0
+    },
+    {
+      "buff": "7",
+      "describe": "每擊殺1敵：攻擊+3、生命+20，每級+1/+2",
+      "name": "王·龍子盛威訣",
+      "id": 12,
+      "value1": 3,
+      "value2": 20,
+      "valueLvUp1": 1,
+      "valueLvUp2": 2
+    },
+    {
+      "buff": "",
+      "describe": "普通攻擊，強勁有力",
+      "name": "精靈之力",
+      "id": 13,
+      "value1": 0,
+      "value2": 0,
+      "valueLvUp1": 0,
+      "valueLvUp2": 0
+    }
+  ]
+}

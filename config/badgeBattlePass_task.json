@@ -25,12 +25,12 @@
       "value": 2
     },
     {
-      "describe": "和平星鬥技場參與1次",
+      "describe": "參與1次活動【導演請就位】",
       "timeend": "0",
       "timelimit": "0",
       "timestart": "0",
       "exp": 30,
-      "go": 113050,
+      "go": 114118,
       "id": 3,
       "time": 1,
       "userinfo": 203863,
@@ -49,12 +49,12 @@
       "value": 1
     },
     {
-      "describe": "和平星鬥技場達成A或以上評分1次",
+      "describe": "活動【導演請就位中】達到Lv.5 首席導演",
       "timeend": "0",
       "timelimit": "0",
       "timestart": "0",
       "exp": 100,
-      "go": 113050,
+      "go": 114118,
       "id": 1001,
       "time": 0,
       "userinfo": 129801,

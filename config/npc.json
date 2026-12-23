@@ -1616,7 +1616,7 @@
       "name": "夏哆",
       "portrait": "shadow_fg",
       "CharacterID": 4913,
-      "id": 161,
+      "id": 162,
       "scale": 1,
       "silhouette": 0
     },
@@ -1626,7 +1626,7 @@
       "name": "米羅博士",
       "portrait": "drmilo_fg",
       "CharacterID": 4925,
-      "id": 161,
+      "id": 163,
       "scale": 1,
       "silhouette": 0
     },
@@ -1636,7 +1636,7 @@
       "name": "噗紐",
       "portrait": "puniu_fg",
       "CharacterID": 111,
-      "id": 162,
+      "id": 164,
       "scale": 1,
       "silhouette": 0
     },
@@ -1667,6 +1667,166 @@
       "portrait": "ruolan_fg",
       "CharacterID": 4916,
       "id": 167,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "clear_01",
+      "initialposition": "",
+      "name": "克里L爾",
+      "portrait": "clear_fg",
+      "CharacterID": 112,
+      "id": 168,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "蘑菇怪",
+      "portrait": "moguguai_hpx_fg",
+      "CharacterID": 113,
+      "id": 169,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "里奧斯",
+      "portrait": "liaosi_xg_fg",
+      "CharacterID": 114,
+      "id": 170,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "0,-100",
+      "name": "納多雷",
+      "portrait": "xgnaduol_fg",
+      "CharacterID": 115,
+      "id": 171,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "雷納多",
+      "portrait": "xgrenaduo_fg",
+      "CharacterID": 116,
+      "id": 172,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "魔獅迪露",
+      "portrait": "moshidly_fg",
+      "CharacterID": 117,
+      "id": 173,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "雷伊",
+      "portrait": "ray9_fg",
+      "CharacterID": 3406,
+      "id": 174,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "akexiya2_01",
+      "initialposition": "",
+      "name": "極度冰凌·阿克希亞",
+      "portrait": "akexiya2_fg",
+      "CharacterID": 4942,
+      "id": 175,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "神秘的聲音",
+      "portrait": "xuanwu_fg",
+      "CharacterID": 118,
+      "id": 176,
+      "scale": 1,
+      "silhouette": 1
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "蘑菇怪的幻影",
+      "portrait": "mgg_fg",
+      "CharacterID": 119,
+      "id": 177,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "鋼牙鯊的幻影",
+      "portrait": "gangyasha_fg",
+      "CharacterID": 120,
+      "id": 178,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "納多雷的幻影",
+      "portrait": "ndl_fg",
+      "CharacterID": 121,
+      "id": 176,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "雷納多的幻影",
+      "portrait": "lnd_fg",
+      "CharacterID": 122,
+      "id": 180,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "提亞斯的幻影",
+      "portrait": "tys_fg",
+      "CharacterID": 123,
+      "id": 181,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "",
+      "initialposition": "",
+      "name": "里奧斯的幻影",
+      "portrait": "las_fg",
+      "CharacterID": 124,
+      "id": 182,
+      "scale": 1,
+      "silhouette": 0
+    },
+    {
+      "emoji": "aheng_01",
+      "initialposition": "",
+      "name": "阿衡",
+      "portrait": "aheng_fg",
+      "CharacterID": 125,
+      "id": 183,
       "scale": 1,
       "silhouette": 0
     }

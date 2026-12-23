@@ -19,6 +19,16 @@
       "id": 2,
       "rarity": 2,
       "stat": -1214218278
+    },
+    {
+      "bookresouce": "map3",
+      "des": "活動獲取",
+      "name": "塞西利亞",
+      "resource": "Icefield",
+      "tag": "2_活動限定",
+      "id": 3,
+      "rarity": 2,
+      "stat": -1214218277
     }
   ]
 }

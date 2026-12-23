@@ -4971,6 +4971,125 @@
       "offsetY": 0,
       "scaleX": 0.7,
       "scaleY": 0.7
+    },
+    {
+      "name": "極度冰凌·阿克希亞",
+      "pic": "4942",
+      "triggerinfo": "",
+      "FuncParam": [
+        955
+      ],
+      "bit": 0,
+      "FuncParamSpecial": 0,
+      "FuncType": 3,
+      "id": 306,
+      "modelType": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "蘑菇怪",
+      "pic": "47",
+      "triggerinfo": "",
+      "FuncParam": [
+        959
+      ],
+      "bit": 0,
+      "FuncParamSpecial": 0,
+      "FuncType": 3,
+      "id": 307,
+      "modelType": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scaleX": 0.32,
+      "scaleY": 0.32
+    },
+    {
+      "name": "鋼牙鯊",
+      "pic": "34",
+      "triggerinfo": "",
+      "FuncParam": [
+        960
+      ],
+      "bit": 0,
+      "FuncParamSpecial": 0,
+      "FuncType": 3,
+      "id": 308,
+      "modelType": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scaleX": 0.32,
+      "scaleY": 0.32
+    },
+    {
+      "name": "納多雷",
+      "pic": "88",
+      "triggerinfo": "",
+      "FuncParam": [
+        961
+      ],
+      "bit": 0,
+      "FuncParamSpecial": 0,
+      "FuncType": 3,
+      "id": 309,
+      "modelType": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scaleX": 0.37,
+      "scaleY": 0.37
+    },
+    {
+      "name": "雷納多",
+      "pic": "113",
+      "triggerinfo": "",
+      "FuncParam": [
+        962
+      ],
+      "bit": 0,
+      "FuncParamSpecial": 0,
+      "FuncType": 3,
+      "id": 310,
+      "modelType": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scaleX": -0.37,
+      "scaleY": 0.37
+    },
+    {
+      "name": "提亞斯",
+      "pic": "69",
+      "triggerinfo": "",
+      "FuncParam": [
+        963
+      ],
+      "bit": 0,
+      "FuncParamSpecial": 0,
+      "FuncType": 3,
+      "id": 311,
+      "modelType": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scaleX": -0.37,
+      "scaleY": 0.37
+    },
+    {
+      "name": "里奧斯",
+      "pic": "42",
+      "triggerinfo": "",
+      "FuncParam": [
+        964
+      ],
+      "bit": 0,
+      "FuncParamSpecial": 0,
+      "FuncType": 3,
+      "id": 312,
+      "modelType": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scaleX": -0.37,
+      "scaleY": 0.37
     }
   ]
 }
