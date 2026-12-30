@@ -6799,14 +6799,14 @@
       "next": -1
     },
     {
-      "param1": "",
-      "param2": "",
+      "param1": "2026yuris03_bg",
+      "param2": "1",
       "param3": "",
       "param4": "",
       "param5": "",
       "control": 0,
       "id": 102105001,
-      "logic": 0,
+      "logic": 5,
       "next": 0
     },
     {

@@ -4322,7 +4322,7 @@
       "args": "Assets/Game/UI/ExploreYuris/ExploreYurisEntry.prefab",
       "beginning": "2026_12_30 14:00:00",
       "ending": "2027_01_06 13:59:59",
-      "labelName": "探索尤爾尼斯星",
+      "labelName": "探索猶爾尼斯星",
       "name": "ExploreYuris",
       "channel": 0,
       "Go": 445,
